@@ -74,7 +74,7 @@
       },
       {
         "label": "Saldo atual",
-        "value": "71067694.457915"
+        "value": "71107924.50079"
       },
       {
         "label": "Próximo PMT",
@@ -84,15 +84,15 @@
     "pu_fields": [
       {
         "label": "PU cheio",
-        "value": "941.29396633"
+        "value": "941.82681458"
       },
       {
         "label": "PU vazio",
-        "value": "941.29396633"
+        "value": "941.82681458"
       },
       {
         "label": "PU juros",
-        "value": "4.46479759"
+        "value": "4.83864345"
       },
       {
         "label": "PU amortização",
@@ -100,7 +100,7 @@
       },
       {
         "label": "Principal atualizado",
-        "value": "70730602.23987"
+        "value": "70742606.920315"
       },
       {
         "label": "PMT da linha atual",
@@ -1560,7 +1560,7 @@
         "Mes_NIk_1": "2026-10",
         "NIk": 7732.792406,
         "NIk_1": 7706.59,
-        "Fonte_NIk": "ANBIMA 02/12/2026 14:59 | https://www.anbima.com.br/informacoes/indicadores/",
+        "Fonte_NIk": "ANBIMA 03/12/2026 15:20 | https://www.anbima.com.br/informacoes/indicadores/",
         "DUP_IPCA": 20,
         "DUT_IPCA": 20,
         "Fator_C_IPCA": 1.0034,
@@ -7036,7 +7036,7 @@
         "Mes_NIk_1": "2026-10",
         "NIk": 7732.792406,
         "NIk_1": 7706.59,
-        "Fonte_NIk": "ANBIMA 02/12/2026 14:59 | https://www.anbima.com.br/informacoes/indicadores/",
+        "Fonte_NIk": "ANBIMA 03/12/2026 15:20 | https://www.anbima.com.br/informacoes/indicadores/",
         "DUP_IPCA": 20,
         "DUT_IPCA": 20,
         "Fator_C_IPCA": 1.0034,
@@ -107744,11 +107744,11 @@
     }
   ],
   "summary": {
-    "current_balance": 71067694.457915,
-    "current_principal": 70730602.23987,
-    "current_pu_cheio": 941.29396633,
-    "current_pu_vazio": 941.29396633,
-    "current_pu_juros": 4.46479759,
+    "current_balance": 71107924.50079,
+    "current_principal": 70742606.920315,
+    "current_pu_cheio": 941.82681458,
+    "current_pu_vazio": 941.82681458,
+    "current_pu_juros": 4.83864345,
     "current_pu_amort": 0.0,
     "current_payment": 0.0,
     "total_interest": 47640151.96,
@@ -107758,10 +107758,10 @@
     "next_payment_amount": 1327767.78,
     "next_interest_amount": 563476.88,
     "next_amortization_amount": 764290.9,
-    "last_event_date": "03/12/2026",
+    "last_event_date": "04/12/2026",
     "final_balance": 0.0,
-    "duration_years": 3.4160651938675723,
-    "wal_years": 3.7336502851211,
+    "duration_years": 3.4133273430804403,
+    "wal_years": 3.7309124343339675,
     "tir_annual_pct": 10.127208554903866,
     "tir_monthly_pct": 0.8071227566199157,
     "contracted_rate_label": "IPCA + 10.5%",
@@ -108250,13 +108250,13 @@
         "amount": 304465.4609038135
       }
     ],
-    "monthly_balance_variation": 120554.06101499498,
-    "monthly_balance_update": 36002.04211999476,
-    "monthly_balance_interest": 84552.01889500022,
+    "monthly_balance_variation": 160784.10389000177,
+    "monthly_balance_update": 48006.72256499529,
+    "monthly_balance_interest": 112777.38132500648,
     "monthly_balance_amortization": 0,
     "monthly_balance_premium": 0,
     "monthly_balance_reference_date": "30/11/2026",
-    "monthly_balance_current_date": "03/12/2026",
+    "monthly_balance_current_date": "04/12/2026",
     "monthly_balance_update_label": "Atualização IPCA"
   },
   "timeline": [
@@ -108285,7 +108285,7 @@
         "Mes_NIk_1": "2026-10",
         "NIk": 7732.792406,
         "NIk_1": 7706.59,
-        "Fonte_NIk": "ANBIMA 02/12/2026 14:59 | https://www.anbima.com.br/informacoes/indicadores/",
+        "Fonte_NIk": "ANBIMA 03/12/2026 15:20 | https://www.anbima.com.br/informacoes/indicadores/",
         "DUP_IPCA": 20,
         "DUT_IPCA": 20,
         "Fator_C_IPCA": 1.0034,
@@ -108548,7 +108548,7 @@
       "id": "axsgoias",
       "label": "AXS Goiás",
       "full_name": "AXS Goiás - Emissão 1 / Série ÚNICA",
-      "current_balance": 271062495.5948,
+      "current_balance": 271214964.69844,
       "next_payment_amount": 22845416.45,
       "total_interest": 361229215.54,
       "total_amortization": 492880667.43,
@@ -108560,7 +108560,7 @@
       "id": "axs06",
       "label": "AXS 06",
       "full_name": "AXS 06 - Consolidado / 1ª + 2ª Emissão",
-      "current_balance": 218248435.06564623,
+      "current_balance": 218353776.2594419,
       "next_payment_amount": 12964935.72,
       "total_interest": 374142563.72,
       "total_amortization": 411322203.21999997,
@@ -108572,7 +108572,7 @@
       "id": "axs11",
       "label": "AXS 11",
       "full_name": "AXS 11 - Emissao 1 / Serie UNICA",
-      "current_balance": 201792722.1811,
+      "current_balance": 201908677.9384,
       "next_payment_amount": 14748255.65,
       "total_interest": 249030344.94,
       "total_amortization": 327905981.16,
@@ -108584,10 +108584,10 @@
       "id": "axs10",
       "label": "AXS 10",
       "full_name": "AXS - Emissão 2 / Série 1",
-      "current_balance": 176807675.63,
-      "next_payment_amount": 17280986.77,
-      "total_interest": 356690186.41,
-      "total_amortization": 383951020.1,
+      "current_balance": 176942093.86,
+      "next_payment_amount": 17291630.99,
+      "total_interest": 356909882.17,
+      "total_amortization": 384187504.03000003,
       "event_count": 30,
       "indexer": "IPCA + 13,6455%",
       "badge": "DEB"
@@ -108596,7 +108596,7 @@
       "id": "paxs12",
       "label": "AXS Participações",
       "full_name": "AXS Participações - Emissão 2 / Série Única",
-      "current_balance": 155644594.504146,
+      "current_balance": 155756147.00316,
       "next_payment_amount": 369566927.500485,
       "total_interest": 217667927.500485,
       "total_amortization": 151899000.0,
@@ -108608,7 +108608,7 @@
       "id": "axs04",
       "label": "AXS 04",
       "full_name": "AXS 4 - Emissao 139 / Serie UNICA",
-      "current_balance": 148757832.40032,
+      "current_balance": 148829855.39568,
       "next_payment_amount": 1981908.02,
       "total_interest": 163461163.43,
       "total_amortization": 216006914.42,
@@ -108620,7 +108620,7 @@
       "id": "axs08",
       "label": "AXS 08",
       "full_name": "AXS 08 - Emissao 1 / Serie UNICA",
-      "current_balance": 136182815.8056,
+      "current_balance": 136262347.5336,
       "next_payment_amount": 7635417.68,
       "total_interest": 178567013.95,
       "total_amortization": 208966478.21,
@@ -108632,7 +108632,7 @@
       "id": "axs01",
       "label": "AXS 01",
       "full_name": "AXS 01 - Refi / 2 Series",
-      "current_balance": 120592465.38690001,
+      "current_balance": 120645171.13557199,
       "next_payment_amount": 8665079.1,
       "total_interest": 159041619.21,
       "total_amortization": 217294795.15,
@@ -108644,7 +108644,7 @@
       "id": "axs09",
       "label": "AXS 09",
       "full_name": "AXS ENERGIA 09 - Emissao 1 / Serie UNICA",
-      "current_balance": 111824891.17059,
+      "current_balance": 111890117.66361,
       "next_payment_amount": 8855028.65,
       "total_interest": 112951400.88,
       "total_amortization": 157833298.44,
@@ -108656,7 +108656,7 @@
       "id": "axs03",
       "label": "AXS 03",
       "full_name": "AXS III - Emissao 78 / Serie UNICA",
-      "current_balance": 110985355.96443,
+      "current_balance": 111039090.93362,
       "next_payment_amount": 1291813.05,
       "total_interest": 127253083.68,
       "total_amortization": 160346969.69,
@@ -108668,7 +108668,7 @@
       "id": "axs05",
       "label": "AXS 05",
       "full_name": "AXS 05 - 2a Emissao / 2 Series",
-      "current_balance": 95591331.2631,
+      "current_balance": 95633378.462728,
       "next_payment_amount": 8138576.52,
       "total_interest": 112141679.44,
       "total_amortization": 165175346.44,
@@ -108680,7 +108680,7 @@
       "id": "axs02",
       "label": "AXS 02",
       "full_name": "AXS 02 - Consolidado CRI + Debenture",
-      "current_balance": 86593142.84134999,
+      "current_balance": 86639131.31095,
       "next_payment_amount": 1692885.07,
       "total_interest": 94419137.32,
       "total_amortization": 130794225.22,
@@ -108692,7 +108692,7 @@
       "id": "axs07",
       "label": "AXS 07",
       "full_name": "AXS VII - Emissao 1 / Serie UNICA",
-      "current_balance": 71067694.457915,
+      "current_balance": 71107924.50079,
       "next_payment_amount": 1327767.78,
       "total_interest": 47640151.96,
       "total_amortization": 96997428.8,
@@ -108701,6 +108701,6 @@
       "badge": "DEB"
     }
   ],
-  "generated_at": "03/12/2026 09:07:50",
-  "generated_at_iso": "2026-12-03T09:07:50"
+  "generated_at": "04/12/2026 09:18:46",
+  "generated_at_iso": "2026-12-04T09:18:46"
 }
