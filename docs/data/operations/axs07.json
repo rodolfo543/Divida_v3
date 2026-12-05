@@ -1560,7 +1560,7 @@
         "Mes_NIk_1": "2026-10",
         "NIk": 7732.792406,
         "NIk_1": 7706.59,
-        "Fonte_NIk": "ANBIMA 03/12/2026 15:20 | https://www.anbima.com.br/informacoes/indicadores/",
+        "Fonte_NIk": "ANBIMA 04/12/2026 14:47 | https://www.anbima.com.br/informacoes/indicadores/",
         "DUP_IPCA": 20,
         "DUT_IPCA": 20,
         "Fator_C_IPCA": 1.0034,
@@ -7036,7 +7036,7 @@
         "Mes_NIk_1": "2026-10",
         "NIk": 7732.792406,
         "NIk_1": 7706.59,
-        "Fonte_NIk": "ANBIMA 03/12/2026 15:20 | https://www.anbima.com.br/informacoes/indicadores/",
+        "Fonte_NIk": "ANBIMA 04/12/2026 14:47 | https://www.anbima.com.br/informacoes/indicadores/",
         "DUP_IPCA": 20,
         "DUT_IPCA": 20,
         "Fator_C_IPCA": 1.0034,
@@ -107760,8 +107760,8 @@
     "next_amortization_amount": 764290.9,
     "last_event_date": "04/12/2026",
     "final_balance": 0.0,
-    "duration_years": 3.4133273430804403,
-    "wal_years": 3.7309124343339675,
+    "duration_years": 3.410589492293308,
+    "wal_years": 3.7281745835468354,
     "tir_annual_pct": 10.127208554903866,
     "tir_monthly_pct": 0.8071227566199157,
     "contracted_rate_label": "IPCA + 10.5%",
@@ -108285,7 +108285,7 @@
         "Mes_NIk_1": "2026-10",
         "NIk": 7732.792406,
         "NIk_1": 7706.59,
-        "Fonte_NIk": "ANBIMA 03/12/2026 15:20 | https://www.anbima.com.br/informacoes/indicadores/",
+        "Fonte_NIk": "ANBIMA 04/12/2026 14:47 | https://www.anbima.com.br/informacoes/indicadores/",
         "DUP_IPCA": 20,
         "DUT_IPCA": 20,
         "Fator_C_IPCA": 1.0034,
@@ -108584,10 +108584,10 @@
       "id": "axs10",
       "label": "AXS 10",
       "full_name": "AXS - Emissão 2 / Série 1",
-      "current_balance": 176942093.86,
-      "next_payment_amount": 17291630.99,
-      "total_interest": 356909882.17,
-      "total_amortization": 384187504.03000003,
+      "current_balance": 176909814.02,
+      "next_payment_amount": 17280986.77,
+      "total_interest": 356690186.41,
+      "total_amortization": 383951020.1,
       "event_count": 30,
       "indexer": "IPCA + 13,6455%",
       "badge": "DEB"
@@ -108701,6 +108701,6 @@
       "badge": "DEB"
     }
   ],
-  "generated_at": "04/12/2026 09:18:46",
-  "generated_at_iso": "2026-12-04T09:18:46"
+  "generated_at": "05/12/2026 19:21:52",
+  "generated_at_iso": "2026-12-05T19:21:52"
 }

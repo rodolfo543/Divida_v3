@@ -52363,8 +52363,8 @@
     "next_amortization_amount": 151899000.0,
     "last_event_date": "04/12/2026",
     "final_balance": 0.0,
-    "duration_years": 4.82135523613963,
-    "wal_years": 4.82135523613963,
+    "duration_years": 4.818617385352498,
+    "wal_years": 4.818617385352498,
     "tir_annual_pct": 19.62858710706167,
     "tir_monthly_pct": 1.504722394616409,
     "contracted_rate_label": "CDI + 5,40%",
@@ -52475,10 +52475,10 @@
       "id": "axs10",
       "label": "AXS 10",
       "full_name": "AXS - Emissão 2 / Série 1",
-      "current_balance": 176942093.86,
-      "next_payment_amount": 17291630.99,
-      "total_interest": 356909882.17,
-      "total_amortization": 384187504.03000003,
+      "current_balance": 176909814.02,
+      "next_payment_amount": 17280986.77,
+      "total_interest": 356690186.41,
+      "total_amortization": 383951020.1,
       "event_count": 30,
       "indexer": "IPCA + 13,6455%",
       "badge": "DEB"
@@ -52592,6 +52592,6 @@
       "badge": "DEB"
     }
   ],
-  "generated_at": "04/12/2026 09:18:46",
-  "generated_at_iso": "2026-12-04T09:18:46"
+  "generated_at": "05/12/2026 19:21:52",
+  "generated_at_iso": "2026-12-05T19:21:52"
 }
