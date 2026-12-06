@@ -3713,8 +3713,8 @@
     "next_amortization_amount": 1419499.39,
     "last_event_date": "04/12/2026",
     "final_balance": 0.0,
-    "duration_years": 8.844003704683011,
-    "wal_years": 9.890485571367407,
+    "duration_years": 8.84126585389588,
+    "wal_years": 9.887747720580274,
     "tir_annual_pct": 10.799329805904085,
     "tir_monthly_pct": 0.8582498563043384,
     "contracted_rate_label": "IPCA + 10,9659%",
@@ -120410,8 +120410,8 @@
         "next_amortization_amount": 2141586.0,
         "last_event_date": "17/08/2026",
         "final_balance": 0.0,
-        "duration_years": 9.360598145207994,
-        "wal_years": 10.953973504229902,
+        "duration_years": 9.357860294420863,
+        "wal_years": 10.95123565344277,
         "tir_annual_pct": 9.51368369738409,
         "tir_monthly_pct": 0.7602026518901628,
         "contracted_rate_label": "IPCA + 9,3515% / 10,9659%",
@@ -351955,8 +351955,8 @@
         "next_amortization_amount": 722086.61,
         "last_event_date": "04/12/2026",
         "final_balance": 0.0,
-        "duration_years": 9.488980919259316,
-        "wal_years": 11.217306841423273,
+        "duration_years": 9.486243068472183,
+        "wal_years": 11.214568990636142,
         "tir_annual_pct": 9.22953112343704,
         "tir_monthly_pct": 0.7383900226449525,
         "contracted_rate_label": "IPCA + 9,3515%",
@@ -583698,8 +583698,8 @@
         "next_amortization_amount": 1419499.39,
         "last_event_date": "04/12/2026",
         "final_balance": 0.0,
-        "duration_years": 8.844003704683011,
-        "wal_years": 9.890485571367407,
+        "duration_years": 8.84126585389588,
+        "wal_years": 9.887747720580274,
         "tir_annual_pct": 10.799329805904085,
         "tir_monthly_pct": 0.8582498563043384,
         "contracted_rate_label": "IPCA + 10,9659%",
@@ -811886,6 +811886,6 @@
       "badge": "DEB"
     }
   ],
-  "generated_at": "05/12/2026 19:21:52",
-  "generated_at_iso": "2026-12-05T19:21:52"
+  "generated_at": "06/12/2026 19:35:17",
+  "generated_at_iso": "2026-12-06T19:35:17"
 }

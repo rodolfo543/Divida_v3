@@ -3701,8 +3701,8 @@
     "next_amortization_amount": 116724.25,
     "last_event_date": "04/12/2026",
     "final_balance": 0.0,
-    "duration_years": 9.879489123287087,
-    "wal_years": 11.644730799125218,
+    "duration_years": 9.876751272499956,
+    "wal_years": 11.641992948338087,
     "tir_annual_pct": 11.284606010286213,
     "tir_monthly_pct": 0.8949875427592735,
     "contracted_rate_label": "13,90% até 14/03/2026; depois IPCA + 10,5607%",
@@ -138306,8 +138306,8 @@
         "next_amortization_amount": 137758.64,
         "last_event_date": "15/09/2026",
         "final_balance": 0.0,
-        "duration_years": 9.882045591918093,
-        "wal_years": 11.644822408902725,
+        "duration_years": 9.87930774113096,
+        "wal_years": 11.642084558115593,
         "tir_annual_pct": 11.158614903587416,
         "tir_monthly_pct": 0.8854635599125249,
         "contracted_rate_label": "13,90% até 14/03/2026; depois IPCA + 10,5607% / IPCA + 10,3849%",
@@ -328895,8 +328895,8 @@
         "next_amortization_amount": 116724.25,
         "last_event_date": "04/12/2026",
         "final_balance": 0.0,
-        "duration_years": 9.879489123287087,
-        "wal_years": 11.644730799125218,
+        "duration_years": 9.876751272499956,
+        "wal_years": 11.641992948338087,
         "tir_annual_pct": 11.284606010286213,
         "tir_monthly_pct": 0.8949875427592735,
         "contracted_rate_label": "13,90% até 14/03/2026; depois IPCA + 10,5607%",
@@ -498851,8 +498851,8 @@
         "next_amortization_amount": 21034.39,
         "last_event_date": "04/12/2026",
         "final_balance": 0.0,
-        "duration_years": 9.89636090753806,
-        "wal_years": 11.645331565537173,
+        "duration_years": 9.89362305675093,
+        "wal_years": 11.64259371475004,
         "tir_annual_pct": 10.284163092536824,
         "tir_monthly_pct": 0.8190875634910055,
         "contracted_rate_label": "IPCA + 10,3849%",
@@ -686025,6 +686025,6 @@
       "badge": "DEB"
     }
   ],
-  "generated_at": "05/12/2026 19:21:52",
-  "generated_at_iso": "2026-12-05T19:21:52"
+  "generated_at": "06/12/2026 19:35:17",
+  "generated_at_iso": "2026-12-06T19:35:17"
 }

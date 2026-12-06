@@ -17937,8 +17937,8 @@
     "next_amortization_amount": 458891.12,
     "last_event_date": "04/12/2026",
     "final_balance": 0.0,
-    "duration_years": 5.099916969608451,
-    "wal_years": 5.724974607906635,
+    "duration_years": 5.097179118821319,
+    "wal_years": 5.722236757119504,
     "tir_annual_pct": 10.893869512120535,
     "tir_monthly_pct": 0.8654185085795074,
     "contracted_rate_label": "IPCA + 11%",
@@ -138384,8 +138384,8 @@
         "next_amortization_amount": 975595.47,
         "last_event_date": "16/11/2026",
         "final_balance": 0.0,
-        "duration_years": 5.099923045591315,
-        "wal_years": 5.725003587277561,
+        "duration_years": 5.097185194804183,
+        "wal_years": 5.722265736490429,
         "tir_annual_pct": 10.893869512120524,
         "tir_monthly_pct": 0.8654185085795074,
         "contracted_rate_label": "IPCA + 11%",
@@ -339113,8 +339113,8 @@
         "next_amortization_amount": 516704.35,
         "last_event_date": "04/12/2026",
         "final_balance": 0.0,
-        "duration_years": 5.099928444255748,
-        "wal_years": 5.725029336378232,
+        "duration_years": 5.097190593468616,
+        "wal_years": 5.7222914855911,
         "tir_annual_pct": 10.893869512120524,
         "tir_monthly_pct": 0.8654185085795074,
         "contracted_rate_label": "IPCA + 11%",
@@ -540022,8 +540022,8 @@
         "next_amortization_amount": 458891.12,
         "last_event_date": "04/12/2026",
         "final_balance": 0.0,
-        "duration_years": 5.099916969608451,
-        "wal_years": 5.724974607906635,
+        "duration_years": 5.097179118821319,
+        "wal_years": 5.722236757119504,
         "tir_annual_pct": 10.893869512120535,
         "tir_monthly_pct": 0.8654185085795074,
         "contracted_rate_label": "IPCA + 11%",
@@ -723152,6 +723152,6 @@
       "badge": "DEB"
     }
   ],
-  "generated_at": "05/12/2026 19:21:52",
-  "generated_at_iso": "2026-12-05T19:21:52"
+  "generated_at": "06/12/2026 19:35:17",
+  "generated_at_iso": "2026-12-06T19:35:17"
 }

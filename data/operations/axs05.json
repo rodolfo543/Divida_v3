@@ -3873,8 +3873,8 @@
     "next_amortization_amount": 2924209.6500000004,
     "last_event_date": "15/08/2026",
     "final_balance": 0.0,
-    "duration_years": 8.894230810594195,
-    "wal_years": 10.220061817142218,
+    "duration_years": 8.891492959807064,
+    "wal_years": 10.217323966355085,
     "tir_annual_pct": 9.502095138934042,
     "tir_monthly_pct": 0.75931408550729,
     "contracted_rate_label": "IPCA + 9,3515% / 10,9659%",
@@ -119768,8 +119768,8 @@
         "next_amortization_amount": 2924209.6500000004,
         "last_event_date": "15/08/2026",
         "final_balance": 0.0,
-        "duration_years": 8.894230810594195,
-        "wal_years": 10.220061817142218,
+        "duration_years": 8.891492959807064,
+        "wal_years": 10.217323966355085,
         "tir_annual_pct": 9.502095138934042,
         "tir_monthly_pct": 0.75931408550729,
         "contracted_rate_label": "IPCA + 9,3515% / 10,9659%",
@@ -278881,8 +278881,8 @@
         "next_amortization_amount": 370570.22,
         "last_event_date": "04/12/2026",
         "final_balance": 0.0,
-        "duration_years": 9.65503133094153,
-        "wal_years": 11.409165312008145,
+        "duration_years": 9.652293480154398,
+        "wal_years": 11.406427461221014,
         "tir_annual_pct": 9.230937451973887,
         "tir_monthly_pct": 0.738498105775931,
         "contracted_rate_label": "IPCA + 9,3515%",
@@ -438138,8 +438138,8 @@
         "next_amortization_amount": 2553639.43,
         "last_event_date": "04/12/2026",
         "final_balance": 0.0,
-        "duration_years": 5.425760117267534,
-        "wal_years": 5.701381595374866,
+        "duration_years": 5.423022266480401,
+        "wal_years": 5.698643744587734,
         "tir_annual_pct": 10.7700409476937,
         "tir_monthly_pct": 0.8560278355393081,
         "contracted_rate_label": "IPCA + 10,9659%",
@@ -758088,6 +758088,6 @@
       "badge": "DEB"
     }
   ],
-  "generated_at": "05/12/2026 19:21:52",
-  "generated_at_iso": "2026-12-05T19:21:52"
+  "generated_at": "06/12/2026 19:35:17",
+  "generated_at_iso": "2026-12-06T19:35:17"
 }

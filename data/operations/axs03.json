@@ -153173,8 +153173,8 @@
     "next_amortization_amount": 372816.79,
     "last_event_date": "04/12/2026",
     "final_balance": 0.0,
-    "duration_years": 5.451630681205424,
-    "wal_years": 6.320638618787261,
+    "duration_years": 5.448892830418292,
+    "wal_years": 6.317900768000128,
     "tir_annual_pct": 10.939602029118689,
     "tir_monthly_pct": 0.8688842530618635,
     "contracted_rate_label": "IPCA + 11%",
@@ -154329,6 +154329,6 @@
       "badge": "DEB"
     }
   ],
-  "generated_at": "05/12/2026 19:21:52",
-  "generated_at_iso": "2026-12-05T19:21:52"
+  "generated_at": "06/12/2026 19:35:17",
+  "generated_at_iso": "2026-12-06T19:35:17"
 }

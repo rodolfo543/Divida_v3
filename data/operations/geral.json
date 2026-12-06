@@ -10967,8 +10967,8 @@
     "next_amortization_amount": 3488272.48,
     "last_event_date": "04/12/2026",
     "final_balance": 0.0,
-    "duration_years": 8.030931086416667,
-    "wal_years": 9.26793533551418,
+    "duration_years": 8.028193235629535,
+    "wal_years": 9.265197484727048,
     "tir_annual_pct": 11.491526803154361,
     "tir_monthly_pct": 0.9106077774415855,
     "contracted_rate_annual_pct": 10.457234114090571,
@@ -12271,6 +12271,6 @@
   ],
   "variant_options": [],
   "selected_variant": "",
-  "generated_at": "05/12/2026 19:21:52",
-  "generated_at_iso": "2026-12-05T19:21:52"
+  "generated_at": "06/12/2026 19:35:17",
+  "generated_at_iso": "2026-12-06T19:35:17"
 }
