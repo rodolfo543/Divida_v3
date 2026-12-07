@@ -74,7 +74,7 @@
       },
       {
         "label": "Saldo atual",
-        "value": "95150738.31626"
+        "value": "95191155.28562"
       },
       {
         "label": "Próximo PMT",
@@ -84,15 +84,15 @@
     "pu_fields": [
       {
         "label": "PU cheio",
-        "value": "1106.40393391"
+        "value": "1106.87389867"
       },
       {
         "label": "PU vazio",
-        "value": "1106.40393391"
+        "value": "1106.87389867"
       },
       {
         "label": "PU juros",
-        "value": "29.04919104"
+        "value": "29.44381747"
       },
       {
         "label": "PU amortização",
@@ -100,7 +100,7 @@
       },
       {
         "label": "Principal atualizado",
-        "value": "92652507.88682"
+        "value": "92658986.9832"
       },
       {
         "label": "PMT da linha atual",
@@ -3697,11 +3697,11 @@
     }
   ],
   "summary": {
-    "current_balance": 95150738.31626,
-    "current_principal": 92652507.88682,
-    "current_pu_cheio": 1106.40393391,
-    "current_pu_vazio": 1106.40393391,
-    "current_pu_juros": 29.04919104,
+    "current_balance": 95191155.28562,
+    "current_principal": 92658986.9832,
+    "current_pu_cheio": 1106.87389867,
+    "current_pu_vazio": 1106.87389867,
+    "current_pu_juros": 29.44381747,
     "current_pu_amort": 0.0,
     "current_payment": 0.0,
     "total_interest": 127258175.05,
@@ -3711,10 +3711,10 @@
     "next_payment_amount": 5678361.45,
     "next_interest_amount": 4956274.84,
     "next_amortization_amount": 722086.61,
-    "last_event_date": "04/12/2026",
+    "last_event_date": "07/12/2026",
     "final_balance": 0.0,
-    "duration_years": 9.486243068472183,
-    "wal_years": 11.214568990636142,
+    "duration_years": 9.483505217685051,
+    "wal_years": 11.211831139849009,
     "tir_annual_pct": 9.22953112343704,
     "tir_monthly_pct": 0.7383900226449525,
     "contracted_rate_label": "IPCA + 9,3515%",
@@ -3843,13 +3843,13 @@
         "amount": 2899160.6762444377
       }
     ],
-    "monthly_balance_variation": 161495.32359999418,
-    "monthly_balance_update": 25910.862599998713,
-    "monthly_balance_interest": 135584.46099999547,
+    "monthly_balance_variation": 201912.29296000302,
+    "monthly_balance_update": 32389.95897999406,
+    "monthly_balance_interest": 169522.33398000896,
     "monthly_balance_amortization": 0,
     "monthly_balance_premium": 0,
     "monthly_balance_reference_date": "30/11/2026",
-    "monthly_balance_current_date": "04/12/2026",
+    "monthly_balance_current_date": "07/12/2026",
     "monthly_balance_update_label": "Atualização IPCA"
   },
   "timeline": [
@@ -120394,11 +120394,11 @@
         }
       ],
       "summary": {
-        "current_balance": 120645171.13557199,
-        "current_principal": 117369526.622984,
-        "current_pu_cheio": 1108.8832152789685,
-        "current_pu_vazio": 1108.8832152789685,
-        "current_pu_juros": 30.11223938109277,
+        "current_balance": 120697900.670828,
+        "current_principal": 117377734.155444,
+        "current_pu_cheio": 1109.3679340885467,
+        "current_pu_vazio": 1109.3679340885467,
+        "current_pu_juros": 30.52152082583442,
         "current_pu_amort": null,
         "current_payment": 0.0,
         "total_interest": 159041619.21,
@@ -120410,14 +120410,14 @@
         "next_amortization_amount": 2141586.0,
         "last_event_date": "17/08/2026",
         "final_balance": 0.0,
-        "duration_years": 9.357860294420863,
-        "wal_years": 10.95123565344277,
+        "duration_years": 9.35512244363373,
+        "wal_years": 10.948497802655638,
         "tir_annual_pct": 9.51368369738409,
         "tir_monthly_pct": 0.7602026518901628,
         "contracted_rate_label": "IPCA + 9,3515% / 10,9659%",
         "contracted_rate_display": "Média ponderada: 9,69% a.a.",
-        "contracted_rate_annual_pct": 9.69265093008776,
-        "effective_spread_annual_pct": -0.17896723270366977,
+        "contracted_rate_annual_pct": 9.692666578051613,
+        "effective_spread_annual_pct": -0.17898288066752244,
         "tir_cashflows": [
           {
             "date": "24/02/2026",
@@ -120540,13 +120540,13 @@
             "amount": 7837076.688156081
           }
         ],
-        "monthly_balance_variation": 210685.87968399376,
-        "monthly_balance_update": 32823.13381199911,
-        "monthly_balance_interest": 177862.74587199464,
+        "monthly_balance_variation": 263415.4149400033,
+        "monthly_balance_update": 41030.66627199575,
+        "monthly_balance_interest": 222384.74866800755,
         "monthly_balance_amortization": 0,
         "monthly_balance_premium": 0,
         "monthly_balance_reference_date": "30/11/2026",
-        "monthly_balance_current_date": "04/12/2026",
+        "monthly_balance_current_date": "07/12/2026",
         "monthly_balance_update_label": "Atualização IPCA"
       },
       "timeline": [
@@ -120770,7 +120770,7 @@
           },
           {
             "label": "Saldo atual",
-            "value": "95150738.31626"
+            "value": "95191155.28562"
           },
           {
             "label": "Próximo PMT",
@@ -120780,15 +120780,15 @@
         "pu_fields": [
           {
             "label": "PU cheio",
-            "value": "1106.40393391"
+            "value": "1106.87389867"
           },
           {
             "label": "PU vazio",
-            "value": "1106.40393391"
+            "value": "1106.87389867"
           },
           {
             "label": "PU juros",
-            "value": "29.04919104"
+            "value": "29.44381747"
           },
           {
             "label": "PU amortização",
@@ -120796,7 +120796,7 @@
           },
           {
             "label": "Principal atualizado",
-            "value": "92652507.88682"
+            "value": "92658986.9832"
           },
           {
             "label": "PMT da linha atual",
@@ -351939,11 +351939,11 @@
         }
       ],
       "summary": {
-        "current_balance": 95150738.31626,
-        "current_principal": 92652507.88682,
-        "current_pu_cheio": 1106.40393391,
-        "current_pu_vazio": 1106.40393391,
-        "current_pu_juros": 29.04919104,
+        "current_balance": 95191155.28562,
+        "current_principal": 92658986.9832,
+        "current_pu_cheio": 1106.87389867,
+        "current_pu_vazio": 1106.87389867,
+        "current_pu_juros": 29.44381747,
         "current_pu_amort": 0.0,
         "current_payment": 0.0,
         "total_interest": 127258175.05,
@@ -351953,10 +351953,10 @@
         "next_payment_amount": 5678361.45,
         "next_interest_amount": 4956274.84,
         "next_amortization_amount": 722086.61,
-        "last_event_date": "04/12/2026",
+        "last_event_date": "07/12/2026",
         "final_balance": 0.0,
-        "duration_years": 9.486243068472183,
-        "wal_years": 11.214568990636142,
+        "duration_years": 9.483505217685051,
+        "wal_years": 11.211831139849009,
         "tir_annual_pct": 9.22953112343704,
         "tir_monthly_pct": 0.7383900226449525,
         "contracted_rate_label": "IPCA + 9,3515%",
@@ -352085,13 +352085,13 @@
             "amount": 2899160.6762444377
           }
         ],
-        "monthly_balance_variation": 161495.32359999418,
-        "monthly_balance_update": 25910.862599998713,
-        "monthly_balance_interest": 135584.46099999547,
+        "monthly_balance_variation": 201912.29296000302,
+        "monthly_balance_update": 32389.95897999406,
+        "monthly_balance_interest": 169522.33398000896,
         "monthly_balance_amortization": 0,
         "monthly_balance_premium": 0,
         "monthly_balance_reference_date": "30/11/2026",
-        "monthly_balance_current_date": "04/12/2026",
+        "monthly_balance_current_date": "07/12/2026",
         "monthly_balance_update_label": "Atualização IPCA"
       },
       "timeline": [
@@ -352513,7 +352513,7 @@
           },
           {
             "label": "Saldo atual",
-            "value": "25494432.819312"
+            "value": "25506745.385208"
           },
           {
             "label": "Próximo PMT",
@@ -352523,15 +352523,15 @@
         "pu_fields": [
           {
             "label": "PU cheio",
-            "value": "1118.17687804"
+            "value": "1118.71690286"
           },
           {
             "label": "PU vazio",
-            "value": "1118.17687804"
+            "value": "1118.71690286"
           },
           {
             "label": "PU juros",
-            "value": "34.09710891"
+            "value": "34.56132513"
           },
           {
             "label": "PU amortização",
@@ -352539,7 +352539,7 @@
           },
           {
             "label": "Principal atualizado",
-            "value": "24717018.736164"
+            "value": "24718747.172244"
           },
           {
             "label": "PMT da linha atual",
@@ -583682,11 +583682,11 @@
         }
       ],
       "summary": {
-        "current_balance": 25494432.819312,
-        "current_principal": 24717018.736164,
-        "current_pu_cheio": 1118.17687804,
-        "current_pu_vazio": 1118.17687804,
-        "current_pu_juros": 34.09710891,
+        "current_balance": 25506745.385208,
+        "current_principal": 24718747.172244,
+        "current_pu_cheio": 1118.71690286,
+        "current_pu_vazio": 1118.71690286,
+        "current_pu_juros": 34.56132513,
         "current_pu_amort": 0.0,
         "current_payment": 0.0,
         "total_interest": 31783444.16,
@@ -583696,10 +583696,10 @@
         "next_payment_amount": 2986717.65,
         "next_interest_amount": 1567218.26,
         "next_amortization_amount": 1419499.39,
-        "last_event_date": "04/12/2026",
+        "last_event_date": "07/12/2026",
         "final_balance": 0.0,
-        "duration_years": 8.84126585389588,
-        "wal_years": 9.887747720580274,
+        "duration_years": 8.838528003108747,
+        "wal_years": 9.885009869793143,
         "tir_annual_pct": 10.799329805904085,
         "tir_monthly_pct": 0.8582498563043384,
         "contracted_rate_label": "IPCA + 10,9659%",
@@ -583828,13 +583828,13 @@
             "amount": 4937916.011911644
           }
         ],
-        "monthly_balance_variation": 49190.556083999574,
-        "monthly_balance_update": 6912.2712120004,
-        "monthly_balance_interest": 42278.284871999174,
+        "monthly_balance_variation": 61503.12198000029,
+        "monthly_balance_update": 8640.707292001694,
+        "monthly_balance_interest": 52862.41468799859,
         "monthly_balance_amortization": 0,
         "monthly_balance_premium": 0,
         "monthly_balance_reference_date": "30/11/2026",
-        "monthly_balance_current_date": "04/12/2026",
+        "monthly_balance_current_date": "07/12/2026",
         "monthly_balance_update_label": "Atualização IPCA"
       },
       "timeline": [
@@ -811733,7 +811733,7 @@
       "id": "axsgoias",
       "label": "AXS Goiás",
       "full_name": "AXS Goiás - Emissão 1 / Série ÚNICA",
-      "current_balance": 271214964.69844,
+      "current_balance": 271367520.18712,
       "next_payment_amount": 22845416.45,
       "total_interest": 361229215.54,
       "total_amortization": 492880667.43,
@@ -811745,7 +811745,7 @@
       "id": "axs06",
       "label": "AXS 06",
       "full_name": "AXS 06 - Consolidado / 1ª + 2ª Emissão",
-      "current_balance": 218353776.2594419,
+      "current_balance": 218459171.49467844,
       "next_payment_amount": 12964935.72,
       "total_interest": 374142563.72,
       "total_amortization": 411322203.21999997,
@@ -811757,7 +811757,7 @@
       "id": "axs11",
       "label": "AXS 11",
       "full_name": "AXS 11 - Emissao 1 / Serie UNICA",
-      "current_balance": 201908677.9384,
+      "current_balance": 202024700.3935,
       "next_payment_amount": 14748255.65,
       "total_interest": 249030344.94,
       "total_amortization": 327905981.16,
@@ -811769,7 +811769,7 @@
       "id": "axs10",
       "label": "AXS 10",
       "full_name": "AXS - Emissão 2 / Série 1",
-      "current_balance": 176909814.02,
+      "current_balance": 177012012.08,
       "next_payment_amount": 17280986.77,
       "total_interest": 356690186.41,
       "total_amortization": 383951020.1,
@@ -811781,7 +811781,7 @@
       "id": "paxs12",
       "label": "AXS Participações",
       "full_name": "AXS Participações - Emissão 2 / Série Única",
-      "current_balance": 155756147.00316,
+      "current_balance": 155867777.730159,
       "next_payment_amount": 369566927.500485,
       "total_interest": 217667927.500485,
       "total_amortization": 151899000.0,
@@ -811793,7 +811793,7 @@
       "id": "axs04",
       "label": "AXS 04",
       "full_name": "AXS 4 - Emissao 139 / Serie UNICA",
-      "current_balance": 148829855.39568,
+      "current_balance": 148901914.10592,
       "next_payment_amount": 1981908.02,
       "total_interest": 163461163.43,
       "total_amortization": 216006914.42,
@@ -811805,7 +811805,7 @@
       "id": "axs08",
       "label": "AXS 08",
       "full_name": "AXS 08 - Emissao 1 / Serie UNICA",
-      "current_balance": 136262347.5336,
+      "current_balance": 136341925.9632,
       "next_payment_amount": 7635417.68,
       "total_interest": 178567013.95,
       "total_amortization": 208966478.21,
@@ -811817,7 +811817,7 @@
       "id": "axs01",
       "label": "AXS 01",
       "full_name": "AXS 01 - Refi / 2 Series",
-      "current_balance": 120645171.13557199,
+      "current_balance": 120697900.670828,
       "next_payment_amount": 8665079.1,
       "total_interest": 159041619.21,
       "total_amortization": 217294795.15,
@@ -811829,7 +811829,7 @@
       "id": "axs09",
       "label": "AXS 09",
       "full_name": "AXS ENERGIA 09 - Emissao 1 / Serie UNICA",
-      "current_balance": 111890117.66361,
+      "current_balance": 111955382.34615,
       "next_payment_amount": 8855028.65,
       "total_interest": 112951400.88,
       "total_amortization": 157833298.44,
@@ -811841,7 +811841,7 @@
       "id": "axs03",
       "label": "AXS 03",
       "full_name": "AXS III - Emissao 78 / Serie UNICA",
-      "current_balance": 111039090.93362,
+      "current_balance": 111092852.552,
       "next_payment_amount": 1291813.05,
       "total_interest": 127253083.68,
       "total_amortization": 160346969.69,
@@ -811853,7 +811853,7 @@
       "id": "axs05",
       "label": "AXS 05",
       "full_name": "AXS 05 - 2a Emissao / 2 Series",
-      "current_balance": 95633378.462728,
+      "current_balance": 95675444.75837201,
       "next_payment_amount": 8138576.52,
       "total_interest": 112141679.44,
       "total_amortization": 165175346.44,
@@ -811865,7 +811865,7 @@
       "id": "axs02",
       "label": "AXS 02",
       "full_name": "AXS 02 - Consolidado CRI + Debenture",
-      "current_balance": 86639131.31095,
+      "current_balance": 86685144.34279999,
       "next_payment_amount": 1692885.07,
       "total_interest": 94419137.32,
       "total_amortization": 130794225.22,
@@ -811877,7 +811877,7 @@
       "id": "axs07",
       "label": "AXS 07",
       "full_name": "AXS VII - Emissao 1 / Serie UNICA",
-      "current_balance": 71107924.50079,
+      "current_balance": 71148177.483585,
       "next_payment_amount": 1327767.78,
       "total_interest": 47640151.96,
       "total_amortization": 96997428.8,
@@ -811886,6 +811886,6 @@
       "badge": "DEB"
     }
   ],
-  "generated_at": "06/12/2026 19:35:17",
-  "generated_at_iso": "2026-12-06T19:35:17"
+  "generated_at": "07/12/2026 08:00:06",
+  "generated_at_iso": "2026-12-07T08:00:06"
 }
