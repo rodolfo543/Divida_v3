@@ -836,7 +836,8 @@
           "kind": "dependent",
           "message": "A fórmula e os parâmetros do fundo aguardam confirmação em fonte pública."
         },
-        "pendingBalance": true
+        "pendingBalance": true,
+        "ending": "22-9"
       },
       {
         "name": "Conta Vinculada Consórcio",
@@ -849,7 +850,8 @@
             "clause": "Contas vinculadas na definição do serviço da dívida",
             "page": 100
           }
-        ]
+        ],
+        "ending": "06-1"
       },
       {
         "name": "Conta Vinculada Emissora",
@@ -867,7 +869,8 @@
             "clause": "Contas vinculadas na definição do serviço da dívida",
             "page": 100
           }
-        ]
+        ],
+        "ending": "09-2"
       }
     ],
     "bank": {
@@ -929,7 +932,8 @@
           "kind": "dependent",
           "message": "A fórmula e os parâmetros do fundo aguardam confirmação em fonte pública."
         },
-        "pendingBalance": true
+        "pendingBalance": true,
+        "ending": "11-9"
       },
       {
         "name": "Conta Vinculada Consórcio",
@@ -942,7 +946,8 @@
             "clause": "Contas vinculadas na definição do serviço da dívida",
             "page": 100
           }
-        ]
+        ],
+        "ending": "15-7"
       },
       {
         "name": "Conta Vinculada Emissora",
@@ -960,7 +965,8 @@
             "clause": "Contas vinculadas na definição do serviço da dívida",
             "page": 100
           }
-        ]
+        ],
+        "ending": "10-2"
       }
     ],
     "bank": {
@@ -1204,7 +1210,8 @@
             "page": 64
           }
         ],
-        "pendingBalance": true
+        "pendingBalance": true,
+        "ending": "45-9"
       },
       {
         "name": "Conta Vinculada Consórcio",
@@ -1218,7 +1225,8 @@
             "page": 46
           }
         ],
-        "pendingBalance": true
+        "pendingBalance": true,
+        "ending": "65-4"
       },
       {
         "name": "Conta Vinculada Fundo de Obras",
@@ -1254,7 +1262,8 @@
             "clause": "Condições de distribuição · cláusula 8.1.1(ix)",
             "page": 45
           }
-        ]
+        ],
+        "ending": "48-0"
       }
     ],
     "bank": {
@@ -1322,7 +1331,8 @@
           "kind": "dependent",
           "message": "O valor do fundo estático aguarda confirmação em fonte pública."
         },
-        "pendingBalance": true
+        "pendingBalance": true,
+        "ending": "92-7"
       },
       {
         "name": "Conta de livre circulação do Emissor",
@@ -1339,7 +1349,8 @@
         "balance": {
           "kind": "dependent",
           "message": "A escritura exige mais de R$ 250.000,00 de recursos disponíveis após a distribuição, quando a cláusula se aplica."
-        }
+        },
+        "ending": "02-3"
       }
     ],
     "bank": {
@@ -1384,7 +1395,8 @@
           "kind": "dependent",
           "message": "A fórmula e o final da conta aguardam confirmação em documentos públicos."
         },
-        "pendingBalance": true
+        "pendingBalance": true,
+        "ending": "08-7"
       },
       {
         "name": "Conta Vinculada Emissora",
@@ -1397,7 +1409,8 @@
             "clause": "Recebíveis de O&M e identificação da conta",
             "page": 2
           }
-        ]
+        ],
+        "ending": "07-0"
       },
       {
         "name": "Conta Vinculada Fundo de Obras",
@@ -1415,7 +1428,8 @@
             "clause": "Contas objeto da cessão",
             "page": 2
           }
-        ]
+        ],
+        "ending": "09-4"
       }
     ]
   },
@@ -1450,7 +1464,8 @@
           "kind": "dependent",
           "message": "O parâmetro do Saldo Mínimo Proventos aguarda confirmação em fonte pública."
         },
-        "pendingBalance": true
+        "pendingBalance": true,
+        "ending": "860"
       }
     ],
     "bank": {
