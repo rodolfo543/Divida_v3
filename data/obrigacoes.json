@@ -275,7 +275,7 @@
       }
     },
     "bank": {
-      "detail": "Banco depositário Santander. Agência e número foram confrontados com a escritura e o relatório de garantias. Os finais confirmados constam ao lado de cada conta.",
+      "detail": "Santander é o banco depositário identificado na escritura. Os finais foram conferidos nos documentos e com o Financeiro.",
       "references": [
         {
           "source": "escritura",
@@ -389,7 +389,8 @@
           "code": "AXSU11",
           "count": 3,
           "cash": "500000.00"
-        }
+        },
+        "ending": "17-3"
       },
       {
         "name": "Conta Vinculada Fundo de Obra e de Reserva de Obra",
@@ -411,7 +412,8 @@
         "balance": {
           "kind": "dependent",
           "message": "O saldo exigido depende das liberações e dos marcos de obra. O valor inicial não mede o saldo necessário hoje."
-        }
+        },
+        "ending": "15-0"
       }
     ]
   },
@@ -1154,7 +1156,7 @@
         "name": "Fundo de Liquidez Estático",
         "purpose": "Mantém a reserva para o serviço da dívida nas hipóteses previstas para o fundo estático.",
         "rule": "Uma próxima PMT ordinária",
-        "detail": "O relatório da Vórtx associa este final ao fundo estático. A conta de destino requer validação antes de movimentar.",
+        "detail": "O relatório da Vórtx identifica o Fundo de Liquidez Estático nesta conta.",
         "references": [
           {
             "source": "relatorio",
@@ -1169,7 +1171,7 @@
           "count": 1,
           "basis": "ordinary",
           "label": "Saldo mínimo projetado do fundo estático",
-          "detail": "A projeção considera uma próxima PMT. A identificação operacional da conta está em conferência."
+          "detail": "A projeção considera uma próxima PMT ordinária."
         }
       },
       {
@@ -1232,7 +1234,7 @@
         "name": "Conta Vinculada Fundo de Obras",
         "purpose": "Recebe os recursos da integralização da emissão.",
         "rule": "Liberação condicionada",
-        "detail": "A escritura remete a utilização dos recursos à cessão fiduciária.",
+        "detail": "O Financeiro confirmou que esta conta também é usada pelo Fundo de Liquidez Estático. A utilização dos recursos segue as condições da cessão fiduciária.",
         "references": [
           {
             "source": "escritura",
@@ -1244,7 +1246,8 @@
             "clause": "Contas da Emissora",
             "page": 3
           }
-        ]
+        ],
+        "ending": "47-3"
       },
       {
         "name": "Conta Vinculada Pagamentos Restritos",
@@ -1280,20 +1283,7 @@
           "page": 1
         }
       ]
-    },
-    "checks": [
-      {
-        "title": "Conta de destino do fundo estático",
-        "detail": "O relatório de garantias é a referência pública para a identificação apresentada. Confirme a conta de destino antes de autorizar movimentações.",
-        "references": [
-          {
-            "source": "relatorio",
-            "clause": "Identificação no relatório de garantias",
-            "page": 1
-          }
-        ]
-      }
-    ]
+    }
   },
   "axs10": {
     "instrument": "AXS412 · 2ª emissão · 1ª série",
