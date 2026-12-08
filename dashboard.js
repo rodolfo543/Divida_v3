@@ -739,6 +739,7 @@ function getTableHeaders(payload) {
     }
     return headers;
   }
+  const showAmex = payload?.operation?.id === "axs02";
   return [
     "Data",
     "Tipo",
@@ -746,9 +747,9 @@ function getTableHeaders(payload) {
     "PU cheio",
     "PU vazio",
     "PU juros",
-    "PU amort.",
+    showAmex ? "PU amort. total" : "PU amort.",
     "Juros R$",
-    "Amort. R$",
+    ...(showAmex ? ["Amort. ordinária R$", "AMEX R$"] : ["Amort. R$"]),
     "PMT total",
     "Principal",
     "Saldo",
@@ -789,20 +790,26 @@ function getTableRowsForExport(payload, selectedRows = null) {
   }
 
   const tableSeries = selectedRows || payload?.table_series || payload?.series || [];
-  return tableSeries.map((item) => [
-    item.date || "-",
-    item.component_label || "-",
-    item.label || "-",
-    item.pu_cheio !== null ? formatNumber(item.pu_cheio, 8) : "-",
-    item.pu_vazio !== null ? formatNumber(item.pu_vazio, 8) : "-",
-    item.pu_juros !== null ? formatNumber(item.pu_juros, 8) : "-",
-    item.pu_amort !== null ? formatNumber(item.pu_amort, 8) : "-",
-    formatCurrency(item.interest),
-    formatCurrency(item.amortization),
-    formatCurrency(item.payment),
-    formatCurrency(item.principal),
-    formatCurrency(item.balance),
-  ]);
+  const showAmex = payload?.operation?.id === "axs02";
+  return tableSeries.map((item) => {
+    const extra = showAmex ? toNumber(item.raw?.["Amort_Extraordinaria_R$"]) : null;
+    const ordinary = extra === null ? null : item.amortization - extra;
+    return [
+      item.date || "-",
+      item.component_label || "-",
+      item.label || "-",
+      item.pu_cheio !== null ? formatNumber(item.pu_cheio, 8) : "-",
+      item.pu_vazio !== null ? formatNumber(item.pu_vazio, 8) : "-",
+      item.pu_juros !== null ? formatNumber(item.pu_juros, 8) : "-",
+      item.pu_amort !== null ? formatNumber(item.pu_amort, 8) : "-",
+      formatCurrency(item.interest),
+      formatCurrency(showAmex ? ordinary : item.amortization),
+      ...(showAmex ? [formatCurrency(extra)] : []),
+      formatCurrency(item.payment),
+      formatCurrency(item.principal),
+      formatCurrency(item.balance),
+    ];
+  });
 }
 
 const tableWindow = { rows: [], payload: null, key: "", frame: null };
