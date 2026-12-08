@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Obrigações · AXS Energia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./dashboard.css">
+  <link rel="stylesheet" href="./finance-pages.css">
+  <link rel="stylesheet" href="./navigation.css">
+  <link rel="stylesheet" href="./obrigacoes.css">
+  <script defer src="./calendario-core.js"></script>
+  <script defer src="./finance-common.js"></script>
+  <script defer src="./obrigacoes.js"></script>
+</head>
+<body class="finance-page obligations-page">
+  <div class="finance-shell obligations-shell">
+    <nav class="workspace-nav" aria-label="Áreas do dashboard"><a class="workspace-brand" href="./index.html" aria-label="AXS Energia · página inicial"><img src="./axs-logo-header.png" alt="AXS Energia" width="126" height="62"></a><div><a href="./index.html">Cálculos</a><a href="./vortx.html">Conciliação Vórtx</a><a href="./calendario.html">Calendário</a><a href="./recomposicao.html">Recomposição</a><a href="./obrigacoes.html" aria-current="page">Obrigações</a><a href="./documentos.html">Documentação</a></div></nav>
+    <header class="obligations-hero">
+      <div>
+        <h1>Obrigações</h1>
+        <p>Saldos mínimos projetados e contas vinculadas por operação.</p>
+      </div>
+      <span class="obligation-badge" id="reviewBadge" hidden>Prévia para revisão</span>
+    </header>
+    <p id="obligationsStatus" class="finance-status" role="status">Carregando operações…</p>
+    <main id="obligationsContent" hidden>
+      <div class="obligations-layout">
+        <aside class="operation-picker finance-panel" aria-label="Operações">
+          <div class="operation-picker-heading">
+            <h2>Operações</h2>
+            <p id="operationCount"></p>
+          </div>
+          <label for="operationSelect">Selecionar operação
+            <select id="operationSelect"></select>
+          </label>
+          <div id="operationList" aria-label="Selecionar operação"></div>
+        </aside>
+        <div class="obligation-detail">
+          <section class="operation-overview" aria-labelledby="operationTitle">
+            <div>
+              <p id="operationInstrument"></p>
+              <h2 id="operationTitle"></h2>
+            </div>
+            <span class="obligation-badge" id="operationStatus"></span>
+          </section>
+          <div id="operationDetail" aria-live="polite"></div>
+          <section class="finance-panel review-comments" id="reviewComments" aria-labelledby="reviewTitle" hidden>
+            <h2 id="reviewTitle">Comentários da revisão</h2>
+            <p>As anotações ficam neste navegador. Baixe um arquivo com os comentários de todas as operações para compartilhar.</p>
+            <label for="reviewText"><span>Seu comentário sobre <span id="reviewOperation"></span></span>
+              <textarea id="reviewText" rows="3" maxlength="4000" placeholder="Ex.: incluir a referência de uma cláusula pública."></textarea>
+            </label>
+            <div class="review-actions">
+              <button class="secondary-button" type="button" id="reviewDownload">Baixar comentários</button>
+              <span role="status" id="reviewStatus"></span>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

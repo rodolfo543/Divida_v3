@@ -149,7 +149,8 @@ def sync_frontend_assets() -> None:
     for filename in ("vortx.html", "vortx.css", "vortx.js", "vortx-core.js", "navigation.css",
                      "calendario.html", "calendario.css", "calendario.js", "calendario-core.js",
                      "finance-common.js", "finance-pages.css", "recomposicao.html", "recomposicao.js",
-                     "documentos.html", "documentos.css", "documentos.js", "documents-core.js"):
+                     "documentos.html", "documentos.css", "documentos.js", "documents-core.js",
+                     "obrigacoes.html", "obrigacoes.css", "obrigacoes.js", "data/obrigacoes.json"):
         content = (ROOT_DIR / filename).read_text(encoding="utf-8")
         if filename.endswith(".html"):
             content = with_navigation(content, filename)

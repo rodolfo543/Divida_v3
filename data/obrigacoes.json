@@ -1,0 +1,1446 @@
+{
+  "axsgoias": {
+    "instrument": "AXS311 · 1ª emissão · série única",
+    "status": "Mapeamento inicial",
+    "sources": {
+      "escritura": {
+        "label": "2º aditamento à escritura · Vórtx",
+        "href": "./assets/documents/axsgoias-segundo-aditamento-20261110.pdf"
+      },
+      "consorcio": {
+        "label": "Ata pública do Consórcio · Central de Balanços",
+        "href": "https://centraldebalancos.estaleiro.serpro.gov.br/centralbalancos/servicesapi/api/Demonstracao/pdf/165041#page=2"
+      },
+      "emissora": {
+        "label": "Ata pública da Emissora · Diário da Manhã",
+        "href": "https://dmacervo.com.br/storage/edicoes/2024-09-26%2021%3A49%3A29.pdf#page=5"
+      }
+    },
+    "bank": {
+      "detail": "As atas identificam o Santander como banco depositário. Agência e número das contas de Goiás seguem sem confirmação em fonte pública.",
+      "references": [
+        {
+          "source": "emissora",
+          "clause": "Contas da Emissora"
+        },
+        {
+          "source": "consorcio",
+          "clause": "Conta do Consórcio"
+        }
+      ]
+    },
+    "accounts": [
+      {
+        "name": "Conta Vinculada Consórcio",
+        "purpose": "Receber os direitos creditórios dos consorciados vinculados à operação.",
+        "movement": "Titularidade do Consórcio, conforme a ata de deliberação.",
+        "rule": "Regra de saldo pendente",
+        "pendingBalance": true,
+        "detail": "A ata remete os detalhes operacionais ao contrato de cessão fiduciária e ao contrato de depósito.",
+        "references": [
+          {
+            "source": "consorcio",
+            "clause": "Deliberações (i) e (ii)"
+          }
+        ]
+      },
+      {
+        "name": "Conta Vinculada Emissora",
+        "purpose": "Receber as indenizações de seguro previstas na escritura e os recebíveis de operação e manutenção descritos na ata.",
+        "rule": "Regra de saldo pendente",
+        "pendingBalance": true,
+        "detail": "A regra de saldo e as demais entradas e saídas dependem de confirmação em fonte pública.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Cláusulas 9.1(v) e 7.3.2",
+            "page": 72
+          },
+          {
+            "source": "emissora",
+            "clause": "Deliberação (ii)(c)"
+          }
+        ]
+      },
+      {
+        "name": "Conta Vinculada Fundo de Liquidez",
+        "purpose": "Receber os valores de certos resgates antecipados e amortizações extraordinárias obrigatórias para repasse aos debenturistas.",
+        "rule": "Regra de saldo pendente",
+        "pendingBalance": true,
+        "detail": "A escritura estabelece a conta para esses pagamentos. O saldo exigido e a fórmula de recomposição dependem de confirmação em fonte pública.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Cláusula 7.3.5",
+            "page": 48
+          }
+        ]
+      },
+      {
+        "name": "Conta Vinculada Fundo de Obras",
+        "purpose": "Receber e reter os recursos da integralização das debêntures.",
+        "rule": "Liberação condicionada",
+        "detail": "A escritura remete as condições de utilização e liberação à cessão fiduciária. O saldo aplicável depende de confirmação em fonte pública.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Cláusula 6.9.2",
+            "page": 23
+          }
+        ]
+      },
+      {
+        "name": "Conta Vinculada Pagamentos Restritos",
+        "purpose": "Pagar distribuições aos acionistas na fase em que a escritura exige o uso desta conta.",
+        "rule": "R$ 5 milhões após a distribuição",
+        "detail": "A escritura exige adimplência além do saldo. A redação menciona 15/06/2027 nas duas fases. Para essa data, confirme o marco com o agente fiduciário.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Cláusula 8.1.1(ix)",
+            "page": 55
+          }
+        ],
+        "balance": {
+          "kind": "conditional",
+          "amount": "5000000.00",
+          "transition": "2027-06-15"
+        }
+      }
+    ]
+  },
+  "axs08": {
+    "instrument": "AXS811 · 1ª emissão · série única",
+    "status": "Mapeamento inicial",
+    "sources": {
+      "cessao": {
+        "label": "Cessão fiduciária · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXS811&document=569460"
+      }
+    },
+    "bank": {
+      "detail": "Banco depositário Santander. Os finais abaixo correspondem às contas identificadas na cessão fiduciária pública.",
+      "references": [
+        {
+          "source": "cessao",
+          "clause": "Definições (i) e (iii) a (viii)",
+          "page": 5
+        }
+      ]
+    },
+    "accounts": [
+      {
+        "name": "Conta Vinculada Fundo de Liquidez",
+        "purpose": "Mantém o fundo estático e a formação mensal do fundo dinâmico na mesma conta.",
+        "rule": "1 PMT + formação mensal de 1/6",
+        "detail": "O fundo dinâmico é verificado no dia 12 de cada mês. O estático é verificado no dia útil seguinte a cada pagamento.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Definições (xviii) a (xx)",
+            "page": 7
+          },
+          {
+            "source": "cessao",
+            "clause": "Cláusulas 5.1 e 5.2",
+            "page": 23
+          }
+        ],
+        "ending": "41-3",
+        "balance": {
+          "kind": "monthly_reserve",
+          "code": "AXS811"
+        }
+      },
+      {
+        "name": "Conta Vinculada Consórcio",
+        "purpose": "Recebe os direitos creditórios do Consórcio.",
+        "rule": "Regra de saldo a conferir",
+        "detail": "As transferências seguem a ordem prevista no contrato.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Definição (iii) e cláusula 4.1",
+            "page": 5
+          }
+        ],
+        "ending": "39-6",
+        "pendingBalance": true
+      },
+      {
+        "name": "Conta Vinculada Emissora",
+        "purpose": "Recebe os recebíveis de locação e demais direitos cedidos pela Emissora.",
+        "rule": "Regra de saldo a conferir",
+        "detail": "A conta dá origem aos repasses para a composição dos fundos.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Definição (v)",
+            "page": 6
+          },
+          {
+            "source": "cessao",
+            "clause": "Cláusula 4.1",
+            "page": 18
+          }
+        ],
+        "ending": "40-6",
+        "pendingBalance": true
+      },
+      {
+        "name": "Conta Vinculada Fundo de Obras",
+        "purpose": "Recebe recursos destinados ao projeto e à constituição inicial do fundo estático.",
+        "rule": "Liberação condicionada",
+        "detail": "Os desembolsos dependem das condições de liberação do fundo.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Definição (xxi)",
+            "page": 7
+          },
+          {
+            "source": "cessao",
+            "clause": "Cláusula 5.3",
+            "page": 24
+          }
+        ],
+        "ending": "42-0"
+      },
+      {
+        "name": "Conta Vinculada Pagamentos Restritos",
+        "purpose": "Recebe remanescentes sujeitos à ordem de pagamentos.",
+        "rule": "Distribuição condicionada",
+        "detail": "A liberação depende das condições previstas na cessão e na escritura.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Definição (viii)",
+            "page": 6
+          },
+          {
+            "source": "cessao",
+            "clause": "Cláusula 4.2",
+            "page": 19
+          }
+        ],
+        "ending": "15-3"
+      }
+    ]
+  },
+  "axs07": {
+    "instrument": "AXSU11 · 1ª emissão · série única",
+    "status": "Mapeamento inicial",
+    "sources": {
+      "escritura": {
+        "label": "Escritura de emissão · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXSU11&document=550379"
+      },
+      "garantias": {
+        "label": "Relatório de garantias de 25/05/2026 · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXSU11&document=728653"
+      }
+    },
+    "bank": {
+      "detail": "Banco depositário Santander. Agência e número foram confrontados com a escritura e o relatório de garantias. Os finais confirmados constam ao lado de cada conta.",
+      "references": [
+        {
+          "source": "escritura",
+          "clause": "Cláusula 4.22",
+          "page": 33
+        }
+      ]
+    },
+    "accounts": [
+      {
+        "name": "Conta Vinculada Fundo de Liquidez",
+        "purpose": "Mantém a reserva para as amortizações programadas e os juros das debêntures.",
+        "rule": "Três próximas PMTs",
+        "detail": "Verificação mensal pelo agente fiduciário, dois dias úteis antes do pagamento.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Cláusula 5.1.2",
+            "page": 42
+          },
+          {
+            "source": "garantias",
+            "clause": "Identificação da conta",
+            "page": 1
+          }
+        ],
+        "balance": {
+          "kind": "next_payments",
+          "code": "AXSU11",
+          "count": 3
+        },
+        "ending": "19-7"
+      },
+      {
+        "name": "Conta Vinculada Saldo Mínimo Caixa",
+        "purpose": "Recebe os recursos destinados ao saldo mínimo de caixa da Emissora.",
+        "rule": "R$ 500 mil",
+        "detail": "A escritura prevê recomposição quando o saldo da conta está abaixo do mínimo.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Cláusula 4.8.3(iv)",
+            "page": 17
+          },
+          {
+            "source": "escritura",
+            "clause": "Cláusula 4.8.8",
+            "page": 21
+          },
+          {
+            "source": "garantias",
+            "clause": "Identificação da conta",
+            "page": 1
+          }
+        ],
+        "balance": {
+          "kind": "fixed",
+          "code": "AXSU11",
+          "amount": "500000.00"
+        },
+        "ending": "18-0"
+      },
+      {
+        "name": "Conta Vinculada Consórcio",
+        "purpose": "Conta de titularidade do consórcio, movimentada conforme a cascata.",
+        "rule": "Retenção para CUSD e aluguel",
+        "detail": "A prioridade é o pagamento do CUSD e, em seguida, a constituição do aluguel do mês seguinte. O excedente segue para a Conta Vinculada Fluxo conforme a cascata.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Ordem de retenção · cláusula 4.8.6(i)",
+            "page": 18
+          },
+          {
+            "source": "escritura",
+            "clause": "Identificação · cláusula 4.8.9(i)",
+            "page": 21
+          }
+        ],
+        "ending": "12-4",
+        "pendingBalance": true,
+        "balance": {
+          "kind": "dependent",
+          "message": "A retenção depende do CUSD e do aluguel do mês seguinte. Os valores necessários para calcular essa data não foram confirmados em fonte pública."
+        }
+      },
+      {
+        "name": "Conta Vinculada Fluxo",
+        "purpose": "Recebe os recursos de liquidação da debênture e do Contrato de Locação.",
+        "rule": "Retenção conforme notificação do agente fiduciário",
+        "detail": "Obrigações garantidas do mês seguinte, mínimo do fundo de liquidez e saldo mínimo de caixa. Os repasses aos fundos seguem a cascata.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Cláusula 4.8.6",
+            "page": 18
+          },
+          {
+            "source": "escritura",
+            "clause": "Notificação do montante · cláusula 4.8.6(v)",
+            "page": 19
+          },
+          {
+            "source": "escritura",
+            "clause": "Definição da conta · cláusula 4.8.9(ii)",
+            "page": 21
+          }
+        ],
+        "balance": {
+          "kind": "retention",
+          "code": "AXSU11",
+          "count": 3,
+          "cash": "500000.00"
+        }
+      },
+      {
+        "name": "Conta Vinculada Fundo de Obra e de Reserva de Obra",
+        "purpose": "Recebe os recursos do Fundo de Obras e do Fundo de Reserva Obras.",
+        "rule": "Saldo sujeito a liberações",
+        "detail": "O fundo de reserva de obras teve valor inicial de R$ 20 milhões, com liberações vinculadas às condições contratuais. A conta poderá ser descontinuada quando os fundos forem integralmente liberados.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Constituição e liberações · cláusulas 5.2 e 5.3",
+            "page": 44
+          },
+          {
+            "source": "escritura",
+            "clause": "Descontinuação · cláusula 4.8.9.2",
+            "page": 22
+          }
+        ],
+        "balance": {
+          "kind": "dependent",
+          "message": "O saldo exigido depende das liberações e dos marcos de obra. O valor inicial não mede o saldo necessário hoje."
+        }
+      }
+    ]
+  },
+  "axs03": {
+    "instrument": "22K1397969 · CRI Opea · 78ª emissão",
+    "status": "Mapeamento inicial",
+    "sources": {
+      "termo": {
+        "label": "1º aditamento ao termo de securitização · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=22K1397969&document=401700"
+      }
+    },
+    "bank": {
+      "detail": "Conta no Itaú Unibanco, de titularidade da Opea e vinculada ao patrimônio separado desta emissão.",
+      "references": [
+        {
+          "source": "termo",
+          "clause": "Definição da Conta Centralizadora",
+          "page": 24
+        }
+      ]
+    },
+    "accounts": [
+      {
+        "name": "Conta Centralizadora",
+        "purpose": "Recebe os recursos da operação e mantém os fundos de liquidez, de despesas e, quando constituído, o fundo de obras.",
+        "ending": "85-4",
+        "rule": "Três próximas PMTs para liquidez e estimativa de despesas dos 12 meses subsequentes para despesas.",
+        "detail": "A verificação do Fundo de Liquidez é mensal, no primeiro dia do mês ou no dia útil seguinte. O Fundo de Obras segue condições próprias de liberação.",
+        "references": [
+          {
+            "source": "termo",
+            "clause": "Definição do mínimo do Fundo de Liquidez",
+            "page": 42
+          },
+          {
+            "source": "termo",
+            "clause": "Fundo de Liquidez · cláusula 10.9.1",
+            "page": 101
+          },
+          {
+            "source": "termo",
+            "clause": "Fundo de Despesas · cláusula 10.8.1",
+            "page": 99
+          },
+          {
+            "source": "termo",
+            "clause": "Fundo de Obras · cláusula 10.10",
+            "page": 102
+          }
+        ],
+        "balance": {
+          "kind": "combined",
+          "funds": [
+            {
+              "label": "Fundo de Liquidez",
+              "balance": {
+                "kind": "next_payments",
+                "code": "22K1397969",
+                "count": 3
+              }
+            },
+            {
+              "label": "Fundo de Despesas",
+              "balance": {
+                "kind": "dependent",
+                "message": "Depende do orçamento dos próximos 12 meses."
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "axs04": {
+    "instrument": "23F0046476 · CRI Opea · 139ª emissão",
+    "status": "Mapeamento inicial",
+    "sources": {
+      "termo": {
+        "label": "Termo de securitização · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=23F0046476&document=416564"
+      }
+    },
+    "bank": {
+      "detail": "Conta no Itaú Unibanco, de titularidade da Opea e vinculada ao patrimônio separado desta emissão.",
+      "references": [
+        {
+          "source": "termo",
+          "clause": "Definição da Conta Centralizadora",
+          "page": 13
+        }
+      ]
+    },
+    "accounts": [
+      {
+        "name": "Conta Centralizadora",
+        "purpose": "Recebe os recursos da operação e mantém os fundos de liquidez, de despesas e, quando constituído, o fundo de obras.",
+        "ending": "56-9",
+        "rule": "Três próximas PMTs para liquidez e R$ 50 mil para despesas.",
+        "detail": "A verificação do Fundo de Liquidez é mensal, no primeiro dia do mês ou no dia útil seguinte. O Fundo de Obras segue condições próprias de liberação.",
+        "references": [
+          {
+            "source": "termo",
+            "clause": "Definição do mínimo do Fundo de Liquidez",
+            "page": 29
+          },
+          {
+            "source": "termo",
+            "clause": "Fundo de Liquidez · cláusula 10.9.1",
+            "page": 90
+          },
+          {
+            "source": "termo",
+            "clause": "Fundo de Despesas · cláusula 10.8.1",
+            "page": 88
+          },
+          {
+            "source": "termo",
+            "clause": "Fundo de Obras · cláusula 10.10",
+            "page": 91
+          }
+        ],
+        "balance": {
+          "kind": "combined",
+          "funds": [
+            {
+              "label": "Fundo de Liquidez",
+              "balance": {
+                "kind": "next_payments",
+                "code": "23F0046476",
+                "count": 3
+              }
+            },
+            {
+              "label": "Fundo de Despesas",
+              "balance": {
+                "kind": "fixed",
+                "code": "23F0046476",
+                "amount": "50000.00"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "axs02": {
+    "instrument": "CRI 22L1467623 · Debênture AXSD11",
+    "status": "Mapeamento inicial",
+    "sources": {
+      "termo": {
+        "label": "1º aditamento ao termo de securitização · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=22L1467623&document=403236"
+      },
+      "obrascri": {
+        "label": "2º aditamento ao termo de securitização · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=22L1467623&document=551412"
+      },
+      "deb": {
+        "label": "3º aditamento à escritura de debêntures · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXSD11&document=525442"
+      },
+      "cessao": {
+        "label": "1º aditamento à cessão fiduciária · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXSD11&document=377753"
+      },
+      "compartilhamento": {
+        "label": "Contrato de compartilhamento de garantias · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=22L1467623&document=403235"
+      }
+    },
+    "bank": {
+      "detail": "Consórcio, Cooperativa e Escrow Debêntures usam o Santander. A Centralizadora do CRI é mantida no Itaú. Os recebíveis e as garantias são compartilhados conforme a ordem contratual, e cada título mantém seus fundos de pagamento na própria conta.",
+      "references": [
+        {
+          "source": "compartilhamento",
+          "clause": "Garantias compartilhadas",
+          "page": 8
+        },
+        {
+          "source": "cessao",
+          "clause": "Bancos e contas de arrecadação",
+          "page": 17
+        }
+      ]
+    },
+    "accounts": [
+      {
+        "name": "Conta Centralizadora do CRI",
+        "ending": "47-0",
+        "purpose": "Recebe os créditos imobiliários e mantém os fundos de PMT, despesas e obras do CRI.",
+        "rule": "Três próximas PMTs ordinárias do CRI e demais componentes da conta",
+        "detail": "O Fundo PMT é verificado no dia 1º de cada mês ou no dia útil seguinte. A conta também pode incluir recursos para recompor o Índice de Cobertura.",
+        "references": [
+          {
+            "source": "termo",
+            "clause": "Identificação da Conta Centralizadora",
+            "page": 19
+          },
+          {
+            "source": "termo",
+            "clause": "Valor mínimo e verificação do Fundo PMT",
+            "page": 103
+          },
+          {
+            "source": "termo",
+            "clause": "Amortização programada e remuneração na definição do fundo",
+            "page": 37
+          },
+          {
+            "source": "termo",
+            "clause": "Despesas · cláusula 11.1.1",
+            "page": 101
+          },
+          {
+            "source": "obrascri",
+            "clause": "Fundo de Obras · cláusula 11.3",
+            "page": 4
+          },
+          {
+            "source": "cessao",
+            "clause": "Componentes do saldo mínimo da centralizadora",
+            "page": 8
+          }
+        ],
+        "balance": {
+          "kind": "combined",
+          "highlight": "Mínimo projetado do Fundo PMT CRI",
+          "incomplete": "Saldo mínimo total da conta pendente.",
+          "detail": "A projeção do Fundo PMT CRI soma juros e amortizações programadas do CRI.",
+          "funds": [
+            {
+              "label": "Mínimo projetado do Fundo PMT CRI",
+              "balance": {
+                "kind": "next_payments",
+                "code": "22L1467623",
+                "count": 3,
+                "basis": "ordinary"
+              }
+            },
+            {
+              "label": "Fundo de Despesas CRI",
+              "balance": {
+                "kind": "dependent",
+                "message": "Despesas estimadas dos próximos 12 meses."
+              }
+            },
+            {
+              "label": "Fundo de Obras CRI",
+              "balance": {
+                "kind": "dependent",
+                "message": "Depende das liberações realizadas."
+              }
+            },
+            {
+              "label": "Índice de Cobertura",
+              "balance": {
+                "kind": "dependent",
+                "message": "Recomposição quando aplicável."
+              }
+            }
+          ]
+        },
+        "balanceReferences": [
+          {
+            "source": "termo",
+            "clause": "Amortização programada e remuneração na definição do fundo",
+            "page": 37
+          },
+          {
+            "source": "termo",
+            "clause": "Valor mínimo e verificação do Fundo PMT",
+            "page": 103
+          },
+          {
+            "source": "cessao",
+            "clause": "Componentes do saldo mínimo da centralizadora",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "name": "Conta Escrow Debêntures",
+        "ending": "29-6",
+        "purpose": "Mantém os fundos de PMT, despesas e obras da debênture AXSD11.",
+        "rule": "Três próximas PMTs ordinárias da debênture e demais componentes da conta",
+        "detail": "O Fundo PMT é verificado no dia 1º de cada mês ou no dia útil seguinte. A conta também pode incluir recursos para recompor o Índice de Cobertura.",
+        "references": [
+          {
+            "source": "deb",
+            "clause": "Identificação da Conta Escrow · cláusula 4.2.4",
+            "page": 24
+          },
+          {
+            "source": "deb",
+            "clause": "Componentes do saldo mínimo · cláusula 4.2.5",
+            "page": 25
+          },
+          {
+            "source": "deb",
+            "clause": "Fundo PMT · cláusula 5.2.2",
+            "page": 57
+          }
+        ],
+        "balance": {
+          "kind": "combined",
+          "highlight": "Mínimo projetado do Fundo PMT Debêntures",
+          "incomplete": "Saldo mínimo total da conta pendente.",
+          "detail": "A projeção do Fundo PMT Debêntures soma juros e amortizações programadas da AXSD11.",
+          "funds": [
+            {
+              "label": "Mínimo projetado do Fundo PMT Debêntures",
+              "balance": {
+                "kind": "next_payments",
+                "code": "AXSD11",
+                "count": 3,
+                "basis": "ordinary"
+              }
+            },
+            {
+              "label": "Fundo de Despesas Debêntures",
+              "balance": {
+                "kind": "dependent",
+                "message": "Despesas estimadas dos próximos 12 meses."
+              }
+            },
+            {
+              "label": "Fundo de Obras Debêntures",
+              "balance": {
+                "kind": "dependent",
+                "message": "Depende das liberações realizadas."
+              }
+            },
+            {
+              "label": "Índice de Cobertura",
+              "balance": {
+                "kind": "dependent",
+                "message": "Recomposição quando aplicável."
+              }
+            }
+          ]
+        },
+        "balanceReferences": [
+          {
+            "source": "deb",
+            "clause": "Fundo PMT · cláusula 5.2.2",
+            "page": 57
+          },
+          {
+            "source": "deb",
+            "clause": "Componentes do saldo mínimo · cláusula 4.2.5",
+            "page": 25
+          }
+        ]
+      },
+      {
+        "name": "Conta Vinculada Consórcio",
+        "ending": "00-2",
+        "purpose": "Recebe os créditos cedidos dos consorciados e alimenta a cascata de pagamentos.",
+        "rule": "Arrecadação compartilhada",
+        "detail": "Os repasses seguem a ordem prevista na cessão fiduciária.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Identificação da conta e regras da cascata",
+            "page": 17
+          }
+        ],
+        "balance": {
+          "kind": "dependent",
+          "message": "Valor mínimo próprio pendente de confirmação em fonte pública."
+        }
+      },
+      {
+        "name": "Conta Vinculada Cooperativa",
+        "ending": "00-3",
+        "purpose": "Recebe os créditos cedidos dos cooperados e alimenta a cascata de pagamentos.",
+        "rule": "Arrecadação compartilhada",
+        "detail": "Os repasses seguem a ordem prevista na cessão fiduciária.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Identificação da conta e regras da cascata",
+            "page": 17
+          }
+        ],
+        "balance": {
+          "kind": "dependent",
+          "message": "Valor mínimo próprio pendente de confirmação em fonte pública."
+        }
+      }
+    ]
+  },
+  "axs01": {
+    "instrument": "AXSA11 e AXSA21 · 1ª emissão · duas séries",
+    "status": "Mapa parcial",
+    "sources": {
+      "escritura": {
+        "label": "Escritura pública · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXSA11&document=678652"
+      }
+    },
+    "accounts": [
+      {
+        "name": "Conta Vinculada Fundo de Liquidez",
+        "purpose": "Vincula a reserva de liquidez da emissão.",
+        "rule": "Mínimo do fundo estático",
+        "detail": "A escritura remete o cálculo e a recomposição ao contrato de cessão fiduciária.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Contas vinculadas na definição do serviço da dívida",
+            "page": 100
+          },
+          {
+            "source": "escritura",
+            "clause": "Distribuição de Recursos · cláusula 8.1.2(xxiii)",
+            "page": 59
+          }
+        ],
+        "balance": {
+          "kind": "dependent",
+          "message": "A fórmula e os parâmetros do fundo aguardam confirmação em fonte pública."
+        },
+        "pendingBalance": true
+      },
+      {
+        "name": "Conta Vinculada Consórcio",
+        "purpose": "Conta da estrutura de arrecadação do Consórcio.",
+        "rule": "Movimentação vinculada",
+        "detail": "O detalhamento dos repasses depende da cessão fiduciária.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Contas vinculadas na definição do serviço da dívida",
+            "page": 100
+          }
+        ]
+      },
+      {
+        "name": "Conta Vinculada Emissora",
+        "purpose": "Recebe a integralização das debêntures e reúne recursos da Emissora vinculados à operação.",
+        "rule": "Movimentação vinculada",
+        "detail": "A utilização dos recursos segue os documentos da emissão.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Integralização na conta da Emissora",
+            "page": 14
+          },
+          {
+            "source": "escritura",
+            "clause": "Contas vinculadas na definição do serviço da dívida",
+            "page": 100
+          }
+        ]
+      }
+    ],
+    "bank": {
+      "detail": "O Santander é identificado na escritura como banco depositário, admitida outra instituição financeira autorizada.",
+      "references": [
+        {
+          "source": "escritura",
+          "clause": "Definição de Banco Depositário",
+          "page": 133
+        }
+      ]
+    },
+    "checks": [
+      {
+        "title": "Caixa mínimo na distribuição",
+        "detail": "Antes da primeira apuração do ICSD 2, a escritura exige caixa de R$ 3,5 milhões, com exceção da primeira distribuição. A partir dessa apuração, exige R$ 500 mil de caixa após a saída, ICSD 2 de pelo menos 1,20× e o fundo estático provisionado, entre as demais condições.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Distribuição de Recursos · cláusula 8.1.2(xxiii)",
+            "page": 59
+          }
+        ]
+      }
+    ]
+  },
+  "axs05": {
+    "instrument": "AXSC12 e AXSC22 · 2ª emissão · duas séries",
+    "status": "Mapa parcial",
+    "sources": {
+      "escritura": {
+        "label": "Escritura pública · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXSC12&document=679380"
+      },
+      "aditamento": {
+        "label": "1º aditamento · RI AXS",
+        "href": "https://apiri.axsenergia.com.br/storage/v1/object/public/documentos/documentos-cvm/1773333387691.pdf"
+      }
+    },
+    "accounts": [
+      {
+        "name": "Conta Vinculada Fundo de Liquidez",
+        "purpose": "Vincula a reserva de liquidez da emissão.",
+        "rule": "Mínimo do fundo estático",
+        "detail": "A escritura remete o cálculo e a recomposição ao contrato de cessão fiduciária.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Contas vinculadas na definição do serviço da dívida",
+            "page": 100
+          },
+          {
+            "source": "aditamento",
+            "clause": "Distribuição de Recursos · cláusula 8.1.2(xxiii)",
+            "page": 66
+          }
+        ],
+        "balance": {
+          "kind": "dependent",
+          "message": "A fórmula e os parâmetros do fundo aguardam confirmação em fonte pública."
+        },
+        "pendingBalance": true
+      },
+      {
+        "name": "Conta Vinculada Consórcio",
+        "purpose": "Conta da estrutura de arrecadação do Consórcio.",
+        "rule": "Movimentação vinculada",
+        "detail": "O detalhamento dos repasses depende da cessão fiduciária.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Contas vinculadas na definição do serviço da dívida",
+            "page": 100
+          }
+        ]
+      },
+      {
+        "name": "Conta Vinculada Emissora",
+        "purpose": "Recebe a integralização das debêntures e reúne recursos da Emissora vinculados à operação.",
+        "rule": "Movimentação vinculada",
+        "detail": "A utilização dos recursos segue os documentos da emissão.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Integralização na conta da Emissora",
+            "page": 14
+          },
+          {
+            "source": "escritura",
+            "clause": "Contas vinculadas na definição do serviço da dívida",
+            "page": 100
+          }
+        ]
+      }
+    ],
+    "bank": {
+      "detail": "O Santander é identificado na escritura como banco depositário, admitida outra instituição financeira autorizada.",
+      "references": [
+        {
+          "source": "escritura",
+          "clause": "Definição de Banco Depositário",
+          "page": 133
+        }
+      ]
+    },
+    "checks": [
+      {
+        "title": "Caixa mínimo na distribuição",
+        "detail": "Antes da primeira apuração do ICSD 2, a escritura exige caixa de R$ 3,5 milhões, com exceção da primeira distribuição. A partir dessa apuração, exige R$ 500 mil de caixa após a saída, ICSD 2 de pelo menos 1,20× e o fundo estático provisionado, entre as demais condições.",
+        "references": [
+          {
+            "source": "aditamento",
+            "clause": "Distribuição de Recursos · cláusula 8.1.2(xxiii)",
+            "page": 66
+          }
+        ]
+      }
+    ]
+  },
+  "axs06": {
+    "instrument": "AXSE11 e AXSE12 · 1ª e 2ª emissões",
+    "status": "Mapeamento inicial",
+    "sources": {
+      "cessao": {
+        "label": "Cessão fiduciária de 12/03/2026 · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXSE11&document=718338"
+      }
+    },
+    "accounts": [
+      {
+        "name": "Conta Vinculada Fundo de Liquidez",
+        "purpose": "Mantém os fundos estático e dinâmico para as duas emissões, numa única conta.",
+        "rule": "Próximas PMTs das duas emissões + composição mensal de 1/6",
+        "detail": "O prazo contratual para recompor o fundo estático é 15/09/2027. O fundo dinâmico é verificado no dia 12 de cada mês, a partir do início da retenção.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Identificação das contas",
+            "page": 4
+          },
+          {
+            "source": "cessao",
+            "clause": "Definições do fundo e do aporte",
+            "page": 5
+          },
+          {
+            "source": "cessao",
+            "clause": "Cláusulas 5.1.3 a 5.2.3",
+            "page": 23
+          }
+        ],
+        "ending": "53-4",
+        "balance": {
+          "kind": "shared_reserve",
+          "codes": [
+            "AXSE11",
+            "AXSE12"
+          ],
+          "end": "penultimate",
+          "deadline": "2027-09-15"
+        }
+      },
+      {
+        "name": "Conta Vinculada Pagamentos Restritos",
+        "purpose": "Mantém recursos sujeitos a liberação por central.",
+        "rule": "Retenção inicial condicionada e liberações por marcos",
+        "detail": "A cláusula prevê retenção única de R$ 17.087.254,00 no marco contratual. As liberações dependem da conclusão física de cada central e do valor previsto no Anexo III.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Identificação da conta",
+            "page": 4
+          },
+          {
+            "source": "cessao",
+            "clause": "Retenção inicial · cláusula 4.3.1(iv)",
+            "page": 19
+          },
+          {
+            "source": "cessao",
+            "clause": "Liberações por central · cláusula 4.3.1(v)",
+            "page": 20
+          }
+        ],
+        "ending": "51-0",
+        "balance": {
+          "kind": "dependent",
+          "message": "O valor remanescente depende do marco aplicável e das liberações comprovadas."
+        }
+      },
+      {
+        "name": "Conta Vinculada Consórcio",
+        "purpose": "Recebe os créditos do Consórcio e abastece os repasses previstos na cascata.",
+        "rule": "Retenções operacionais e locação",
+        "detail": "O contrato trata despesas de CUSD e montante de locação na ordem de movimentação.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Identificação da conta",
+            "page": 4
+          },
+          {
+            "source": "cessao",
+            "clause": "Ordem de movimentação · cláusula 4.3.1",
+            "page": 18
+          }
+        ],
+        "ending": "58-9"
+      },
+      {
+        "name": "Conta Vinculada Emissora",
+        "purpose": "Recebe recursos da Emissora e alimenta os repasses para os fundos.",
+        "rule": "Movimentação conforme cascata",
+        "detail": "Verificar as despesas operacionais, a retenção para liquidez e as condições de liberação antes de movimentar.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Identificação da conta",
+            "page": 4
+          },
+          {
+            "source": "cessao",
+            "clause": "Cascata de pagamentos · cláusula 4.3.1",
+            "page": 18
+          }
+        ],
+        "ending": "52-7"
+      }
+    ],
+    "bank": {
+      "detail": "O Santander é o banco depositário. A cessão pública identifica as quatro contas e define o fundo de liquidez compartilhado.",
+      "references": [
+        {
+          "source": "cessao",
+          "clause": "Banco depositário",
+          "page": 3
+        },
+        {
+          "source": "cessao",
+          "clause": "Definição das contas",
+          "page": 4
+        }
+      ]
+    },
+    "checks": [
+      {
+        "title": "Distribuição após uso do fundo estático",
+        "detail": "Se a reserva estática for usada para completar o aporte mensal, a cessão prevê recomposição em até seis meses e condiciona novas distribuições à recomposição.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Cláusula 5.2.1",
+            "page": 23
+          }
+        ]
+      }
+    ]
+  },
+  "axs09": {
+    "instrument": "AXS911 · 1ª emissão · série única",
+    "status": "Mapeamento inicial",
+    "sources": {
+      "relatorio": {
+        "label": "Relatório público de garantias · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXS911&document=728648"
+      },
+      "escritura": {
+        "label": "Escritura de emissão · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXS911&document=581157"
+      },
+      "ata": {
+        "label": "Ata pública da Emissora · Central de Balanços",
+        "href": "https://centraldebalancos.estaleiro.serpro.gov.br/centralbalancos/servicesapi/api/Demonstracao/pdf/165042"
+      }
+    },
+    "accounts": [
+      {
+        "name": "Fundo de Liquidez Estático",
+        "purpose": "Mantém a reserva para o serviço da dívida nas hipóteses previstas para o fundo estático.",
+        "rule": "Uma próxima PMT ordinária",
+        "detail": "O relatório da Vórtx associa este final ao fundo estático. A conta de destino requer validação antes de movimentar.",
+        "references": [
+          {
+            "source": "relatorio",
+            "clause": "Fundo Estático · identificação, cláusula 5.2 e PMT de referência",
+            "page": 1
+          }
+        ],
+        "ending": "47-3",
+        "balance": {
+          "kind": "next_payments",
+          "code": "AXS911",
+          "count": 1,
+          "basis": "ordinary",
+          "label": "Saldo mínimo projetado do fundo estático",
+          "detail": "A projeção considera uma próxima PMT. A identificação operacional da conta está em conferência."
+        }
+      },
+      {
+        "name": "Fundo de Liquidez Dinâmico",
+        "purpose": "Acumula os aportes mensais para o pagamento da próxima PMT.",
+        "rule": "Composição mensal do fundo dinâmico",
+        "detail": "O relatório de garantias identifica o fundo dinâmico e mostra o acompanhamento dos aportes mensais.",
+        "references": [
+          {
+            "source": "relatorio",
+            "clause": "Fundo Dinâmico · identificação e acompanhamento",
+            "page": 1
+          }
+        ],
+        "ending": "46-6",
+        "balance": {
+          "kind": "monthly_reserve",
+          "code": "AXS911",
+          "component": "dynamic",
+          "detail": "A projeção mostra o acumulado programado do ciclo de seis aportes mensais.",
+          "end": "penultimate"
+        }
+      },
+      {
+        "name": "Conta Vinculada Emissora",
+        "purpose": "Recebe indenizações de seguros e os recebíveis de operação e manutenção previstos nos documentos.",
+        "rule": "Regra de saldo pendente",
+        "detail": "Os destinos dos recursos seguem as condições da escritura e da cessão fiduciária.",
+        "references": [
+          {
+            "source": "ata",
+            "clause": "Direitos creditórios e conta da Emissora",
+            "page": 3
+          },
+          {
+            "source": "escritura",
+            "clause": "Destino de indenizações de seguro",
+            "page": 64
+          }
+        ],
+        "pendingBalance": true
+      },
+      {
+        "name": "Conta Vinculada Consórcio",
+        "purpose": "Conta indicada para movimentações vinculadas ao Consórcio.",
+        "rule": "Regra de saldo pendente",
+        "detail": "A escritura indica a conta para o desembolso do mútuo permitido em favor do Consórcio.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Cláusula 8.1.1(x)",
+            "page": 46
+          }
+        ],
+        "pendingBalance": true
+      },
+      {
+        "name": "Conta Vinculada Fundo de Obras",
+        "purpose": "Recebe os recursos da integralização da emissão.",
+        "rule": "Liberação condicionada",
+        "detail": "A escritura remete a utilização dos recursos à cessão fiduciária.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Cláusula 6.9.2",
+            "page": 13
+          },
+          {
+            "source": "ata",
+            "clause": "Contas da Emissora",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "name": "Conta Vinculada Pagamentos Restritos",
+        "purpose": "Retém os aportes de acionistas nas hipóteses previstas na escritura.",
+        "rule": "Liberação condicionada",
+        "detail": "A liberação para livre movimentação depende das condições de distribuição.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Retenção de aportes e liberação",
+            "page": 55
+          },
+          {
+            "source": "escritura",
+            "clause": "Condições de distribuição · cláusula 8.1.1(ix)",
+            "page": 45
+          }
+        ]
+      }
+    ],
+    "bank": {
+      "detail": "O Santander consta como banco depositário na ata pública da Emissora. O relatório de garantias lista contas distintas para os fundos estático e dinâmico.",
+      "references": [
+        {
+          "source": "ata",
+          "clause": "Banco depositário e contas",
+          "page": 3
+        },
+        {
+          "source": "relatorio",
+          "clause": "Identificação das contas dos dois fundos",
+          "page": 1
+        }
+      ]
+    },
+    "checks": [
+      {
+        "title": "Conta de destino do fundo estático",
+        "detail": "O relatório de garantias é a referência pública para a identificação apresentada. Confirme a conta de destino antes de autorizar movimentações.",
+        "references": [
+          {
+            "source": "relatorio",
+            "clause": "Identificação no relatório de garantias",
+            "page": 1
+          }
+        ]
+      }
+    ]
+  },
+  "axs10": {
+    "instrument": "AXS412 · 2ª emissão · 1ª série",
+    "status": "Mapa parcial",
+    "sources": {
+      "escritura": {
+        "label": "Escritura do refinanciamento · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXS412&document=729517"
+      }
+    },
+    "accounts": [
+      {
+        "name": "Conta Vinculada Emissor",
+        "purpose": "Recebe o preço de integralização e determinados proventos vinculados.",
+        "rule": "Fundo de liquidez estático provisionado",
+        "detail": "A escritura remete a fórmula do saldo mínimo à cessão fiduciária. O provisionamento é condição para distribuição de recursos nas hipóteses previstas.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Integralização · cláusula 6.9.2",
+            "page": 12
+          },
+          {
+            "source": "escritura",
+            "clause": "Banco e titularidade da conta",
+            "page": 23
+          },
+          {
+            "source": "escritura",
+            "clause": "Distribuição de Recursos · inciso (xxiii)",
+            "page": 44
+          }
+        ],
+        "balance": {
+          "kind": "dependent",
+          "message": "O valor do fundo estático aguarda confirmação em fonte pública."
+        },
+        "pendingBalance": true
+      },
+      {
+        "name": "Conta de livre circulação do Emissor",
+        "purpose": "Mantém caixa de livre uso da Emissora.",
+        "rule": "Superior a R$ 250 mil após distribuição",
+        "detail": "Aplica-se às distribuições sujeitas ao inciso (xxiii), com a exceção do dividendo mínimo obrigatório prevista na escritura.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Caixa após distribuição · inciso (xxiii)(b)",
+            "page": 44
+          }
+        ],
+        "balance": {
+          "kind": "dependent",
+          "message": "A escritura exige mais de R$ 250.000,00 de recursos disponíveis após a distribuição, quando a cláusula se aplica."
+        }
+      }
+    ],
+    "bank": {
+      "detail": "A escritura indica o Daycoval como banco depositário da conta vinculada.",
+      "references": [
+        {
+          "source": "escritura",
+          "clause": "Definição do banco depositário",
+          "page": 23
+        }
+      ]
+    }
+  },
+  "axs11": {
+    "instrument": "AXSI11 · 1ª emissão · série única",
+    "status": "Mapa parcial",
+    "sources": {
+      "ata": {
+        "label": "Ata pública da Emissora · Central de Balanços",
+        "href": "https://centraldebalancos.estaleiro.serpro.gov.br/centralbalancos/servicesapi/api/Demonstracao/pdf/240034"
+      }
+    },
+    "accounts": [
+      {
+        "name": "Conta Vinculada Fundo de Liquidez",
+        "purpose": "Mantém recursos abrangidos pela garantia financeira da emissão.",
+        "rule": "Regra de saldo pendente",
+        "detail": "A ata identifica a conta e remete o detalhamento à cessão fiduciária.",
+        "references": [
+          {
+            "source": "ata",
+            "clause": "Contas e garantia",
+            "page": 2
+          },
+          {
+            "source": "ata",
+            "clause": "Referência à cessão e ao contrato de depósito",
+            "page": 3
+          }
+        ],
+        "balance": {
+          "kind": "dependent",
+          "message": "A fórmula e o final da conta aguardam confirmação em documentos públicos."
+        },
+        "pendingBalance": true
+      },
+      {
+        "name": "Conta Vinculada Emissora",
+        "purpose": "Recebe, entre outros itens, os recebíveis de operação e manutenção descritos na ata.",
+        "rule": "Movimentação vinculada",
+        "detail": "Recursos abrangidos pela cessão fiduciária.",
+        "references": [
+          {
+            "source": "ata",
+            "clause": "Recebíveis de O&M e identificação da conta",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "name": "Conta Vinculada Fundo de Obras",
+        "purpose": "Conta vinculada ao fundo de obras da emissão.",
+        "rule": "Condições de liberação pendentes",
+        "detail": "A ata confirma a conta e remete a movimentação ao contrato de depósito e à cessão fiduciária.",
+        "references": [
+          {
+            "source": "ata",
+            "clause": "Identificação da conta e contrato de depósito",
+            "page": 3
+          },
+          {
+            "source": "ata",
+            "clause": "Contas objeto da cessão",
+            "page": 2
+          }
+        ]
+      }
+    ]
+  },
+  "paxs12": {
+    "instrument": "PAXS12 · 2ª emissão · série única",
+    "status": "Mapa parcial",
+    "sources": {
+      "escritura": {
+        "label": "Escritura pública · Vórtx",
+        "href": "https://divida-v3.vercel.app/api/documentos?instrument=PAXS12&document=753472"
+      }
+    },
+    "accounts": [
+      {
+        "name": "Conta Vinculada Centralizadora",
+        "purpose": "Recebe o preço de integralização e centraliza os proventos cedidos.",
+        "rule": "Saldo Mínimo Proventos conforme cessão fiduciária",
+        "detail": "O recebimento de proventos aciona a regra de amortização sobre o excedente, observados os limites da escritura.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Conta e banco depositário",
+            "page": 17
+          },
+          {
+            "source": "escritura",
+            "clause": "Amortização extraordinária · cláusula 7.1",
+            "page": 19
+          }
+        ],
+        "balance": {
+          "kind": "dependent",
+          "message": "O parâmetro do Saldo Mínimo Proventos aguarda confirmação em fonte pública."
+        },
+        "pendingBalance": true
+      }
+    ],
+    "bank": {
+      "detail": "Santander, conforme a escritura.",
+      "references": [
+        {
+          "source": "escritura",
+          "clause": "Banco depositário",
+          "page": 17
+        }
+      ]
+    },
+    "checks": [
+      {
+        "title": "Recebimento de proventos",
+        "detail": "Ao receber proventos, conferir o excedente sobre o Saldo Mínimo Proventos. A escritura prevê pagamento da amortização extraordinária parcial obrigatória em até três dias úteis do evento, conforme os limites da cláusula 7.1.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Gatilho e prazo · cláusulas 7.1 a 7.1.3",
+            "page": 19
+          }
+        ]
+      }
+    ]
+  }
+}

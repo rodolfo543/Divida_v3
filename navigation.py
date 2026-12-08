@@ -2,7 +2,7 @@
 import re
 
 PAGES = [('index.html', 'Cálculos'), ('vortx.html', 'Conciliação Vórtx'), ('calendario.html', 'Calendário'),
-         ('recomposicao.html', 'Recomposição'), ('documentos.html', 'Documentação')]
+         ('recomposicao.html', 'Recomposição'), ('obrigacoes.html', 'Obrigações'), ('documentos.html', 'Documentação')]
 
 
 def with_navigation(html, active):
