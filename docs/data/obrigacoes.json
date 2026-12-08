@@ -17,7 +17,7 @@
       }
     },
     "bank": {
-      "detail": "As atas identificam o Santander como banco depositário. Agência e número das contas de Goiás seguem sem confirmação em fonte pública.",
+      "detail": "As atas identificam o Santander como banco depositário. Os finais e as regras operacionais complementares foram informados pelo Financeiro.",
       "references": [
         {
           "source": "emissora",
@@ -32,24 +32,23 @@
     "accounts": [
       {
         "name": "Conta Vinculada Consórcio",
-        "purpose": "Receber os direitos creditórios dos consorciados vinculados à operação.",
+        "purpose": "Arrecadar os recebíveis dos consorciados.",
         "movement": "Titularidade do Consórcio, conforme a ata de deliberação.",
-        "rule": "Regra de saldo pendente",
-        "pendingBalance": true,
-        "detail": "A ata remete os detalhes operacionais ao contrato de cessão fiduciária e ao contrato de depósito.",
+        "rule": "Retenção para CUSD e repasse mensal",
+        "detail": "Separa o valor das despesas de CUSD para a conta livre do Consórcio. O montante de locação e o saldo remanescente seguem para a conta vinculada da Emissora.",
         "references": [
           {
             "source": "consorcio",
             "clause": "Deliberações (i) e (ii)"
           }
-        ]
+        ],
+        "ending": "11-7"
       },
       {
         "name": "Conta Vinculada Emissora",
-        "purpose": "Receber as indenizações de seguro previstas na escritura e os recebíveis de operação e manutenção descritos na ata.",
-        "rule": "Regra de saldo pendente",
-        "pendingBalance": true,
-        "detail": "A regra de saldo e as demais entradas e saídas dependem de confirmação em fonte pública.",
+        "purpose": "Centralizar os recebimentos da Emissora e direcionar os recursos pela cascata de pagamentos.",
+        "rule": "Movimentação conforme a cascata",
+        "detail": "Os recursos são destinados às despesas e reservas da operação conforme a ordem contratual.",
         "references": [
           {
             "source": "escritura",
@@ -60,40 +59,56 @@
             "source": "emissora",
             "clause": "Deliberação (ii)(c)"
           }
-        ]
+        ],
+        "ending": "18-6"
       },
       {
         "name": "Conta Vinculada Fundo de Liquidez",
-        "purpose": "Receber os valores de certos resgates antecipados e amortizações extraordinárias obrigatórias para repasse aos debenturistas.",
-        "rule": "Regra de saldo pendente",
-        "pendingBalance": true,
-        "detail": "A escritura estabelece a conta para esses pagamentos. O saldo exigido e a fórmula de recomposição dependem de confirmação em fonte pública.",
+        "purpose": "Manter as reservas estática e dinâmica da operação.",
+        "rule": "Uma PMT no Estático + aportes de 1/6 no Dinâmico",
+        "detail": "O Estático acompanha a próxima parcela de amortização e juros. O Dinâmico acumula 1/6 por mês desde o sexto mês anterior à PMT e se encerra após a penúltima parcela.",
         "references": [
           {
             "source": "escritura",
             "clause": "Cláusula 7.3.5",
             "page": 48
           }
+        ],
+        "ending": "19-3",
+        "balance": {
+          "kind": "monthly_reserve",
+          "code": "AXS311",
+          "end": "penultimate",
+          "label": "Saldo mínimo projetado do Fundo de Liquidez",
+          "detail": "Soma da próxima parcela de amortização e juros com os aportes do Fundo Dinâmico acumulados até o mês selecionado."
+        },
+        "balanceReferences": [
+          {
+            "source": "escritura",
+            "clause": "Calendário de juros e amortização · cláusulas 6.12 e 6.13",
+            "page": 29
+          }
         ]
       },
       {
         "name": "Conta Vinculada Fundo de Obras",
-        "purpose": "Receber e reter os recursos da integralização das debêntures.",
+        "purpose": "Apoiar a formação inicial do Fundo de Liquidez e financiar as obras do projeto.",
         "rule": "Liberação condicionada",
-        "detail": "A escritura remete as condições de utilização e liberação à cessão fiduciária. O saldo aplicável depende de confirmação em fonte pública.",
+        "detail": "Os desembolsos seguem as condições de liberação e os laudos de medição técnica.",
         "references": [
           {
             "source": "escritura",
             "clause": "Cláusula 6.9.2",
             "page": 23
           }
-        ]
+        ],
+        "ending": "20-3"
       },
       {
         "name": "Conta Vinculada Pagamentos Restritos",
-        "purpose": "Pagar distribuições aos acionistas na fase em que a escritura exige o uso desta conta.",
+        "purpose": "Pagar despesas operacionais autorizadas e distribuições na fase prevista pela escritura.",
         "rule": "R$ 5 milhões após a distribuição",
-        "detail": "A escritura exige adimplência além do saldo. A redação menciona 15/06/2027 nas duas fases. Para essa data, confirme o marco com o agente fiduciário.",
+        "detail": "O piso de R$ 5 milhões se aplica ao saldo que fica após uma distribuição aos acionistas, na fase prevista pela escritura. A distribuição também depende de adimplência. Para 15/06/2027, confirme a fase aplicável com o agente fiduciário.",
         "references": [
           {
             "source": "escritura",
@@ -104,10 +119,29 @@
         "balance": {
           "kind": "conditional",
           "amount": "5000000.00",
-          "transition": "2027-06-15"
-        }
+          "transition": "2027-06-15",
+          "label": "Saldo residual após distribuição aos acionistas"
+        },
+        "ending": "21-0"
+      },
+      {
+        "name": "Conta de Livre Movimentação da Emissora",
+        "ending": "17-9",
+        "purpose": "Receber o excedente da cascata de pagamentos.",
+        "rule": "Sem saldo mínimo contratual informado",
+        "detail": "Recebe o excedente após o atendimento das etapas da cascata.",
+        "references": []
+      },
+      {
+        "name": "Conta de Livre Movimentação do Consórcio",
+        "ending": "08-3",
+        "purpose": "Receber os recursos para quitar as despesas de CUSD.",
+        "rule": "Conforme as faturas de CUSD do mês",
+        "detail": "Recebe o repasse mensal da Conta Vinculada Consórcio.",
+        "references": []
       }
-    ]
+    ],
+    "accountRulesHeading": "Regra e referências"
   },
   "axs08": {
     "instrument": "AXS811 · 1ª emissão · série única",

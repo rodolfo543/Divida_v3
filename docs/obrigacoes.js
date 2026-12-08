@@ -65,7 +65,11 @@
     if (rule.kind === 'conditional') {
       if (date > rule.transition) return { message: 'A fase com este teste de saldo já encerrou.' };
       if (date === rule.transition) return { message: 'Data de transição. Confirme a regra aplicável com o agente fiduciário.' };
-      return { total: cents(rule.amount), detail: 'Mínimo após uma distribuição aos acionistas, na fase aplicável.' };
+      return {
+        label: rule.label,
+        total: cents(rule.amount),
+        detail: 'Mínimo após uma distribuição aos acionistas, na fase aplicável.'
+      };
     }
     if (!calendar || date < calendar.local_as_of) return { message: 'Projeção indisponível para esta data.' };
     const events = calendar.events.filter(event => event.code === rule.code
@@ -131,13 +135,14 @@
       };
     }
     return {
+      label: rule.label,
       total: staticReserve + dynamicReserve,
       components: { fixed: staticReserve, dynamic: dynamicReserve },
       lines: [
         [`Fundo estático · PMT de ${day(next.date)}`, cash(staticReserve)],
         [dynamicLabel, cash(dynamicReserve)]
       ],
-      detail: 'O fundo dinâmico considera a composição programada até a competência selecionada.'
+      detail: rule.detail || 'O fundo dinâmico considera a composição programada até a competência selecionada.'
     };
   }
 
@@ -220,7 +225,7 @@
         <div class="obligation-sources">${references(entry.bank.references, entry.sources)}</div>
       </div>` : ''}
       <table class="obligation-table">
-        <thead><tr><th scope="col">Conta vinculada</th><th scope="col">Finalidade</th><th scope="col">Regra e fonte pública</th></tr></thead>
+        <thead><tr><th scope="col">Conta vinculada</th><th scope="col">Finalidade</th><th scope="col">${esc(entry.accountRulesHeading || 'Regra e fonte pública')}</th></tr></thead>
         <tbody>${accountRows}</tbody>
       </table>
     </section>`;
