@@ -22,6 +22,9 @@
   function references(items, sourceBook) {
     return items.map(item => {
       const source = sourceBook[item.source];
+      if (!source.href) {
+        return `<span>${esc(item.clause)} · ${esc(source.label)}${item.page ? ' · p. ' + esc(item.page) : ''}</span>`;
+      }
       const href = item.page ? source.href + '#page=' + item.page : source.href;
       return `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(item.clause)} <span>· ${esc(source.label)} ↗</span></a>`;
     }).join('');

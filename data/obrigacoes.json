@@ -14,6 +14,9 @@
       "emissora": {
         "label": "Ata pública da Emissora · Diário da Manhã",
         "href": "https://dmacervo.com.br/storage/edicoes/2024-09-26%2021%3A49%3A29.pdf#page=5"
+      },
+      "cessaoReferenciada": {
+        "label": "1º aditamento à cessão fiduciária"
       }
     },
     "bank": {
@@ -88,7 +91,31 @@
             "clause": "Calendário de juros e amortização · cláusulas 6.12 e 6.13",
             "page": 29
           }
-        ]
+        ],
+        "consequence": {
+          "steps": [
+            "Até o primeiro dia útil de cada mês, o Agente Fiduciário calcula e retém os valores devidos para recompor o Estático e para compor ou recompor o Dinâmico.",
+            "Se o Dinâmico for insuficiente para pagar a próxima parcela de amortização e juros, a cessão prevê o uso do Estático para atender essa parcela.",
+            "Se houver Evento de Retenção, os recursos nas contas vinculadas ficam bloqueados para atender obrigações garantidas vencidas e não pagas, observadas as exceções operacionais da cessão."
+          ],
+          "references": [
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Retenção para os fundos · cláusula 4.2.3",
+              "page": 27
+            },
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Cobertura da parcela · cláusula 5.2",
+              "page": 29
+            },
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Evento de Retenção · cláusulas 4.3 e 4.3.1",
+              "page": 27
+            }
+          ]
+        }
       },
       {
         "name": "Conta Vinculada Fundo de Obras",
@@ -990,6 +1017,9 @@
       "escritura": {
         "label": "Escritura pública · Vórtx",
         "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXSA11&document=678652"
+      },
+      "cessaoReferenciada": {
+        "label": "Cessão fiduciária"
       }
     },
     "accounts": [
@@ -1018,9 +1048,22 @@
         "ending": "22-9",
         "consequence": {
           "steps": [
-            "A escritura exige que o Estático esteja provisionado para distribuições a partir da primeira apuração do ICSD 2, junto com as demais condições dessa cláusula."
+            "Se o Estático for usado para completar o aporte mensal do Dinâmico Sênior, o valor usado deve ser recomposto em até 12 meses. As distribuições de recursos ficam suspensas até a recomposição do saldo mínimo.",
+            "Se o saldo mínimo do Estático ficar abaixo do exigido ao fim do 18º mês contado do início da rentabilidade, configura-se um evento de vencimento antecipado não automático. A Emissora pode aportar a diferença para evitar esse evento.",
+            "A escritura exige que o Estático esteja provisionado para distribuições a partir da primeira apuração do ICSD 2, junto com as demais condições dessa cláusula.",
+            "A cessão admite que o Dinâmico Subordinado fique abaixo da parcela da segunda série ao final do ciclo de composição. Essa insuficiência, por si só, fica fora das hipóteses de descumprimento previstas nessa cláusula."
           ],
           "references": [
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Uso e recomposição do Estático · cláusulas 5.2.1 e 5.2.2",
+              "page": 20
+            },
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Dinâmico Subordinado · cláusula 5.3.2",
+              "page": 21
+            },
             {
               "source": "escritura",
               "clause": "Condições para distribuição · cláusula 8.1.2(xxiii)",
@@ -1098,6 +1141,9 @@
       "aditamento": {
         "label": "1º aditamento · RI AXS",
         "href": "https://apiri.axsenergia.com.br/storage/v1/object/public/documentos/documentos-cvm/1773333387691.pdf"
+      },
+      "cessaoReferenciada": {
+        "label": "Cessão fiduciária"
       }
     },
     "accounts": [
@@ -1126,9 +1172,22 @@
         "ending": "11-9",
         "consequence": {
           "steps": [
-            "A escritura exige que o Estático esteja provisionado para distribuições a partir da primeira apuração do ICSD 2, junto com as demais condições dessa cláusula."
+            "Se o Estático for usado para completar o aporte mensal do Dinâmico Sênior, o valor usado deve ser recomposto em até 12 meses. As distribuições de recursos ficam suspensas até a recomposição do saldo mínimo.",
+            "Se o saldo mínimo do Estático ficar abaixo do exigido ao fim do 18º mês contado do início da rentabilidade, configura-se um evento de vencimento antecipado não automático. A Emissora pode aportar a diferença para evitar esse evento.",
+            "A escritura exige que o Estático esteja provisionado para distribuições a partir da primeira apuração do ICSD 2, junto com as demais condições dessa cláusula.",
+            "A cessão admite que o Dinâmico Subordinado fique abaixo da parcela da segunda série ao final do ciclo de composição. Essa insuficiência, por si só, fica fora das hipóteses de descumprimento previstas nessa cláusula."
           ],
           "references": [
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Uso e recomposição do Estático · cláusulas 5.2.1 e 5.2.2",
+              "page": 20
+            },
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Dinâmico Subordinado · cláusula 5.3.2",
+              "page": 21
+            },
             {
               "source": "aditamento",
               "clause": "Condições para distribuição · cláusula 8.1.2(xxiii)",
@@ -1375,6 +1434,9 @@
       "ata": {
         "label": "Ata pública da Emissora · Central de Balanços",
         "href": "https://centraldebalancos.estaleiro.serpro.gov.br/centralbalancos/servicesapi/api/Demonstracao/pdf/165042"
+      },
+      "cessaoReferenciada": {
+        "label": "Cessão fiduciária"
       }
     },
     "accounts": [
@@ -1398,6 +1460,24 @@
           "basis": "ordinary",
           "label": "Saldo mínimo projetado do fundo estático",
           "detail": "A projeção considera uma próxima PMT ordinária."
+        },
+        "consequence": {
+          "steps": [
+            "Até o primeiro dia útil de cada mês, o Agente Fiduciário calcula e retém os valores devidos para recompor o Fundo Estático.",
+            "Se houver Evento de Retenção, os recursos nas contas vinculadas ficam bloqueados para atender obrigações garantidas vencidas e não pagas, observadas as exceções operacionais da cessão."
+          ],
+          "references": [
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Retenção para os fundos · cláusula 4.2.3",
+              "page": 20
+            },
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Evento de Retenção · cláusulas 4.3 e 4.3.1",
+              "page": 21
+            }
+          ]
         }
       },
       {
@@ -1419,6 +1499,24 @@
           "component": "dynamic",
           "detail": "A projeção mostra o acumulado programado do ciclo de seis aportes mensais.",
           "end": "penultimate"
+        },
+        "consequence": {
+          "steps": [
+            "Se o Fundo Dinâmico for insuficiente para pagar a próxima parcela de amortização e juros, a cessão prevê o uso do Fundo Estático para atender essa parcela.",
+            "O Agente Fiduciário verifica mensalmente a composição no dia 12 e calcula os valores a reter para composição ou recomposição até o primeiro dia útil de cada mês."
+          ],
+          "references": [
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Verificação e cobertura da parcela · cláusulas 5.1.4 e 5.2",
+              "page": 22
+            },
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Retenção para os fundos · cláusula 4.2.3",
+              "page": 20
+            }
+          ]
         }
       },
       {
@@ -1518,6 +1616,9 @@
       "escritura": {
         "label": "Escritura do refinanciamento · Vórtx",
         "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXS412&document=729517"
+      },
+      "cessaoReferenciada": {
+        "label": "Cessão fiduciária do refinanciamento"
       }
     },
     "accounts": [
@@ -1551,9 +1652,15 @@
         "ending": "92-7",
         "consequence": {
           "steps": [
+            "Após o uso dos recursos do Estático, o saldo mínimo deve ser recomposto em até 15 dias úteis. A falta de recomposição ao fim desse prazo configura evento de vencimento antecipado não automático. A Emissora e os Fiadores podem aportar a diferença para evitar esse evento.",
             "O provisionamento do Estático também é condição para as distribuições sujeitas ao inciso (xxiii) da escritura."
           ],
           "references": [
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Prazo de recomposição após uso do fundo · cláusula 5.1.3",
+              "page": 14
+            },
             {
               "source": "escritura",
               "clause": "Condições para distribuição · inciso (xxiii)(c)",
@@ -1611,6 +1718,9 @@
       "ata": {
         "label": "Ata pública da Emissora · Central de Balanços",
         "href": "https://centraldebalancos.estaleiro.serpro.gov.br/centralbalancos/servicesapi/api/Demonstracao/pdf/240034"
+      },
+      "cessaoReferenciada": {
+        "label": "1º aditamento à cessão fiduciária"
       }
     },
     "accounts": [
@@ -1636,7 +1746,31 @@
           "message": "A fórmula e o final da conta aguardam confirmação em documentos públicos."
         },
         "pendingBalance": true,
-        "ending": "08-7"
+        "ending": "08-7",
+        "consequence": {
+          "steps": [
+            "Até o primeiro dia útil de cada mês, o Agente Fiduciário calcula e retém os valores devidos para recompor o Estático e para compor ou recompor o Dinâmico.",
+            "Se o Dinâmico for insuficiente para pagar a próxima parcela de amortização e juros, o Estático pode ser usado para cobrir a parcela.",
+            "Se ocorrer um Evento de Retenção, os recursos das contas vinculadas ficam bloqueados para pagamento das obrigações garantidas vencidas e não pagas, nas condições da cessão."
+          ],
+          "references": [
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Retenção dos aportes · cláusula 4.2.3",
+              "page": 21
+            },
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Bloqueio e exceções · cláusulas 4.3 e 4.3.1",
+              "page": 22
+            },
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Uso do Estático · cláusula 5.2",
+              "page": 23
+            }
+          ]
+        }
       },
       {
         "name": "Conta Vinculada Emissora",
