@@ -161,6 +161,11 @@
           ${result.lines ? `<dl>${result.lines.map(([label, value]) => `<dt>${esc(label)}</dt><dd>${esc(value)}</dd>`).join('')}</dl>` : ''}
           ${result.detail ? `<p>${esc(result.detail)}</p>` : ''}
           <div class="obligation-sources">${references(account.balanceReferences || account.references, entry.sources)}</div>
+          ${account.consequence ? `<details class="balance-consequence" open>
+            <summary>${esc(account.consequence.title || 'Se o saldo ficar abaixo do exigido')}</summary>
+            <ul>${account.consequence.steps.map(step => `<li>${esc(step)}</li>`).join('')}</ul>
+            <div class="obligation-sources">${references(account.consequence.references, entry.sources)}</div>
+          </details>` : ''}
         </article>`;
       }).join('');
   }

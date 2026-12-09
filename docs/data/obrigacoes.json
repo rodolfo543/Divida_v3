@@ -122,7 +122,19 @@
           "transition": "2027-06-15",
           "label": "Saldo residual após distribuição aos acionistas"
         },
-        "ending": "21-0"
+        "ending": "21-0",
+        "consequence": {
+          "steps": [
+            "Na fase em que vale o teste de R$ 5 milhões, a distribuição aos acionistas só pode ocorrer se o saldo remanescente na conta atingir esse piso e os demais requisitos da escritura forem cumpridos."
+          ],
+          "references": [
+            {
+              "source": "escritura",
+              "clause": "Condição para distribuir recursos · cláusula 8.1.1(ix)",
+              "page": 55
+            }
+          ]
+        }
       },
       {
         "name": "Conta de Livre Movimentação da Emissora",
@@ -184,6 +196,25 @@
         "balance": {
           "kind": "monthly_reserve",
           "code": "AXS811"
+        },
+        "consequence": {
+          "steps": [
+            "Até o primeiro dia útil de cada mês, o Agente Fiduciário calcula e retém os valores devidos para recompor o Estático e para compor ou recompor o Dinâmico.",
+            "Se o Dinâmico for insuficiente para a próxima parcela de amortização e juros, o Estático pode ser usado para pagar a parcela.",
+            "Se ocorrer um Evento de Retenção previsto nos documentos da operação, os recursos vinculados ficam bloqueados para o pagamento de obrigações garantidas vencidas e não pagas, observadas as exceções contratuais."
+          ],
+          "references": [
+            {
+              "source": "cessao",
+              "clause": "Cálculo, retenção e bloqueio · cláusulas 4.2.3 e 4.3",
+              "page": 22
+            },
+            {
+              "source": "cessao",
+              "clause": "Uso do Estático · cláusula 5.2",
+              "page": 24
+            }
+          ]
         }
       },
       {
@@ -307,7 +338,37 @@
           "code": "AXSU11",
           "count": 3
         },
-        "ending": "19-7"
+        "ending": "19-7",
+        "consequence": {
+          "steps": [
+            "Na verificação mensal, o Agente Fiduciário pode usar os recursos cedidos da Conta Vinculada Fluxo para recompor o fundo. Se forem insuficientes, a Emissora deve transferir a diferença em até 3 dias úteis do recebimento da notificação.",
+            "Na conferência dos saldos após o pagamento da locação, a Emissora deve recompor a conta e enviar o extrato de comprovação em até 3 dias úteis do recebimento da notificação.",
+            "A cláusula da cascata também prevê até 10 dias úteis do recebimento da notificação para recompor o Fundo de Liquidez. Confirme com o Agente Fiduciário qual cláusula fundamenta a notificação antes de aplicar esse prazo.",
+            "O descumprimento de obrigação pecuniária que persista após o prazo de cura aplicável pode levar ao vencimento antecipado automático, nos termos da escritura."
+          ],
+          "references": [
+            {
+              "source": "escritura",
+              "clause": "Verificação do fundo e recomposição · cláusula 5.1.3",
+              "page": 42
+            },
+            {
+              "source": "escritura",
+              "clause": "Conferência após a locação · cláusulas 4.8.8 e 4.8.9",
+              "page": 21
+            },
+            {
+              "source": "escritura",
+              "clause": "Recomposição na cascata · cláusula 4.8.6(xi)",
+              "page": 20
+            },
+            {
+              "source": "escritura",
+              "clause": "Vencimento antecipado · cláusula 7.1.1(i)",
+              "page": 52
+            }
+          ]
+        }
       },
       {
         "name": "Conta Vinculada Saldo Mínimo Caixa",
@@ -336,7 +397,25 @@
           "code": "AXSU11",
           "amount": "500000.00"
         },
-        "ending": "18-0"
+        "ending": "18-0",
+        "consequence": {
+          "steps": [
+            "Se a verificação após o pagamento da locação apontar saldo abaixo do mínimo, a Emissora deve aportar a diferença e encaminhar o extrato de comprovação ao Agente Fiduciário em até 3 dias úteis do recebimento da notificação.",
+            "Se a Emissora distribuir recursos aos acionistas sem preservar o saldo mínimo de caixa, a escritura enquadra a distribuição como evento de vencimento antecipado automático."
+          ],
+          "references": [
+            {
+              "source": "escritura",
+              "clause": "Recomposição e comprovação · cláusula 4.8.8",
+              "page": 21
+            },
+            {
+              "source": "escritura",
+              "clause": "Distribuição de recursos · cláusula 7.1.1(xvii)",
+              "page": 55
+            }
+          ]
+        }
       },
       {
         "name": "Conta Vinculada Consórcio",
@@ -390,7 +469,19 @@
           "count": 3,
           "cash": "500000.00"
         },
-        "ending": "17-3"
+        "ending": "17-3",
+        "consequence": {
+          "steps": [
+            "Se o saldo da Conta Fluxo for insuficiente para o montante integral da retenção, o Agente Administrativo deixa de executar a notificação de retenção e a Emissora fica sem repasse. A Emissora ou o Consórcio podem aportar recursos para atender o montante devido."
+          ],
+          "references": [
+            {
+              "source": "escritura",
+              "clause": "Insuficiência na Conta Fluxo · cláusula 4.8.6(viii) e (ix)",
+              "page": 19
+            }
+          ]
+        }
       },
       {
         "name": "Conta Vinculada Fundo de Obra e de Reserva de Obra",
@@ -413,7 +504,20 @@
           "kind": "dependent",
           "message": "O saldo exigido depende das liberações e dos marcos de obra. O valor inicial não mede o saldo necessário hoje."
         },
-        "ending": "15-0"
+        "ending": "15-0",
+        "consequence": {
+          "steps": [
+            "A liberação da Reserva de Obras depende da conclusão proporcional das centrais e das condições e evidências contratuais. Se ocorrer o evento contratual de perda do benefício de transição, os recursos da Reserva de Obras são destinados à amortização extraordinária obrigatória e esse fundo é encerrado."
+          ],
+          "references": [
+            {
+              "source": "escritura",
+              "clause": "Amortização extraordinária e liberações · cláusulas 5.2.2 e 5.2.3",
+              "page": 43
+            }
+          ],
+          "title": "Quando os recursos podem ser liberados"
+        }
       }
     ]
   },
@@ -482,6 +586,24 @@
                 "kind": "dependent",
                 "message": "Depende do orçamento dos próximos 12 meses."
               }
+            }
+          ]
+        },
+        "consequence": {
+          "steps": [
+            "Se o Fundo de Liquidez ficar abaixo do mínimo na data de verificação, a securitizadora pode usar os recebíveis cedidos que passam pela Conta Centralizadora, conforme as regras contratuais da conta. Se forem insuficientes, a Cedente deve recompor a diferença em até 10 dias úteis do recebimento da notificação.",
+            "Para o Fundo de Despesas, o termo também prevê recomposição com recebíveis, mediante comunicação prévia. Se o valor continuar insuficiente, a Cedente deve recompor em até 10 dias úteis do recebimento da notificação."
+          ],
+          "references": [
+            {
+              "source": "termo",
+              "clause": "Fundo de Despesas · cláusula 10.8.2",
+              "page": 99
+            },
+            {
+              "source": "termo",
+              "clause": "Fundo de Liquidez · cláusula 10.9.2",
+              "page": 101
             }
           ]
         }
@@ -554,6 +676,24 @@
                 "code": "23F0046476",
                 "amount": "50000.00"
               }
+            }
+          ]
+        },
+        "consequence": {
+          "steps": [
+            "Se o Fundo de Liquidez ficar abaixo do mínimo na data de verificação, a securitizadora pode usar os recebíveis cedidos que passam pela Conta Centralizadora, conforme as regras contratuais da conta. Se forem insuficientes, a Cedente deve recompor a diferença em até 10 dias úteis do recebimento da notificação.",
+            "Para o Fundo de Despesas, o termo também prevê recomposição com recebíveis, mediante comunicação prévia. Se o valor continuar insuficiente, a Cedente deve recompor em até 10 dias úteis do recebimento da notificação."
+          ],
+          "references": [
+            {
+              "source": "termo",
+              "clause": "Fundo de Despesas · cláusula 10.8.2",
+              "page": 89
+            },
+            {
+              "source": "termo",
+              "clause": "Fundo de Liquidez · cláusula 10.9.2",
+              "page": 91
             }
           ]
         }
@@ -693,7 +833,25 @@
             "clause": "Componentes do saldo mínimo da centralizadora",
             "page": 8
           }
-        ]
+        ],
+        "consequence": {
+          "steps": [
+            "Se faltar saldo no Fundo PMT do CRI, a securitizadora pode recompor a reserva com os recebíveis cedidos da Conta Centralizadora, conforme a cascata. Se os recursos forem insuficientes, a Cedente deve aportar a diferença em até 10 dias úteis do recebimento da notificação.",
+            "O Fundo de Despesas tem procedimento próprio. A securitizadora pode usar os recebíveis após comunicar a Cedente. Se a diferença permanecer, a Cedente tem até 10 dias úteis do recebimento da notificação para recompor o fundo."
+          ],
+          "references": [
+            {
+              "source": "termo",
+              "clause": "Fundo de Despesas CRI · cláusula 11.1.2",
+              "page": 101
+            },
+            {
+              "source": "termo",
+              "clause": "Fundo PMT CRI · cláusula 11.2.2",
+              "page": 103
+            }
+          ]
+        }
       },
       {
         "name": "Conta Escrow Debêntures",
@@ -767,7 +925,25 @@
             "clause": "Componentes do saldo mínimo · cláusula 4.2.5",
             "page": 25
           }
-        ]
+        ],
+        "consequence": {
+          "steps": [
+            "Se o saldo total da Escrow ficar abaixo do mínimo, a Emissora deve recompor a conta em até 3 dias úteis do recebimento da notificação e enviar o extrato ao Agente Fiduciário.",
+            "Na verificação específica do Fundo PMT, o Agente Fiduciário pode usar os recebíveis cedidos que transitam pela Escrow. Se forem insuficientes, a Emissora deve recompor o Fundo PMT em até 10 dias úteis do recebimento da notificação. O prazo depende da obrigação indicada na notificação."
+          ],
+          "references": [
+            {
+              "source": "deb",
+              "clause": "Saldo total da Escrow · cláusula 4.2.6",
+              "page": 25
+            },
+            {
+              "source": "deb",
+              "clause": "Recomposição do Fundo PMT · cláusula 5.2.3",
+              "page": 57
+            }
+          ]
+        }
       },
       {
         "name": "Conta Vinculada Consórcio",
@@ -839,7 +1015,19 @@
           "message": "A fórmula e os parâmetros do fundo aguardam confirmação em fonte pública."
         },
         "pendingBalance": true,
-        "ending": "22-9"
+        "ending": "22-9",
+        "consequence": {
+          "steps": [
+            "A escritura exige que o Estático esteja provisionado para distribuições a partir da primeira apuração do ICSD 2, junto com as demais condições dessa cláusula."
+          ],
+          "references": [
+            {
+              "source": "escritura",
+              "clause": "Condições para distribuição · cláusula 8.1.2(xxiii)",
+              "page": 59
+            }
+          ]
+        }
       },
       {
         "name": "Conta Vinculada Consórcio",
@@ -935,7 +1123,19 @@
           "message": "A fórmula e os parâmetros do fundo aguardam confirmação em fonte pública."
         },
         "pendingBalance": true,
-        "ending": "11-9"
+        "ending": "11-9",
+        "consequence": {
+          "steps": [
+            "A escritura exige que o Estático esteja provisionado para distribuições a partir da primeira apuração do ICSD 2, junto com as demais condições dessa cláusula."
+          ],
+          "references": [
+            {
+              "source": "aditamento",
+              "clause": "Condições para distribuição · cláusula 8.1.2(xxiii)",
+              "page": 66
+            }
+          ]
+        }
       },
       {
         "name": "Conta Vinculada Consórcio",
@@ -1036,6 +1236,19 @@
           ],
           "end": "penultimate",
           "deadline": "2027-09-15"
+        },
+        "consequence": {
+          "steps": [
+            "Se o Estático for usado para completar a retenção mensal do Dinâmico, o valor usado deve ser recomposto em até 6 meses. As distribuições de recursos ficam suspensas até a recomposição do saldo mínimo do Estático.",
+            "A cessão fixa 15/09/2027 como limite para atingir o saldo mínimo do Estático das duas emissões. Se o mínimo ficar abaixo do exigido nessa data, configura-se um evento de vencimento antecipado não automático. A Emissora pode aportar a diferença para evitar esse evento."
+          ],
+          "references": [
+            {
+              "source": "cessao",
+              "clause": "Recomposição e vencimento antecipado · cláusulas 5.2.1 a 5.2.3",
+              "page": 23
+            }
+          ]
         }
       },
       {
@@ -1064,6 +1277,19 @@
         "balance": {
           "kind": "dependent",
           "message": "O valor remanescente depende do marco aplicável e das liberações comprovadas."
+        },
+        "consequence": {
+          "steps": [
+            "O contrato retém os recursos destinados à conclusão física das centrais. A liberação da parcela de cada central fica condicionada à comprovação do marco correspondente e ao valor previsto no Anexo III."
+          ],
+          "references": [
+            {
+              "source": "cessao",
+              "clause": "Retenção e liberação por central · cláusula 4.3.1(iv) e (v)",
+              "page": 20
+            }
+          ],
+          "title": "Quando os recursos podem ser liberados"
         }
       },
       {
@@ -1322,7 +1548,19 @@
           "message": "O valor do fundo estático aguarda confirmação em fonte pública."
         },
         "pendingBalance": true,
-        "ending": "92-7"
+        "ending": "92-7",
+        "consequence": {
+          "steps": [
+            "O provisionamento do Estático também é condição para as distribuições sujeitas ao inciso (xxiii) da escritura."
+          ],
+          "references": [
+            {
+              "source": "escritura",
+              "clause": "Condições para distribuição · inciso (xxiii)(c)",
+              "page": 44
+            }
+          ]
+        }
       },
       {
         "name": "Conta de livre circulação do Emissor",
@@ -1340,7 +1578,19 @@
           "kind": "dependent",
           "message": "A escritura exige mais de R$ 250.000,00 de recursos disponíveis após a distribuição, quando a cláusula se aplica."
         },
-        "ending": "02-3"
+        "ending": "02-3",
+        "consequence": {
+          "steps": [
+            "Nas distribuições sujeitas ao inciso (xxiii), o caixa de livre circulação após o pagamento deve superar R$ 250 mil. Se o valor ficar no limite ou abaixo dele, a distribuição fica fora da exceção contratual. A escritura prevê tratamento próprio para o dividendo mínimo obrigatório."
+          ],
+          "references": [
+            {
+              "source": "escritura",
+              "clause": "Caixa após distribuição · inciso (xxiii)(b)",
+              "page": 44
+            }
+          ]
+        }
       }
     ],
     "bank": {
@@ -1455,7 +1705,21 @@
           "message": "O parâmetro do Saldo Mínimo Proventos aguarda confirmação em fonte pública."
         },
         "pendingBalance": true,
-        "ending": "860"
+        "ending": "860",
+        "consequence": {
+          "steps": [
+            "O recebimento de proventos em montante superior ao Saldo Mínimo Proventos aciona a amortização extraordinária parcial obrigatória sobre o excedente, observados os limites da escritura.",
+            "O pagamento é devido em até 3 dias úteis da ocorrência do evento. O atraso gera encargos moratórios sobre os valores em atraso até o pagamento."
+          ],
+          "references": [
+            {
+              "source": "escritura",
+              "clause": "Gatilho, prazo e encargos · cláusulas 7.1 a 7.1.3",
+              "page": 19
+            }
+          ],
+          "title": "Se houver proventos acima do mínimo"
+        }
       }
     ],
     "bank": {

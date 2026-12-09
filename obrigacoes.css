@@ -459,3 +459,30 @@
     padding: 3px 0;
   }
 }
+
+.balance-consequence {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--panel-border);
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.balance-consequence summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fbd581;
+}
+.balance-consequence ul {
+  padding-left: 19px;
+  margin: 8px 0 12px;
+}
+.balance-consequence li + li {
+  margin-top: 7px;
+}
+.balance-consequence summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
