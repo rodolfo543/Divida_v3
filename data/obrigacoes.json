@@ -147,7 +147,8 @@
           "kind": "conditional",
           "amount": "5000000.00",
           "transition": "2027-06-15",
-          "label": "Saldo residual após distribuição aos acionistas"
+          "label": "Saldo residual após distribuição aos acionistas",
+          "after": "Na segunda fase, a escritura exige patrimônio líquido mínimo de R$ 5 milhões após a distribuição e os demais requisitos societários e financeiros."
         },
         "ending": "21-0",
         "consequence": {
@@ -180,7 +181,41 @@
         "references": []
       }
     ],
-    "accountRulesHeading": "Regra e referências"
+    "accountRulesHeading": "Regra e referências",
+    "checks": [
+      {
+        "title": "Distribuição a partir de 15/06/2027",
+        "detail": "A escritura exige adimplência, Completion Físico-Financeiro, ICSD de pelo menos 1,20x, observância das regras societárias e patrimônio líquido de pelo menos R$ 5 milhões após a distribuição. Distribuição em desacordo com a cláusula é hipótese de vencimento antecipado automático. A redação usa 15/06/2027 nas duas fases.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Condições de distribuição · cláusula 8.1.1(ix)",
+            "page": 55
+          }
+        ]
+      },
+      {
+        "title": "ICSD e retenção dos aportes de cura",
+        "detail": "O ICSD mínimo é 1,10x. Para índice superior a 1,05x e inferior a 1,10x, a cura por aporte pode ocorrer em até 5 dias úteis da notificação, conforme os limites da escritura. Os recursos ficam retidos em Pagamentos Restritos nas condições da cláusula.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "ICSD e cura · cláusula 8.1.2(xxx)–(xxxi)",
+            "page": 64
+          }
+        ]
+      },
+      {
+        "title": "Comprovantes de CUSD e despesas operacionais",
+        "detail": "O envio mensal dos comprovantes integra a cascata. As transferências correspondentes ficam suspensas até regularização, conforme a cessão.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Comprovantes e retenção · cláusula 4.2.2(iv)"
+          }
+        ]
+      }
+    ]
   },
   "axs08": {
     "instrument": "AXS811 · 1ª emissão · série única",
@@ -189,6 +224,12 @@
       "cessao": {
         "label": "Cessão fiduciária · Vórtx",
         "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXS811&document=569460"
+      },
+      "adit4": {
+        "label": "4º aditamento à escritura e deliberações da AGD"
+      },
+      "adit3": {
+        "label": "3º aditamento à escritura consolidada"
       }
     },
     "bank": {
@@ -222,7 +263,8 @@
         "ending": "41-3",
         "balance": {
           "kind": "monthly_reserve",
-          "code": "AXS811"
+          "code": "AXS811",
+          "showAfterPayment": true
         },
         "consequence": {
           "steps": [
@@ -247,23 +289,27 @@
       {
         "name": "Conta Vinculada Consórcio",
         "purpose": "Recebe os direitos creditórios do Consórcio.",
-        "rule": "Regra de saldo a conferir",
-        "detail": "As transferências seguem a ordem prevista no contrato.",
+        "rule": "Retenção de CUSD e repasse de locação",
+        "detail": "A conta arrecada os pagamentos dos consorciados e transfere os recursos conforme as prioridades contratuais.",
         "references": [
           {
             "source": "cessao",
             "clause": "Definição (iii) e cláusula 4.1",
             "page": 5
+          },
+          {
+            "source": "cessao",
+            "clause": "Cascata · cláusula 4.2.1"
           }
         ],
         "ending": "39-6",
-        "pendingBalance": true
+        "pendingBalance": false
       },
       {
         "name": "Conta Vinculada Emissora",
         "purpose": "Recebe os recebíveis de locação e demais direitos cedidos pela Emissora.",
-        "rule": "Regra de saldo a conferir",
-        "detail": "A conta dá origem aos repasses para a composição dos fundos.",
+        "rule": "Retenção e repasses conforme a cascata",
+        "detail": "A cascata direciona os recursos às despesas, aos fundos de liquidez e, quando permitido, à conta livre.",
         "references": [
           {
             "source": "cessao",
@@ -274,10 +320,14 @@
             "source": "cessao",
             "clause": "Cláusula 4.1",
             "page": 18
+          },
+          {
+            "source": "cessao",
+            "clause": "Cascata · cláusula 4.2.1"
           }
         ],
         "ending": "40-6",
-        "pendingBalance": true
+        "pendingBalance": false
       },
       {
         "name": "Conta Vinculada Fundo de Obras",
@@ -316,8 +366,65 @@
           }
         ],
         "ending": "15-3"
+      },
+      {
+        "name": "Conta de Livre Movimentação da Emissora",
+        "ending": "45-4",
+        "purpose": "Receber recursos liberados conforme a cascata.",
+        "rule": "Livre movimentação",
+        "detail": "Banco Santander. A liberação dos recursos da operação segue as condições contratuais.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Definições e movimentação das contas",
+            "page": 5
+          }
+        ]
+      },
+      {
+        "name": "Conta de Livre Movimentação do Consórcio",
+        "ending": "68-6",
+        "purpose": "Receber recursos liberados conforme a cascata.",
+        "rule": "Livre movimentação",
+        "detail": "Banco Santander. A liberação dos recursos da operação segue as condições contratuais.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Definições e movimentação das contas",
+            "page": 5
+          }
+        ]
       }
-    ]
+    ],
+    "checks": [
+      {
+        "title": "ICSD, distribuição e retenção de cura",
+        "detail": "A apuração de manutenção começa em 31/12/2026, com ICSD mínimo de 1,35x. Nas condições de cura contratual, os aportes ficam retidos na conta Pagamentos Restritos. Para distribuição valem as condições da escritura, incluindo Completion Físico-Financeiro, ICSD de pelo menos 1,30x e os limites para os pagamentos especificados.",
+        "references": [
+          {
+            "source": "adit4",
+            "clause": "ICSD de manutenção · cláusula 6.23(ix)",
+            "page": 4
+          },
+          {
+            "source": "adit3",
+            "clause": "Distribuição · cláusula 8.1.1(xvi)"
+          }
+        ]
+      },
+      {
+        "title": "Novas captações da AXS após Completion",
+        "detail": "Novas dívidas após o Completion estão condicionadas à relação Dívida Líquida Consolidada / EBITDA Consolidado de até 2,5x, conforme a apuração anual da escritura.",
+        "references": [
+          {
+            "source": "adit4",
+            "clause": "Novas captações · cláusula 8.1.1(xxxiii)",
+            "page": 5
+          }
+        ]
+      }
+    ],
+    "accountRulesHeading": "Regra e referências"
   },
   "axs07": {
     "instrument": "AXSU11 · 1ª emissão · série única",
@@ -371,7 +478,8 @@
             "Na verificação mensal, o Agente Fiduciário pode usar os recursos cedidos da Conta Vinculada Fluxo para recompor o fundo. Se forem insuficientes, a Emissora deve transferir a diferença em até 3 dias úteis do recebimento da notificação.",
             "Na conferência dos saldos após o pagamento da locação, a Emissora deve recompor a conta e enviar o extrato de comprovação em até 3 dias úteis do recebimento da notificação.",
             "A cláusula da cascata também prevê até 10 dias úteis do recebimento da notificação para recompor o Fundo de Liquidez. Confirme com o Agente Fiduciário qual cláusula fundamenta a notificação antes de aplicar esse prazo.",
-            "O descumprimento de obrigação pecuniária que persista após o prazo de cura aplicável pode levar ao vencimento antecipado automático, nos termos da escritura."
+            "O descumprimento de obrigação pecuniária que persista após o prazo de cura aplicável pode levar ao vencimento antecipado automático, nos termos da escritura.",
+            "A partir do 12º mês da rentabilidade, o uso do Fundo de Liquidez por 4 vezes consecutivas ou 5 alternadas em 12 meses é hipótese de vencimento antecipado não automático."
           ],
           "references": [
             {
@@ -393,6 +501,11 @@
               "source": "escritura",
               "clause": "Vencimento antecipado · cláusula 7.1.1(i)",
               "page": 52
+            },
+            {
+              "source": "escritura",
+              "clause": "Uso recorrente · cláusula 7.1.3(xiii)",
+              "page": 59
             }
           ]
         }
@@ -546,6 +659,19 @@
           "title": "Quando os recursos podem ser liberados"
         }
       }
+    ],
+    "checks": [
+      {
+        "title": "ICSD e aporte retido no Fundo de Liquidez",
+        "detail": "O ICSD mínimo é 1,20x. Nas hipóteses de cura previstas, os acionistas podem aportar em até 5 dias úteis da notificação. O aporte fica retido no Fundo de Liquidez até a verificação das condições de liberação.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "ICSD, cura e liberação · cláusula 7.1.3(xix)",
+            "page": 60
+          }
+        ]
+      }
     ]
   },
   "axs03": {
@@ -555,6 +681,12 @@
       "termo": {
         "label": "1º aditamento ao termo de securitização · Vórtx",
         "href": "https://divida-v3.vercel.app/api/documentos?instrument=22K1397969&document=401700"
+      },
+      "cessaoConta": {
+        "label": "Cessão fiduciária de direitos creditórios"
+      },
+      "cessaoCredito": {
+        "label": "Contrato de cessão de créditos imobiliários"
       }
     },
     "bank": {
@@ -619,7 +751,11 @@
         "consequence": {
           "steps": [
             "Se o Fundo de Liquidez ficar abaixo do mínimo na data de verificação, a securitizadora pode usar os recebíveis cedidos que passam pela Conta Centralizadora, conforme as regras contratuais da conta. Se forem insuficientes, a Cedente deve recompor a diferença em até 10 dias úteis do recebimento da notificação.",
-            "Para o Fundo de Despesas, o termo também prevê recomposição com recebíveis, mediante comunicação prévia. Se o valor continuar insuficiente, a Cedente deve recompor em até 10 dias úteis do recebimento da notificação."
+            "Para o Fundo de Despesas, o termo também prevê recomposição com recebíveis, mediante comunicação prévia. Se o valor continuar insuficiente, a Cedente deve recompor em até 10 dias úteis do recebimento da notificação.",
+            "Se a securitizadora pagar despesas com outros recursos do Patrimônio Separado, a Cedente deve reembolsar em até 5 dias úteis mediante comunicação, nas condições do termo.",
+            "Caso se configure um Evento de Retenção na forma da cessão, o bloqueio recai sobre os recursos da Conta Vinculada Consórcio.",
+            "A partir do 12º mês da integralização, o uso do Fundo de Liquidez em 3 pagamentos consecutivos ou 4 alternados em 12 meses é hipótese de recompra compulsória deliberada.",
+            "Se a obrigação de recompor se enquadrar no inadimplemento pecuniário da cláusula 7.2 e persistir após o prazo aplicável, a cessão prevê recompra compulsória automática."
           ],
           "references": [
             {
@@ -631,11 +767,63 @@
               "source": "termo",
               "clause": "Fundo de Liquidez · cláusula 10.9.2",
               "page": 101
+            },
+            {
+              "source": "termo",
+              "clause": "Reembolso · cláusula 10.8.4",
+              "page": 100
+            },
+            {
+              "source": "cessaoConta",
+              "clause": "Evento de Retenção · cláusulas 4.5 e 4.5.1"
+            },
+            {
+              "source": "cessaoCredito",
+              "clause": "Uso recorrente do Fundo de Liquidez · cláusula 7.1(xvi)",
+              "page": 48
+            },
+            {
+              "source": "cessaoCredito",
+              "clause": "Recompra compulsória automática · cláusula 7.2(i)",
+              "page": 50
             }
           ]
         }
+      },
+      {
+        "name": "Conta Vinculada Consórcio",
+        "ending": "40-1",
+        "purpose": "Receber os pagamentos dos consorciados.",
+        "rule": "Arrecadação e repasse conforme a cessão",
+        "detail": "Banco Santander. Movimentação pela estrutura de garantias da operação.",
+        "references": [
+          {
+            "source": "cessaoConta",
+            "clause": "Conta vinculada e arrecadação · cláusulas 3.1 e 3.4",
+            "page": 9
+          }
+        ]
       }
-    ]
+    ],
+    "checks": [
+      {
+        "title": "Fluxo da Conta Vinculada e cobertura",
+        "detail": "A cessão de crédito indica 2,00x para a relação entre fluxo e serviço da dívida. A cessão fiduciária indica 1,80x no dispositivo de contratação de agente de cobrança. A aplicação dos dois testes requer confirmação com o agente fiduciário. O Índice de Cobertura de 1,30x é um teste separado.",
+        "references": [
+          {
+            "source": "cessaoCredito",
+            "clause": "Fluxo e cobertura · cláusula 7.1(xvii)–(xviii)",
+            "page": 48
+          },
+          {
+            "source": "cessaoConta",
+            "clause": "Fluxo e contratação de agente · cláusula 4.6.1",
+            "page": 15
+          }
+        ]
+      }
+    ],
+    "accountRulesHeading": "Regra e referências"
   },
   "axs04": {
     "instrument": "23F0046476 · CRI Opea · 139ª emissão",
@@ -644,6 +832,12 @@
       "termo": {
         "label": "Termo de securitização · Vórtx",
         "href": "https://divida-v3.vercel.app/api/documentos?instrument=23F0046476&document=416564"
+      },
+      "cessaoConta": {
+        "label": "Cessão fiduciária de direitos creditórios"
+      },
+      "cessaoCredito": {
+        "label": "Contrato de cessão de créditos imobiliários"
       }
     },
     "bank": {
@@ -709,7 +903,10 @@
         "consequence": {
           "steps": [
             "Se o Fundo de Liquidez ficar abaixo do mínimo na data de verificação, a securitizadora pode usar os recebíveis cedidos que passam pela Conta Centralizadora, conforme as regras contratuais da conta. Se forem insuficientes, a Cedente deve recompor a diferença em até 10 dias úteis do recebimento da notificação.",
-            "Para o Fundo de Despesas, o termo também prevê recomposição com recebíveis, mediante comunicação prévia. Se o valor continuar insuficiente, a Cedente deve recompor em até 10 dias úteis do recebimento da notificação."
+            "Para o Fundo de Despesas, o termo também prevê recomposição com recebíveis, mediante comunicação prévia. Se o valor continuar insuficiente, a Cedente deve recompor em até 10 dias úteis do recebimento da notificação.",
+            "Se a securitizadora pagar despesas com outros recursos do Patrimônio Separado, a Cedente deve reembolsar em até 5 dias úteis mediante comunicação, nas condições do termo.",
+            "Caso se configure um Evento de Retenção na forma da cessão, o bloqueio recai sobre os recursos da Conta Vinculada Consórcio.",
+            "A partir do 12º mês da integralização, o uso do Fundo de Liquidez em 4 pagamentos consecutivos ou 5 alternados em 12 meses é hipótese de recompra compulsória deliberada."
           ],
           "references": [
             {
@@ -721,11 +918,64 @@
               "source": "termo",
               "clause": "Fundo de Liquidez · cláusula 10.9.2",
               "page": 91
+            },
+            {
+              "source": "termo",
+              "clause": "Reembolso · cláusula 10.8.4",
+              "page": 89
+            },
+            {
+              "source": "cessaoConta",
+              "clause": "Evento de Retenção · cláusulas 4.5 e 4.5.1"
+            },
+            {
+              "source": "cessaoCredito",
+              "clause": "Uso recorrente do Fundo de Liquidez · item (xv)",
+              "page": 46
             }
           ]
         }
+      },
+      {
+        "name": "Conta Vinculada Consórcio",
+        "ending": "68-9",
+        "purpose": "Receber os pagamentos dos consorciados.",
+        "rule": "Arrecadação e repasse conforme a cessão",
+        "detail": "Banco Santander. Movimentação pela estrutura de garantias da operação.",
+        "references": [
+          {
+            "source": "cessaoConta",
+            "clause": "Conta vinculada e arrecadação · cláusulas 3.1 e 3.4",
+            "page": 10
+          }
+        ]
       }
-    ]
+    ],
+    "checks": [
+      {
+        "title": "Verificação do Fundo de Despesas",
+        "detail": "O termo fixa R$ 50 mil para o Fundo de Despesas e prevê a verificação até o primeiro dia útil subsequente ao pagamento do CRI.",
+        "references": [
+          {
+            "source": "termo",
+            "clause": "Fundo de Despesas · cláusula 10.8.1",
+            "page": 88
+          }
+        ]
+      },
+      {
+        "title": "Bloqueio da conta arrecadadora",
+        "detail": "Constituem Eventos de Retenção as hipóteses de recompra compulsória, multa indenizatória ou vencimento final das obrigações sem quitação integral, nas condições da cessão fiduciária.",
+        "references": [
+          {
+            "source": "cessaoConta",
+            "clause": "Gatilhos · cláusula 4.5.1",
+            "page": 16
+          }
+        ]
+      }
+    ],
+    "accountRulesHeading": "Regra e referências"
   },
   "axs02": {
     "instrument": "CRI 22L1467623 · Debênture AXSD11",
@@ -750,6 +1000,12 @@
       "compartilhamento": {
         "label": "Contrato de compartilhamento de garantias · Vórtx",
         "href": "https://divida-v3.vercel.app/api/documentos?instrument=22L1467623&document=403235"
+      },
+      "agd2026": {
+        "label": "AGD de 09/11/2026 e escritura consolidada"
+      },
+      "credCri": {
+        "label": "Contrato de cessão de créditos imobiliários do CRI"
       }
     },
     "bank": {
@@ -864,7 +1120,8 @@
         "consequence": {
           "steps": [
             "Se faltar saldo no Fundo PMT do CRI, a securitizadora pode recompor a reserva com os recebíveis cedidos da Conta Centralizadora, conforme a cascata. Se os recursos forem insuficientes, a Cedente deve aportar a diferença em até 10 dias úteis do recebimento da notificação.",
-            "O Fundo de Despesas tem procedimento próprio. A securitizadora pode usar os recebíveis após comunicar a Cedente. Se a diferença permanecer, a Cedente tem até 10 dias úteis do recebimento da notificação para recompor o fundo."
+            "O Fundo de Despesas tem procedimento próprio. A securitizadora pode usar os recebíveis após comunicar a Cedente. Se a diferença permanecer, a Cedente tem até 10 dias úteis do recebimento da notificação para recompor o fundo.",
+            "A partir do 12º mês após a integralização, o uso do Fundo PMT do CRI em 3 pagamentos consecutivos ou 4 alternados em 12 meses é hipótese de recompra compulsória deliberada. O inadimplemento pecuniário segue o gatilho de recompra automática nas condições da cláusula 8.2."
           ],
           "references": [
             {
@@ -876,6 +1133,11 @@
               "source": "termo",
               "clause": "Fundo PMT CRI · cláusula 11.2.2",
               "page": 103
+            },
+            {
+              "source": "credCri",
+              "clause": "Uso recorrente e inadimplemento · cláusulas 8.1 e 8.2",
+              "page": 65
             }
           ]
         }
@@ -956,7 +1218,8 @@
         "consequence": {
           "steps": [
             "Se o saldo total da Escrow ficar abaixo do mínimo, a Emissora deve recompor a conta em até 3 dias úteis do recebimento da notificação e enviar o extrato ao Agente Fiduciário.",
-            "Na verificação específica do Fundo PMT, o Agente Fiduciário pode usar os recebíveis cedidos que transitam pela Escrow. Se forem insuficientes, a Emissora deve recompor o Fundo PMT em até 10 dias úteis do recebimento da notificação. O prazo depende da obrigação indicada na notificação."
+            "Na verificação específica do Fundo PMT, o Agente Fiduciário pode usar os recebíveis cedidos que transitam pela Escrow. Se forem insuficientes, a Emissora deve recompor o Fundo PMT em até 10 dias úteis do recebimento da notificação. O prazo depende da obrigação indicada na notificação.",
+            "A partir do 12º mês após a integralização, o uso do Fundo PMT das debêntures em 3 pagamentos consecutivos ou 4 alternados em 12 meses é hipótese de vencimento antecipado não automático."
           ],
           "references": [
             {
@@ -968,6 +1231,11 @@
               "source": "deb",
               "clause": "Recomposição do Fundo PMT · cláusula 5.2.3",
               "page": 57
+            },
+            {
+              "source": "agd2026",
+              "clause": "Uso recorrente do Fundo PMT · cláusula 4.14.8",
+              "page": 64
             }
           ]
         }
@@ -976,8 +1244,8 @@
         "name": "Conta Vinculada Consórcio",
         "ending": "00-2",
         "purpose": "Recebe os créditos cedidos dos consorciados e alimenta a cascata de pagamentos.",
-        "rule": "Arrecadação compartilhada",
-        "detail": "Os repasses seguem a ordem prevista na cessão fiduciária.",
+        "rule": "Arrecadação e repasses conforme a cascata",
+        "detail": "Os recebíveis do Consórcio transitam para a Centralizadora do CRI e para a Escrow das debêntures conforme a cascata vigente.",
         "references": [
           {
             "source": "cessao",
@@ -987,32 +1255,78 @@
         ],
         "balance": {
           "kind": "dependent",
-          "message": "Valor mínimo próprio pendente de confirmação em fonte pública."
-        }
+          "message": "A conta arrecada e repassa recursos. O montante retido é apurado pela cascata da operação."
+        },
+        "pendingBalance": false
+      }
+    ],
+    "checks": [
+      {
+        "title": "Exclusão da Cooperativa",
+        "detail": "Os titulares do CRI aprovaram a exclusão em outubro de 2026. Os debenturistas aprovaram a exclusão em novembro e o aditamento retirou as referências da escritura.",
+        "references": [
+          {
+            "source": "agd2026",
+            "clause": "Exclusão da Cooperativa · cláusula 2.7",
+            "page": 22
+          }
+        ]
       },
       {
-        "name": "Conta Vinculada Cooperativa",
-        "ending": "00-3",
-        "purpose": "Recebe os créditos cedidos dos cooperados e alimenta a cascata de pagamentos.",
-        "rule": "Arrecadação compartilhada",
-        "detail": "Os repasses seguem a ordem prevista na cessão fiduciária.",
+        "title": "Amortizações extraordinárias mensais",
+        "detail": "O texto consolidado prevê R$ 400 mil por mês de dezembro de 2026 a outubro de 2027, com R$ 211.764,80 para o CRI e R$ 188.235,20 para as debêntures. O evento de novembro aparece separadamente no calendário.",
         "references": [
           {
-            "source": "cessao",
-            "clause": "Identificação da conta e regras da cascata",
-            "page": 17
+            "source": "agd2026",
+            "clause": "Pagamentos mensais · cláusula 4.13.9",
+            "page": 50
           }
-        ],
-        "balance": {
-          "kind": "dependent",
-          "message": "Valor mínimo próprio pendente de confirmação em fonte pública."
-        }
+        ]
+      },
+      {
+        "title": "Cash sweep sobre geração de caixa",
+        "detail": "O excedente positivo apurado pela fórmula contratual é destinado à amortização extraordinária até R$ 200 mil ao mês. A divisão é de 52,9412% para o CRI e 47,0588% para as debêntures. Os limites acumulados são de R$ 900.000,40 e R$ 799.999,60, respectivamente. A apuração depende dos extratos e da memória de cálculo.",
+        "references": [
+          {
+            "source": "agd2026",
+            "clause": "Apuração e limite · cláusula 4.13.9",
+            "page": 50
+          },
+          {
+            "source": "agd2026",
+            "clause": "Cascata e documentação · aditamento à cessão",
+            "page": 169
+          }
+        ]
+      },
+      {
+        "title": "Dispensa do Índice de Cobertura",
+        "detail": "A AGD prevê dispensa específica por descumprimento do Índice de Cobertura nos exercícios de 2024, 2025 e 2026, condicionada à anuência correspondente dos titulares do CRI. Para exercícios seguintes, o aditamento mantém o acompanhamento do índice.",
+        "references": [
+          {
+            "source": "agd2026",
+            "clause": "Deliberação sobre a dispensa e suas condições",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "title": "Consequência por falta de pagamento",
+        "detail": "O texto consolidado da escritura caracteriza a falta de pagamento das amortizações extraordinárias obrigatórias como inadimplemento pecuniário. Aplicam-se os prazos de cura e os procedimentos previstos nos documentos da operação.",
+        "references": [
+          {
+            "source": "agd2026",
+            "clause": "Amortizações e inadimplemento · cláusula 2.2",
+            "page": 20
+          }
+        ]
       }
-    ]
+    ],
+    "accountRulesHeading": "Regra e referências"
   },
   "axs01": {
     "instrument": "AXSA11 e AXSA21 · 1ª emissão · duas séries",
-    "status": "Mapa parcial",
+    "status": "Mapeamento contratual",
     "sources": {
       "escritura": {
         "label": "Escritura pública · Vórtx",
@@ -1026,8 +1340,8 @@
       {
         "name": "Conta Vinculada Fundo de Liquidez",
         "purpose": "Vincula a reserva de liquidez da emissão.",
-        "rule": "Mínimo do fundo estático",
-        "detail": "A escritura remete o cálculo e a recomposição ao contrato de cessão fiduciária.",
+        "rule": "Uma PMT sênior no Estático + aportes do Dinâmico Sênior",
+        "detail": "A meta do Estático deve ser atingida até o 18º mês do início da rentabilidade. O Dinâmico Subordinado tem acompanhamento próprio.",
         "references": [
           {
             "source": "escritura",
@@ -1041,17 +1355,21 @@
           }
         ],
         "balance": {
-          "kind": "dependent",
-          "message": "A fórmula e os parâmetros do fundo aguardam confirmação em fonte pública."
+          "kind": "monthly_reserve",
+          "code": "AXSA11",
+          "end": "penultimate",
+          "subordinatedCode": "AXSA21",
+          "label": "Meta projetada dos fundos da série sênior",
+          "detail": "A meta soma o Estático e o Dinâmico Sênior. A referência subordinada depende da cascata e fica fora da soma."
         },
-        "pendingBalance": true,
         "ending": "22-9",
         "consequence": {
           "steps": [
             "Se o Estático for usado para completar o aporte mensal do Dinâmico Sênior, o valor usado deve ser recomposto em até 12 meses. As distribuições de recursos ficam suspensas até a recomposição do saldo mínimo.",
             "Se o saldo mínimo do Estático ficar abaixo do exigido ao fim do 18º mês contado do início da rentabilidade, configura-se um evento de vencimento antecipado não automático. A Emissora pode aportar a diferença para evitar esse evento.",
             "A escritura exige que o Estático esteja provisionado para distribuições a partir da primeira apuração do ICSD 2, junto com as demais condições dessa cláusula.",
-            "A cessão admite que o Dinâmico Subordinado fique abaixo da parcela da segunda série ao final do ciclo de composição. Essa insuficiência, por si só, fica fora das hipóteses de descumprimento previstas nessa cláusula."
+            "A cessão admite que o Dinâmico Subordinado fique abaixo da parcela da segunda série ao final do ciclo de composição. Essa insuficiência, por si só, fica fora das hipóteses de descumprimento previstas nessa cláusula.",
+            "Se ocorrer um Evento de Retenção, as contas vinculadas ficam bloqueadas conforme a cessão, ressalvadas as exceções contratuais."
           ],
           "references": [
             {
@@ -1068,9 +1386,19 @@
               "source": "escritura",
               "clause": "Condições para distribuição · cláusula 8.1.2(xxiii)",
               "page": 59
+            },
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Bloqueio e exceções · cláusulas 4.3 e 4.3.1"
             }
           ]
-        }
+        },
+        "balanceReferences": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Fundos Sênior e Subordinado · cláusulas 5.1 a 5.3"
+          }
+        ]
       },
       {
         "name": "Conta Vinculada Consórcio",
@@ -1104,6 +1432,32 @@
           }
         ],
         "ending": "09-2"
+      },
+      {
+        "name": "Conta de Livre Movimentação da Emissora",
+        "ending": "37-1",
+        "purpose": "Receber recursos liberados conforme a cascata.",
+        "rule": "Livre movimentação",
+        "detail": "Banco Santander. A liberação dos recursos da operação segue as condições contratuais.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Definições e movimentação das contas"
+          }
+        ]
+      },
+      {
+        "name": "Conta de Livre Movimentação do Consórcio",
+        "ending": "74-0",
+        "purpose": "Receber recursos liberados conforme a cascata.",
+        "rule": "Livre movimentação",
+        "detail": "Banco Santander. A liberação dos recursos da operação segue as condições contratuais.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Definições e movimentação das contas"
+          }
+        ]
       }
     ],
     "bank": {
@@ -1127,12 +1481,38 @@
             "page": 59
           }
         ]
+      },
+      {
+        "title": "Apoio entre AXS 01 e AXS 05",
+        "detail": "A cascata prevê usar recursos do Dinâmico Subordinado para cobrir insuficiência dos fundos sênior ou estático da AXS 05, conforme a ordem contratual. A metodologia do ICSD considera as duas operações.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Transferências entre as operações · cláusula 4.2.1(iv)(d)–(e)"
+          },
+          {
+            "source": "escritura",
+            "clause": "Metodologia do ICSD · Anexos IV.1 e IV.2"
+          }
+        ]
+      },
+      {
+        "title": "ICSD 1 e aporte de cura",
+        "detail": "O mínimo é 1,10x. Quando a cura for aplicável, o aporte deve ser feito em até 5 dias úteis da notificação. O valor fica retido na Conta Vinculada Emissora. A liberação exige ICSD 1 de pelo menos 1,10x sem contar o aporte.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Descumprimento e cura do ICSD 1 · cláusula 8.1.2(xxiv)",
+            "page": 60
+          }
+        ]
       }
-    ]
+    ],
+    "accountRulesHeading": "Regra e referências"
   },
   "axs05": {
     "instrument": "AXSC12 e AXSC22 · 2ª emissão · duas séries",
-    "status": "Mapa parcial",
+    "status": "Mapeamento contratual",
     "sources": {
       "escritura": {
         "label": "Escritura pública · Vórtx",
@@ -1150,8 +1530,8 @@
       {
         "name": "Conta Vinculada Fundo de Liquidez",
         "purpose": "Vincula a reserva de liquidez da emissão.",
-        "rule": "Mínimo do fundo estático",
-        "detail": "A escritura remete o cálculo e a recomposição ao contrato de cessão fiduciária.",
+        "rule": "Uma PMT sênior no Estático + aportes do Dinâmico Sênior",
+        "detail": "A meta do Estático deve ser atingida até o 18º mês do início da rentabilidade. O Dinâmico Subordinado tem acompanhamento próprio.",
         "references": [
           {
             "source": "escritura",
@@ -1165,17 +1545,21 @@
           }
         ],
         "balance": {
-          "kind": "dependent",
-          "message": "A fórmula e os parâmetros do fundo aguardam confirmação em fonte pública."
+          "kind": "monthly_reserve",
+          "code": "AXSC12",
+          "end": "penultimate",
+          "subordinatedCode": "AXSC22",
+          "label": "Meta projetada dos fundos da série sênior",
+          "detail": "A meta soma o Estático e o Dinâmico Sênior. A referência subordinada depende da cascata e fica fora da soma."
         },
-        "pendingBalance": true,
         "ending": "11-9",
         "consequence": {
           "steps": [
             "Se o Estático for usado para completar o aporte mensal do Dinâmico Sênior, o valor usado deve ser recomposto em até 12 meses. As distribuições de recursos ficam suspensas até a recomposição do saldo mínimo.",
             "Se o saldo mínimo do Estático ficar abaixo do exigido ao fim do 18º mês contado do início da rentabilidade, configura-se um evento de vencimento antecipado não automático. A Emissora pode aportar a diferença para evitar esse evento.",
             "A escritura exige que o Estático esteja provisionado para distribuições a partir da primeira apuração do ICSD 2, junto com as demais condições dessa cláusula.",
-            "A cessão admite que o Dinâmico Subordinado fique abaixo da parcela da segunda série ao final do ciclo de composição. Essa insuficiência, por si só, fica fora das hipóteses de descumprimento previstas nessa cláusula."
+            "A cessão admite que o Dinâmico Subordinado fique abaixo da parcela da segunda série ao final do ciclo de composição. Essa insuficiência, por si só, fica fora das hipóteses de descumprimento previstas nessa cláusula.",
+            "Se ocorrer um Evento de Retenção, as contas vinculadas ficam bloqueadas conforme a cessão, ressalvadas as exceções contratuais."
           ],
           "references": [
             {
@@ -1192,9 +1576,19 @@
               "source": "aditamento",
               "clause": "Condições para distribuição · cláusula 8.1.2(xxiii)",
               "page": 66
+            },
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Bloqueio e exceções · cláusulas 4.3 e 4.3.1"
             }
           ]
-        }
+        },
+        "balanceReferences": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Fundos Sênior e Subordinado · cláusulas 5.1 a 5.3"
+          }
+        ]
       },
       {
         "name": "Conta Vinculada Consórcio",
@@ -1228,6 +1622,32 @@
           }
         ],
         "ending": "10-2"
+      },
+      {
+        "name": "Conta de Livre Movimentação da Emissora",
+        "ending": "41-9",
+        "purpose": "Receber recursos liberados conforme a cascata.",
+        "rule": "Livre movimentação",
+        "detail": "Banco Santander. A liberação dos recursos da operação segue as condições contratuais.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Definições e movimentação das contas"
+          }
+        ]
+      },
+      {
+        "name": "Conta de Livre Movimentação do Consórcio",
+        "ending": "15-5",
+        "purpose": "Receber recursos liberados conforme a cascata.",
+        "rule": "Livre movimentação",
+        "detail": "Banco Santander. A liberação dos recursos da operação segue as condições contratuais.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Definições e movimentação das contas"
+          }
+        ]
       }
     ],
     "bank": {
@@ -1251,8 +1671,34 @@
             "page": 66
           }
         ]
+      },
+      {
+        "title": "Apoio entre AXS 01 e AXS 05",
+        "detail": "A cascata prevê usar recursos do Dinâmico Subordinado para cobrir insuficiência dos fundos sênior ou estático da AXS 01, conforme a ordem contratual. A metodologia do ICSD considera as duas operações.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Transferências entre as operações · cláusula 4.2.1(iv)(d)–(e)"
+          },
+          {
+            "source": "aditamento",
+            "clause": "Metodologia do ICSD · Anexos IV.1 e IV.2"
+          }
+        ]
+      },
+      {
+        "title": "ICSD 1 e aporte de cura",
+        "detail": "O mínimo é 1,10x. Quando a cura for aplicável, o aporte deve ser feito em até 5 dias úteis da notificação. O valor fica retido na Conta Vinculada Emissora. A liberação exige ICSD 1 de pelo menos 1,10x sem contar o aporte.",
+        "references": [
+          {
+            "source": "aditamento",
+            "clause": "Descumprimento e cura do ICSD 1 · cláusula 8.1.2(xxiv)",
+            "page": 67
+          }
+        ]
       }
-    ]
+    ],
+    "accountRulesHeading": "Regra e referências"
   },
   "axs06": {
     "instrument": "AXSE11 e AXSE12 · 1ª e 2ª emissões",
@@ -1261,6 +1707,9 @@
       "cessao": {
         "label": "Cessão fiduciária de 12/03/2026 · Vórtx",
         "href": "https://divida-v3.vercel.app/api/documentos?instrument=AXSE11&document=718338"
+      },
+      "segundaEscritura": {
+        "label": "1º aditamento consolidado à escritura da segunda emissão"
       }
     },
     "accounts": [
@@ -1299,13 +1748,19 @@
         "consequence": {
           "steps": [
             "Se o Estático for usado para completar a retenção mensal do Dinâmico, o valor usado deve ser recomposto em até 6 meses. As distribuições de recursos ficam suspensas até a recomposição do saldo mínimo do Estático.",
-            "A cessão fixa 15/09/2027 como limite para atingir o saldo mínimo do Estático das duas emissões. Se o mínimo ficar abaixo do exigido nessa data, configura-se um evento de vencimento antecipado não automático. A Emissora pode aportar a diferença para evitar esse evento."
+            "A cessão fixa 15/09/2027 como limite para atingir o saldo mínimo do Estático das duas emissões. Se o mínimo ficar abaixo do exigido nessa data, configura-se um evento de vencimento antecipado não automático. A Emissora pode aportar a diferença para evitar esse evento.",
+            "Se ocorrer um Evento de Retenção, os recursos nas contas vinculadas ficam bloqueados na forma da cessão e de suas exceções."
           ],
           "references": [
             {
               "source": "cessao",
               "clause": "Recomposição e vencimento antecipado · cláusulas 5.2.1 a 5.2.3",
               "page": 23
+            },
+            {
+              "source": "cessao",
+              "clause": "Evento de Retenção · cláusulas 4.4 e 4.4.1",
+              "page": 21
             }
           ]
         }
@@ -1388,6 +1843,34 @@
           }
         ],
         "ending": "52-7"
+      },
+      {
+        "name": "Conta de Livre Movimentação da Emissora",
+        "ending": "03-0",
+        "purpose": "Receber recursos liberados conforme a cascata.",
+        "rule": "Livre movimentação",
+        "detail": "Banco Santander. A liberação dos recursos da operação segue as condições contratuais.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Definições e movimentação das contas",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "name": "Conta de Livre Movimentação do Consórcio",
+        "ending": "65-4",
+        "purpose": "Receber recursos liberados conforme a cascata.",
+        "rule": "Livre movimentação",
+        "detail": "Banco Santander. A liberação dos recursos da operação segue as condições contratuais.",
+        "references": [
+          {
+            "source": "cessao",
+            "clause": "Definições e movimentação das contas",
+            "page": 3
+          }
+        ]
       }
     ],
     "bank": {
@@ -1416,8 +1899,31 @@
             "page": 23
           }
         ]
+      },
+      {
+        "title": "Caixa e ICSD para distribuição",
+        "detail": "Antes da primeira apuração aplicável do ICSD, a escritura exige caixa mínimo de R$ 3,5 milhões, com exceção da primeira distribuição. A partir da apuração, exige ICSD de pelo menos 1,20x, caixa mínimo de R$ 500 mil após a distribuição e Fundo Estático provisionado, entre as demais condições.",
+        "references": [
+          {
+            "source": "segundaEscritura",
+            "clause": "Distribuição · cláusula 8.1.2(xxiv)",
+            "page": 54
+          }
+        ]
+      },
+      {
+        "title": "ICSD de manutenção",
+        "detail": "O mínimo contratual é 1,10x. O descumprimento se enquadra nas hipóteses de vencimento antecipado não automático, observadas as condições de cura e retenção do aporte na Conta Vinculada Emissora.",
+        "references": [
+          {
+            "source": "segundaEscritura",
+            "clause": "ICSD e cura · cláusula 8.1.2(xxv)",
+            "page": 55
+          }
+        ]
       }
-    ]
+    ],
+    "accountRulesHeading": "Regra e referências"
   },
   "axs09": {
     "instrument": "AXS911 · 1ª emissão · série única",
@@ -1444,7 +1950,7 @@
         "name": "Fundo de Liquidez Estático",
         "purpose": "Mantém a reserva para o serviço da dívida nas hipóteses previstas para o fundo estático.",
         "rule": "Uma próxima PMT ordinária",
-        "detail": "O relatório da Vórtx identifica o Fundo de Liquidez Estático nesta conta.",
+        "detail": "Final 47-3 no acompanhamento operacional da Vórtx e do Financeiro. A redação da cessão prevê os dois fundos na conta final 46-6. A formalização da destinação operacional segue em conferência.",
         "references": [
           {
             "source": "relatorio",
@@ -1497,8 +2003,9 @@
           "kind": "monthly_reserve",
           "code": "AXS911",
           "component": "dynamic",
-          "detail": "A projeção mostra o acumulado programado do ciclo de seis aportes mensais.",
-          "end": "penultimate"
+          "detail": "A contagem principal segue a data de verificação contratual. Antes do dia 12, o cartão também mostra a projeção após a verificação do mês.",
+          "end": "penultimate",
+          "verificationDay": "12"
         },
         "consequence": {
           "steps": [
@@ -1522,8 +2029,8 @@
       {
         "name": "Conta Vinculada Emissora",
         "purpose": "Recebe indenizações de seguros e os recebíveis de operação e manutenção previstos nos documentos.",
-        "rule": "Regra de saldo pendente",
-        "detail": "Os destinos dos recursos seguem as condições da escritura e da cessão fiduciária.",
+        "rule": "Retenção conforme a cascata",
+        "detail": "A conta centraliza recursos da Emissora e aplica as prioridades de despesas e fundos da cessão.",
         "references": [
           {
             "source": "ata",
@@ -1534,24 +2041,32 @@
             "source": "escritura",
             "clause": "Destino de indenizações de seguro",
             "page": 64
+          },
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Cascata · cláusula 4.2.1"
           }
         ],
-        "pendingBalance": true,
+        "pendingBalance": false,
         "ending": "45-9"
       },
       {
         "name": "Conta Vinculada Consórcio",
         "purpose": "Conta indicada para movimentações vinculadas ao Consórcio.",
-        "rule": "Regra de saldo pendente",
-        "detail": "A escritura indica a conta para o desembolso do mútuo permitido em favor do Consórcio.",
+        "rule": "Recebíveis destinados à cascata",
+        "detail": "A conta recebe os pagamentos dos consorciados e libera os recursos conforme a ordem contratual.",
         "references": [
           {
             "source": "escritura",
             "clause": "Cláusula 8.1.1(x)",
             "page": 46
+          },
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Cascata · cláusula 4.2.1"
           }
         ],
-        "pendingBalance": true,
+        "pendingBalance": false,
         "ending": "65-4"
       },
       {
@@ -1591,6 +2106,32 @@
           }
         ],
         "ending": "48-0"
+      },
+      {
+        "name": "Conta de Livre Movimentação da Emissora",
+        "ending": "98-8",
+        "purpose": "Receber recursos liberados conforme a cascata.",
+        "rule": "Livre movimentação",
+        "detail": "Banco Santander. A liberação dos recursos da operação segue as condições contratuais.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Definições e movimentação das contas"
+          }
+        ]
+      },
+      {
+        "name": "Conta de Livre Movimentação do Consórcio",
+        "ending": "70-3",
+        "purpose": "Receber recursos liberados conforme a cascata.",
+        "rule": "Livre movimentação",
+        "detail": "Banco Santander. A liberação dos recursos da operação segue as condições contratuais.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Definições e movimentação das contas"
+          }
+        ]
       }
     ],
     "bank": {
@@ -1607,11 +2148,36 @@
           "page": 1
         }
       ]
-    }
+    },
+    "checks": [
+      {
+        "title": "Distribuição de recursos",
+        "detail": "A escritura condiciona a distribuição ao Completion Físico-Financeiro, ICSD de pelo menos 1,30x e demais requisitos. Para mútuos e pagamentos a partes relacionadas, valem os limites da cláusula, incluindo o teto anual atualizado pelo IPCA nas hipóteses previstas.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Distribuição · cláusula 8.1.1(ix)",
+            "page": 44
+          }
+        ]
+      },
+      {
+        "title": "ICSD e aporte em Pagamentos Restritos",
+        "detail": "O mínimo é 1,20x. Se o índice for superior a 1,05x e inferior a 1,20x, a escritura permite cura por aporte em até 5 dias úteis da notificação, conforme seus limites. O aporte fica retido em Pagamentos Restritos até o cumprimento das condições de liberação. As primeiras datas de cálculo são 31/12/2026 e 30/06/2027.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "ICSD, cura e retenção · cláusula 8.1.2(xxxiii)–(xxxiv)",
+            "page": 55
+          }
+        ]
+      }
+    ],
+    "accountRulesHeading": "Regra e referências"
   },
   "axs10": {
     "instrument": "AXS412 · 2ª emissão · 1ª série",
-    "status": "Mapa parcial",
+    "status": "Projeção parcial do Estático",
     "sources": {
       "escritura": {
         "label": "Escritura do refinanciamento · Vórtx",
@@ -1623,10 +2189,10 @@
     },
     "accounts": [
       {
-        "name": "Conta Vinculada Emissor",
+        "name": "Conta Vinculada Centralizadora",
         "purpose": "Recebe o preço de integralização e determinados proventos vinculados.",
-        "rule": "Fundo de liquidez estático provisionado",
-        "detail": "A escritura remete a fórmula do saldo mínimo à cessão fiduciária. O provisionamento é condição para distribuição de recursos nas hipóteses previstas.",
+        "rule": "Estático constituído até 15/05/2029",
+        "detail": "A cessão soma as próximas parcelas de amortização e juros das duas emissões aplicáveis. A verificação é semestral no dia útil seguinte a cada pagamento a partir de 15/05/2029.",
         "references": [
           {
             "source": "escritura",
@@ -1645,15 +2211,19 @@
           }
         ],
         "balance": {
-          "kind": "dependent",
-          "message": "O valor do fundo estático aguarda confirmação em fonte pública."
+          "kind": "next_payments",
+          "count": 1,
+          "code": "AXS412",
+          "label": "Parcela projetada de AXS412",
+          "detail": "A meta contratual considera as duas emissões aplicáveis. Esta projeção mostra a parcela que consta no calendário do painel."
         },
-        "pendingBalance": true,
+        "pendingBalance": false,
         "ending": "92-7",
         "consequence": {
           "steps": [
             "Após o uso dos recursos do Estático, o saldo mínimo deve ser recomposto em até 15 dias úteis. A falta de recomposição ao fim desse prazo configura evento de vencimento antecipado não automático. A Emissora e os Fiadores podem aportar a diferença para evitar esse evento.",
-            "O provisionamento do Estático também é condição para as distribuições sujeitas ao inciso (xxiii) da escritura."
+            "O provisionamento do Estático também é condição para as distribuições sujeitas ao inciso (xxiii) da escritura.",
+            "A falta de constituição do Estático até 15/05/2029 configura evento de vencimento antecipado não automático. Se houver Evento de Retenção, aplica-se o bloqueio da Centralizadora e da Escrow, conforme a cessão."
           ],
           "references": [
             {
@@ -1665,9 +2235,25 @@
               "source": "escritura",
               "clause": "Condições para distribuição · inciso (xxiii)(c)",
               "page": 44
+            },
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Vencimento antecipado · cláusula 5.1.1",
+              "page": 14
+            },
+            {
+              "source": "cessaoReferenciada",
+              "clause": "Bloqueio · cláusula 4.3"
             }
           ]
-        }
+        },
+        "balanceReferences": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Constituição e verificação · cláusulas 5.1.1 e 5.1.2",
+            "page": 14
+          }
+        ]
       },
       {
         "name": "Conta de livre circulação do Emissor",
@@ -1698,6 +2284,24 @@
             }
           ]
         }
+      },
+      {
+        "name": "Conta Vinculada Escrow",
+        "ending": "29-6",
+        "purpose": "Receber os recursos remanescentes da integralização.",
+        "rule": "Liberação mediante anuência",
+        "detail": "Banco Daycoval. A cessão requer anuência dos debenturistas para movimentação, nos termos aplicáveis.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Definição da Escrow · cláusula 1.2(iii)",
+            "page": 6
+          },
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Movimentação da Escrow · cláusula 4.2.1"
+          }
+        ]
       }
     ],
     "bank": {
@@ -1709,11 +2313,24 @@
           "page": 23
         }
       ]
-    }
+    },
+    "accountRulesHeading": "Regra e referências",
+    "checks": [
+      {
+        "title": "Conferência da meta e do saldo da Escrow",
+        "detail": "Para fechar a meta das duas emissões e identificar os recursos ainda sujeitos a anuência, confira o cronograma das emissões aplicáveis e o saldo da Escrow no extrato do banco depositário.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Meta do Estático e movimentação das contas · cláusulas 5.1.1 e 4.2.1"
+          }
+        ]
+      }
+    ]
   },
   "axs11": {
     "instrument": "AXSI11 · 1ª emissão · série única",
-    "status": "Mapa parcial",
+    "status": "Mapeamento contratual",
     "sources": {
       "ata": {
         "label": "Ata pública da Emissora · Central de Balanços",
@@ -1721,14 +2338,18 @@
       },
       "cessaoReferenciada": {
         "label": "1º aditamento à cessão fiduciária"
+      },
+      "escrituraConsolidada": {
+        "label": "2º aditamento à escritura consolidada",
+        "href": "./assets/documents/axs11-segundo-aditivo-assinado.pdf"
       }
     },
     "accounts": [
       {
         "name": "Conta Vinculada Fundo de Liquidez",
         "purpose": "Mantém recursos abrangidos pela garantia financeira da emissão.",
-        "rule": "Regra de saldo pendente",
-        "detail": "A ata identifica a conta e remete o detalhamento à cessão fiduciária.",
+        "rule": "Uma PMT no Estático + aportes mensais de 1/6 no Dinâmico",
+        "detail": "O Estático acompanha a próxima parcela de juros e amortização. O Dinâmico é composto nos seis meses que antecedem a PMT.",
         "references": [
           {
             "source": "ata",
@@ -1742,10 +2363,11 @@
           }
         ],
         "balance": {
-          "kind": "dependent",
-          "message": "A fórmula e o final da conta aguardam confirmação em documentos públicos."
+          "kind": "monthly_reserve",
+          "code": "AXSI11",
+          "end": "penultimate",
+          "label": "Saldo mínimo projetado do Fundo de Liquidez"
         },
-        "pendingBalance": true,
         "ending": "08-7",
         "consequence": {
           "steps": [
@@ -1770,7 +2392,14 @@
               "page": 23
             }
           ]
-        }
+        },
+        "balanceReferences": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Composição e verificação · cláusulas 5.1 e 5.2",
+            "page": 24
+          }
+        ]
       },
       {
         "name": "Conta Vinculada Emissora",
@@ -1804,8 +2433,72 @@
           }
         ],
         "ending": "09-4"
+      },
+      {
+        "name": "Conta Vinculada Consórcio",
+        "ending": "06-3",
+        "purpose": "Receber os pagamentos dos consorciados.",
+        "rule": "Arrecadação e repasses pela cascata",
+        "detail": "Banco Santander. Os valores seguem as prioridades de CUSD e locação previstas no contrato.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Conta Vinculada do Consórcio · cláusula 1.2(iv)",
+            "page": 6
+          }
+        ]
+      },
+      {
+        "name": "Conta de Livre Movimentação da Emissora",
+        "ending": "00-9",
+        "purpose": "Receber recursos liberados conforme a cascata.",
+        "rule": "Livre movimentação",
+        "detail": "Banco Santander. A liberação dos recursos da operação segue as condições contratuais.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Definições e movimentação das contas"
+          }
+        ]
+      },
+      {
+        "name": "Conta de Livre Movimentação do Consórcio",
+        "ending": "02-5",
+        "purpose": "Receber recursos liberados conforme a cascata.",
+        "rule": "Livre movimentação",
+        "detail": "Banco Santander. A liberação dos recursos da operação segue as condições contratuais.",
+        "references": [
+          {
+            "source": "cessaoReferenciada",
+            "clause": "Definições e movimentação das contas"
+          }
+        ]
       }
-    ]
+    ],
+    "checks": [
+      {
+        "title": "Distribuição de recursos",
+        "detail": "A escritura condiciona a distribuição à adimplência, ao Completion Físico-Financeiro, a ICSD de pelo menos 1,30x e às demais condições. A redução de capital exige índice de capitalização de pelo menos 15% nas hipóteses da cláusula.",
+        "references": [
+          {
+            "source": "escrituraConsolidada",
+            "clause": "Distribuição · cláusula 8.1.1(ix)"
+          }
+        ]
+      },
+      {
+        "title": "ICSD e aporte retido na Conta Emissora",
+        "detail": "O mínimo é 1,20x. Quando admitida, a cura para índice superior a 1,05x e inferior a 1,20x deve ocorrer em até 5 dias úteis da notificação, conforme os limites da escritura. Os recursos do aporte ficam retidos na Conta Vinculada Emissora. As primeiras datas de cálculo são 30/06/2028 e 31/12/2028. A faculdade de aporte para cura se aplica às medições subsequentes.",
+        "references": [
+          {
+            "source": "escrituraConsolidada",
+            "clause": "ICSD e cura · cláusula 8.1.2(xxxiv)–(xxxv)",
+            "page": 66
+          }
+        ]
+      }
+    ],
+    "accountRulesHeading": "Regra e referências"
   },
   "paxs12": {
     "instrument": "PAXS12 · 2ª emissão · série única",
@@ -1875,6 +2568,22 @@
             "source": "escritura",
             "clause": "Gatilho e prazo · cláusulas 7.1 a 7.1.3",
             "page": 19
+          }
+        ]
+      },
+      {
+        "title": "Comunicação de amortização extraordinária",
+        "detail": "A escritura exige notificar B3, agente fiduciário e escriturador com antecedência mínima de 3 dias úteis da data estipulada para a amortização. A inadimplência pecuniária segue as hipóteses de vencimento antecipado e os prazos aplicáveis.",
+        "references": [
+          {
+            "source": "escritura",
+            "clause": "Comunicação · cláusula 7.1.4",
+            "page": 20
+          },
+          {
+            "source": "escritura",
+            "clause": "Vencimento antecipado · cláusulas 8.1.1 e 8.1.2",
+            "page": 23
           }
         ]
       }

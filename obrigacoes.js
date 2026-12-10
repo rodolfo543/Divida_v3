@@ -52,7 +52,7 @@
       };
     }
     if (rule.kind === 'combined') {
-      const funds = rule.funds.map(({ label, balance }) => ({ label, ...balanceAt(balance, date) }));
+      const funds = rule.funds.map(({ label, balance }) => ({ ...balanceAt(balance, date), label }));
       const complete = funds.every(fund => fund.total !== undefined);
       const highlighted = funds.find(fund => fund.label === rule.highlight);
       return {
@@ -66,7 +66,7 @@
       };
     }
     if (rule.kind === 'conditional') {
-      if (date > rule.transition) return { message: 'A fase com este teste de saldo já encerrou.' };
+      if (date > rule.transition) return { message: rule.after || 'A fase com este teste de saldo já encerrou.' };
       if (date === rule.transition) return { message: 'Data de transição. Confirme a regra aplicável com o agente fiduciário.' };
       return {
         label: rule.label,
@@ -125,7 +125,10 @@
       return { message: 'Composição indisponível para a próxima PMT.' };
     }
     const month = date.slice(0, 7);
-    const installments = cycle?.installments.filter(item => item.month <= month) || [];
+    const monthInstallments = cycle?.installments.filter(item => item.month <= month) || [];
+    const installments = rule.verificationDay
+      ? monthInstallments.filter(item => `${item.month}-${rule.verificationDay}` <= date)
+      : monthInstallments;
     const staticReserve = cents(next.payment);
     const dynamicReserve = cents(installments.at(-1)?.planned_cumulative);
     const dynamicLabel = dynamicEnded ? 'Composição encerrada após a penúltima parcela' : `Fundo dinâmico · ${installments.length}/6 acumulados`;
@@ -133,17 +136,33 @@
       return {
         total: dynamicReserve,
         label: 'Composição projetada do fundo dinâmico',
-        lines: [[`PMT de referência · ${day(next.date)}`, cash(staticReserve)], ['Composição do ciclo', dynamicEnded ? 'Encerrada' : `${installments.length} de 6 parcelas`]],
+        lines: [
+          [`PMT de referência · ${day(next.date)}`, cash(staticReserve)],
+          [rule.verificationDay ? 'Parcelas com data de verificação atingida' : 'Composição do ciclo',
+            dynamicEnded ? 'Encerrada' : `${installments.length} de 6 parcelas`],
+          ...(rule.verificationDay && monthInstallments.length > installments.length
+            ? [[`Projeção ao dia ${rule.verificationDay} · ${monthInstallments.length}/6`,
+                cash(cents(monthInstallments.at(-1).planned_cumulative))]]
+            : [])
+        ],
         detail: rule.detail
       };
     }
+    const additionalReserve = rule.subordinatedCode
+      ? balanceAt({ kind: 'monthly_reserve', code: rule.subordinatedCode, component: 'dynamic' }, date)
+      : null;
+    const nextAfterPayment = rule.showAfterPayment ? scheduled[1] : null;
     return {
       label: rule.label,
       total: staticReserve + dynamicReserve,
       components: { fixed: staticReserve, dynamic: dynamicReserve },
       lines: [
         [`Fundo estático · PMT de ${day(next.date)}`, cash(staticReserve)],
-        [dynamicLabel, cash(dynamicReserve)]
+        [dynamicLabel, cash(dynamicReserve)],
+        ...(additionalReserve ? [['Dinâmico subordinado · referência adicional',
+          additionalReserve.total === undefined ? additionalReserve.message : cash(additionalReserve.total)]] : []),
+        ...(nextAfterPayment ? [[`Estático após a liquidação · PMT de ${day(nextAfterPayment.date)}`,
+          cash(cents(nextAfterPayment.payment))]] : [])
       ],
       detail: rule.detail || 'O fundo dinâmico considera a composição programada até a competência selecionada.'
     };
@@ -233,7 +252,7 @@
         <div class="obligation-sources">${references(entry.bank.references, entry.sources)}</div>
       </div>` : ''}
       <table class="obligation-table">
-        <thead><tr><th scope="col">Conta vinculada</th><th scope="col">Finalidade</th><th scope="col">${esc(entry.accountRulesHeading || 'Regra e fonte pública')}</th></tr></thead>
+        <thead><tr><th scope="col">Conta</th><th scope="col">Finalidade</th><th scope="col">${esc(entry.accountRulesHeading || 'Regra e fonte pública')}</th></tr></thead>
         <tbody>${accountRows}</tbody>
       </table>
     </section>`;
