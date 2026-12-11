@@ -74,7 +74,7 @@
       },
       {
         "label": "Saldo atual",
-        "value": "40819505.612"
+        "value": "40843343.9008"
       },
       {
         "label": "Próximo PMT",
@@ -84,15 +84,15 @@
     "pu_fields": [
       {
         "label": "PU cheio",
-        "value": "1020.4876403"
+        "value": "1021.08359752"
       },
       {
         "label": "PU vazio",
-        "value": "1020.4876403"
+        "value": "1021.08359752"
       },
       {
         "label": "PU juros",
-        "value": "7.15916567"
+        "value": "7.58315121"
       },
       {
         "label": "PU amortização",
@@ -100,7 +100,7 @@
       },
       {
         "label": "Principal atualizado",
-        "value": "40533138.9852"
+        "value": "40540017.8524"
       },
       {
         "label": "PMT da linha atual",
@@ -2648,7 +2648,7 @@
         "Amort_R$": 458891.12,
         "PMT_Total": 796174.31,
         "Saldo_Devedor_R$": 40094888.1,
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 37415521.389999986,
       "total_amortization_running": 16151569.409999998
@@ -2701,7 +2701,7 @@
         "Amort_R$": 458845.13,
         "PMT_Total": 810633.76,
         "Saldo_Devedor_R$": 39816482.4,
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 38163227.85999999,
       "total_amortization_running": 17126735.22
@@ -11554,7 +11554,7 @@
         "Amort_R$": 458891.12,
         "PMT_Total": 796174.31,
         "Saldo_Devedor_R$": 40094888.1,
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 37415521.389999986,
       "total_amortization_running": 16151569.409999998
@@ -11607,7 +11607,7 @@
         "Amort_R$": 458845.13,
         "PMT_Total": 810633.76,
         "Saldo_Devedor_R$": 39816482.4,
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 38163227.85999999,
       "total_amortization_running": 17126735.22
@@ -17921,11 +17921,11 @@
     }
   ],
   "summary": {
-    "current_balance": 40819505.612,
-    "current_principal": 40533138.9852,
-    "current_pu_cheio": 1020.4876403,
-    "current_pu_vazio": 1020.4876403,
-    "current_pu_juros": 7.15916567,
+    "current_balance": 40843343.9008,
+    "current_principal": 40540017.8524,
+    "current_pu_cheio": 1021.08359752,
+    "current_pu_vazio": 1021.08359752,
+    "current_pu_juros": 7.58315121,
     "current_pu_amort": 0.0,
     "current_payment": 0.0,
     "total_interest": 44414542.09,
@@ -17935,10 +17935,10 @@
     "next_payment_amount": 796174.31,
     "next_interest_amount": 337283.19,
     "next_amortization_amount": 458891.12,
-    "last_event_date": "10/12/2026",
+    "last_event_date": "11/12/2026",
     "final_balance": 0.0,
-    "duration_years": 5.08622771567279,
-    "wal_years": 5.7112853539709745,
+    "duration_years": 5.083489864885658,
+    "wal_years": 5.708547503183843,
     "tir_annual_pct": 10.893869512120535,
     "tir_monthly_pct": 0.8654185085795074,
     "contracted_rate_label": "IPCA + 11%",
@@ -18623,13 +18623,13 @@
         "amount": 483792.8825967412
       }
     ],
-    "monthly_balance_variation": 190206.1528000012,
-    "monthly_balance_update": 54988.90520000458,
-    "monthly_balance_interest": 135217.24759999663,
+    "monthly_balance_variation": 214044.4415999949,
+    "monthly_balance_update": 61867.7723999992,
+    "monthly_balance_interest": 152176.6691999957,
     "monthly_balance_amortization": 0,
     "monthly_balance_premium": 0,
     "monthly_balance_reference_date": "30/11/2026",
-    "monthly_balance_current_date": "10/12/2026",
+    "monthly_balance_current_date": "11/12/2026",
     "monthly_balance_update_label": "Atualização IPCA"
   },
   "timeline": [
@@ -18681,7 +18681,7 @@
         "Amort_R$": 458891.12,
         "PMT_Total": 796174.31,
         "Saldo_Devedor_R$": 40094888.1,
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 37415521.389999986,
       "total_amortization_running": 16151569.409999998
@@ -18734,7 +18734,7 @@
         "Amort_R$": 458845.13,
         "PMT_Total": 810633.76,
         "Saldo_Devedor_R$": 39816482.4,
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 38163227.85999999,
       "total_amortization_running": 17126735.22
@@ -28031,7 +28031,7 @@
             "Amort_R$": 458891.12,
             "PMT_Total": 796174.31,
             "Saldo_Devedor_R$": 40094888.1,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 37415521.389999986,
           "total_amortization_running": 16151569.409999998
@@ -28084,7 +28084,7 @@
             "Amort_R$": 516320.68,
             "PMT_Total": 912238.52,
             "Saldo_Devedor_R$": 44811239.96,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 37811439.22999999,
           "total_amortization_running": 16667890.089999998
@@ -28137,7 +28137,7 @@
             "Amort_R$": 458845.13,
             "PMT_Total": 810633.76,
             "Saldo_Devedor_R$": 39816482.4,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 38163227.85999999,
           "total_amortization_running": 17126735.22
@@ -28190,7 +28190,7 @@
             "Amort_R$": 516231.99,
             "PMT_Total": 871809.11,
             "Saldo_Devedor_R$": 44496658.55,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 38518804.97999999,
           "total_amortization_running": 17642967.209999997
@@ -138368,11 +138368,11 @@
         }
       ],
       "summary": {
-        "current_balance": 86823332.0933,
-        "current_principal": 86214228.5688,
-        "current_pu_cheio": 1021.4517733658936,
-        "current_pu_vazio": 1021.4517733658936,
-        "current_pu_juros": 7.165929483048496,
+        "current_balance": 86869443.9799,
+        "current_principal": 86224301.76955,
+        "current_pu_cheio": 1021.9941786152928,
+        "current_pu_vazio": 1021.9941786152928,
+        "current_pu_juros": 7.5899137043990255,
         "current_pu_amort": 18.46136899,
         "current_payment": 1543053.31,
         "total_interest": 94419137.32,
@@ -138384,14 +138384,14 @@
         "next_amortization_amount": 975595.47,
         "last_event_date": "16/11/2026",
         "final_balance": 0.0,
-        "duration_years": 5.086233791655655,
-        "wal_years": 5.7113143333419005,
+        "duration_years": 5.083495940868523,
+        "wal_years": 5.7085764825547685,
         "tir_annual_pct": 10.893869512120524,
         "tir_monthly_pct": 0.8654185085795074,
         "contracted_rate_label": "IPCA + 11%",
         "contracted_rate_display": "Média ponderada: 11,00% a.a.",
-        "contracted_rate_annual_pct": 11.0,
-        "effective_spread_annual_pct": -0.10613048787947577,
+        "contracted_rate_annual_pct": 10.999999999999998,
+        "effective_spread_annual_pct": -0.10613048787947399,
         "tir_cashflows": [
           {
             "date": "23/12/2022",
@@ -139070,13 +139070,13 @@
             "amount": 1028059.8755180751
           }
         ],
-        "monthly_balance_variation": 368007.23544999957,
-        "monthly_balance_update": 80535.36200000346,
-        "monthly_balance_interest": 287471.8734499961,
+        "monthly_balance_variation": 414119.12204999477,
+        "monthly_balance_update": 90608.56274999678,
+        "monthly_balance_interest": 323510.559299998,
         "monthly_balance_amortization": 0,
         "monthly_balance_premium": 0,
         "monthly_balance_reference_date": "30/11/2026",
-        "monthly_balance_current_date": "10/12/2026",
+        "monthly_balance_current_date": "11/12/2026",
         "monthly_balance_update_label": "Atualização IPCA"
       },
       "timeline": [
@@ -139300,7 +139300,7 @@
           },
           {
             "label": "Saldo atual",
-            "value": "46003826.4813"
+            "value": "46026100.0791"
           },
           {
             "label": "Próximo PMT",
@@ -139310,15 +139310,15 @@
         "pu_fields": [
           {
             "label": "PU cheio",
-            "value": "1022.30725514"
+            "value": "1022.80222398"
           },
           {
             "label": "PU vazio",
-            "value": "1022.30725514"
+            "value": "1022.80222398"
           },
           {
             "label": "PU juros",
-            "value": "7.17193106"
+            "value": "7.59591471"
           },
           {
             "label": "PU amortização",
@@ -139326,7 +139326,7 @@
           },
           {
             "label": "Principal atualizado",
-            "value": "45681089.5836"
+            "value": "45684283.91715"
           },
           {
             "label": "PMT da linha atual",
@@ -141927,7 +141927,7 @@
             "Amort_R$": 516320.68,
             "PMT_Total": 912238.52,
             "Saldo_Devedor_R$": 44811239.96,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 37811439.22999999,
           "total_amortization_running": 16667890.089999998
@@ -141980,7 +141980,7 @@
             "Amort_R$": 516231.99,
             "PMT_Total": 871809.11,
             "Saldo_Devedor_R$": 44496658.55,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 38518804.97999999,
           "total_amortization_running": 17642967.209999997
@@ -150833,7 +150833,7 @@
             "Amort_R$": 516320.68,
             "PMT_Total": 912238.52,
             "Saldo_Devedor_R$": 44811239.96,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 37811439.22999999,
           "total_amortization_running": 16667890.089999998
@@ -150886,7 +150886,7 @@
             "Amort_R$": 516231.99,
             "PMT_Total": 871809.11,
             "Saldo_Devedor_R$": 44496658.55,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 38518804.97999999,
           "total_amortization_running": 17642967.209999997
@@ -208882,7 +208882,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -208934,7 +208934,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -208986,7 +208986,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209038,7 +209038,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209090,7 +209090,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209142,7 +209142,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209194,7 +209194,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209246,7 +209246,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209298,7 +209298,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209350,7 +209350,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209402,7 +209402,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209454,7 +209454,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209506,7 +209506,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209558,7 +209558,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209610,7 +209610,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209662,7 +209662,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209714,7 +209714,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209766,7 +209766,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209818,7 +209818,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209870,7 +209870,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 19820371.752000004,
           "total_amortization_running": 8554123.0692
@@ -209922,7 +209922,7 @@
             "Amortizacao_Extraordinaria": 4.70588444,
             "Total": 20.27196708,
             "Saldo_Pos_Evento": 995.8053324,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -209974,7 +209974,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210026,7 +210026,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210078,7 +210078,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210130,7 +210130,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210182,7 +210182,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210234,7 +210234,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210286,7 +210286,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210338,7 +210338,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210390,7 +210390,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210442,7 +210442,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210494,7 +210494,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210546,7 +210546,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210598,7 +210598,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210650,7 +210650,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210702,7 +210702,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210754,7 +210754,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210806,7 +210806,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210858,7 +210858,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20216289.591000006,
           "total_amortization_running": 9070443.7488
@@ -210910,7 +210910,7 @@
             "Amortizacao_Extraordinaria": 4.70588444,
             "Total": 19.37353587,
             "Saldo_Pos_Evento": 988.81463436,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 20571866.713800006,
           "total_amortization_running": 9586675.74015
@@ -339097,11 +339097,11 @@
         }
       ],
       "summary": {
-        "current_balance": 46003826.4813,
-        "current_principal": 45681089.5836,
-        "current_pu_cheio": 1022.30725514,
-        "current_pu_vazio": 1022.30725514,
-        "current_pu_juros": 7.17193106,
+        "current_balance": 46026100.0791,
+        "current_principal": 45684283.91715,
+        "current_pu_cheio": 1022.80222398,
+        "current_pu_vazio": 1022.80222398,
+        "current_pu_juros": 7.59591471,
         "current_pu_amort": 0.0,
         "current_payment": 0.0,
         "total_interest": 50004595.23,
@@ -339111,10 +339111,10 @@
         "next_payment_amount": 896710.76,
         "next_interest_amount": 380006.41,
         "next_amortization_amount": 516704.35,
-        "last_event_date": "10/12/2026",
+        "last_event_date": "11/12/2026",
         "final_balance": 0.0,
-        "duration_years": 5.086239190320088,
-        "wal_years": 5.711340082442572,
+        "duration_years": 5.0835013395329565,
+        "wal_years": 5.70860223165544,
         "tir_annual_pct": 10.893869512120524,
         "tir_monthly_pct": 0.8654185085795074,
         "contracted_rate_label": "IPCA + 11%",
@@ -339799,13 +339799,13 @@
             "amount": 544266.9929213339
           }
         ],
-        "monthly_balance_variation": 177801.08264999837,
-        "monthly_balance_update": 25546.45679999888,
-        "monthly_balance_interest": 152254.6258499995,
+        "monthly_balance_variation": 200074.68044999987,
+        "monthly_balance_update": 28740.79034999758,
+        "monthly_balance_interest": 171333.8901000023,
         "monthly_balance_amortization": 0,
         "monthly_balance_premium": 0,
         "monthly_balance_reference_date": "30/11/2026",
-        "monthly_balance_current_date": "10/12/2026",
+        "monthly_balance_current_date": "11/12/2026",
         "monthly_balance_update_label": "Atualização IPCA"
       },
       "timeline": [
@@ -339910,7 +339910,7 @@
             "Amort_R$": 516320.68,
             "PMT_Total": 912238.52,
             "Saldo_Devedor_R$": 44811239.96,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 37811439.22999999,
           "total_amortization_running": 16667890.089999998
@@ -339963,7 +339963,7 @@
             "Amort_R$": 516231.99,
             "PMT_Total": 871809.11,
             "Saldo_Devedor_R$": 44496658.55,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 38518804.97999999,
           "total_amortization_running": 17642967.209999997
@@ -340209,7 +340209,7 @@
           },
           {
             "label": "Saldo atual",
-            "value": "40819505.612"
+            "value": "40843343.9008"
           },
           {
             "label": "Próximo PMT",
@@ -340219,15 +340219,15 @@
         "pu_fields": [
           {
             "label": "PU cheio",
-            "value": "1020.4876403"
+            "value": "1021.08359752"
           },
           {
             "label": "PU vazio",
-            "value": "1020.4876403"
+            "value": "1021.08359752"
           },
           {
             "label": "PU juros",
-            "value": "7.15916567"
+            "value": "7.58315121"
           },
           {
             "label": "PU amortização",
@@ -340235,7 +340235,7 @@
           },
           {
             "label": "Principal atualizado",
-            "value": "40533138.9852"
+            "value": "40540017.8524"
           },
           {
             "label": "PMT da linha atual",
@@ -342783,7 +342783,7 @@
             "Amort_R$": 458891.12,
             "PMT_Total": 796174.31,
             "Saldo_Devedor_R$": 40094888.1,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 37415521.389999986,
           "total_amortization_running": 16151569.409999998
@@ -342836,7 +342836,7 @@
             "Amort_R$": 458845.13,
             "PMT_Total": 810633.76,
             "Saldo_Devedor_R$": 39816482.4,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 38163227.85999999,
           "total_amortization_running": 17126735.22
@@ -351689,7 +351689,7 @@
             "Amort_R$": 458891.12,
             "PMT_Total": 796174.31,
             "Saldo_Devedor_R$": 40094888.1,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 37415521.389999986,
           "total_amortization_running": 16151569.409999998
@@ -351742,7 +351742,7 @@
             "Amort_R$": 458845.13,
             "PMT_Total": 810633.76,
             "Saldo_Devedor_R$": 39816482.4,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 38163227.85999999,
           "total_amortization_running": 17126735.22
@@ -408751,7 +408751,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -408803,7 +408803,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -408855,7 +408855,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -408907,7 +408907,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -408959,7 +408959,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409011,7 +409011,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409063,7 +409063,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409115,7 +409115,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409167,7 +409167,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409219,7 +409219,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409271,7 +409271,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409323,7 +409323,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409375,7 +409375,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409427,7 +409427,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409479,7 +409479,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409531,7 +409531,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409583,7 +409583,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409635,7 +409635,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409687,7 +409687,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17257866.454,
           "total_amortization_running": 7138555.246799999
@@ -409739,7 +409739,7 @@
             "Amortizacao_Extraordinaria": 4.70588,
             "Total": 19.90435771,
             "Saldo_Pos_Evento": 1002.37220255,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -409791,7 +409791,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -409843,7 +409843,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -409895,7 +409895,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -409947,7 +409947,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -409999,7 +409999,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410051,7 +410051,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410103,7 +410103,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410155,7 +410155,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410207,7 +410207,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410259,7 +410259,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410311,7 +410311,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410363,7 +410363,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410415,7 +410415,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410467,7 +410467,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410519,7 +410519,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410571,7 +410571,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410623,7 +410623,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410675,7 +410675,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410727,7 +410727,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410779,7 +410779,7 @@
             "Amortizacao_Extraordinaria": 0.0,
             "Total": 0.0,
             "Saldo_Pos_Evento": "",
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17595149.64,
           "total_amortization_running": 7597446.369199999
@@ -410831,7 +410831,7 @@
             "Amortizacao_Extraordinaria": 4.70588,
             "Total": 20.26584399,
             "Saldo_Pos_Evento": 995.41206005,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 17946938.274,
           "total_amortization_running": 8056291.494799999
@@ -540006,11 +540006,11 @@
         }
       ],
       "summary": {
-        "current_balance": 40819505.612,
-        "current_principal": 40533138.9852,
-        "current_pu_cheio": 1020.4876403,
-        "current_pu_vazio": 1020.4876403,
-        "current_pu_juros": 7.15916567,
+        "current_balance": 40843343.9008,
+        "current_principal": 40540017.8524,
+        "current_pu_cheio": 1021.08359752,
+        "current_pu_vazio": 1021.08359752,
+        "current_pu_juros": 7.58315121,
         "current_pu_amort": 0.0,
         "current_payment": 0.0,
         "total_interest": 44414542.09,
@@ -540020,10 +540020,10 @@
         "next_payment_amount": 796174.31,
         "next_interest_amount": 337283.19,
         "next_amortization_amount": 458891.12,
-        "last_event_date": "10/12/2026",
+        "last_event_date": "11/12/2026",
         "final_balance": 0.0,
-        "duration_years": 5.08622771567279,
-        "wal_years": 5.7112853539709745,
+        "duration_years": 5.083489864885658,
+        "wal_years": 5.708547503183843,
         "tir_annual_pct": 10.893869512120535,
         "tir_monthly_pct": 0.8654185085795074,
         "contracted_rate_label": "IPCA + 11%",
@@ -540708,13 +540708,13 @@
             "amount": 483792.8825967412
           }
         ],
-        "monthly_balance_variation": 190206.1528000012,
-        "monthly_balance_update": 54988.90520000458,
-        "monthly_balance_interest": 135217.24759999663,
+        "monthly_balance_variation": 214044.4415999949,
+        "monthly_balance_update": 61867.7723999992,
+        "monthly_balance_interest": 152176.6691999957,
         "monthly_balance_amortization": 0,
         "monthly_balance_premium": 0,
         "monthly_balance_reference_date": "30/11/2026",
-        "monthly_balance_current_date": "10/12/2026",
+        "monthly_balance_current_date": "11/12/2026",
         "monthly_balance_update_label": "Atualização IPCA"
       },
       "timeline": [
@@ -540766,7 +540766,7 @@
             "Amort_R$": 458891.12,
             "PMT_Total": 796174.31,
             "Saldo_Devedor_R$": 40094888.1,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
           },
           "total_interest_running": 37415521.389999986,
           "total_amortization_running": 16151569.409999998
@@ -540819,7 +540819,7 @@
             "Amort_R$": 458845.13,
             "PMT_Total": 810633.76,
             "Saldo_Devedor_R$": 39816482.4,
-            "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+            "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
           },
           "total_interest_running": 38163227.85999999,
           "total_amortization_running": 17126735.22
@@ -591740,7 +591740,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -591792,7 +591792,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -591844,7 +591844,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -591896,7 +591896,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -591948,7 +591948,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592000,7 +592000,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592052,7 +592052,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592104,7 +592104,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592156,7 +592156,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592208,7 +592208,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592260,7 +592260,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592312,7 +592312,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592364,7 +592364,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592416,7 +592416,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592468,7 +592468,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592520,7 +592520,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592572,7 +592572,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592624,7 +592624,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592676,7 +592676,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17257866.454,
       "total_amortization_running": 7138555.246799999
@@ -592728,7 +592728,7 @@
         "Amortizacao_Extraordinaria": 4.70588,
         "Total": 19.90435771,
         "Saldo_Pos_Evento": 1002.37220255,
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | IBGE/SIDRA numero-indice IPCA"
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -592780,7 +592780,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -592832,7 +592832,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -592884,7 +592884,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -592936,7 +592936,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -592988,7 +592988,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593040,7 +593040,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593092,7 +593092,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593144,7 +593144,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593196,7 +593196,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593248,7 +593248,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593300,7 +593300,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593352,7 +593352,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593404,7 +593404,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593456,7 +593456,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593508,7 +593508,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593560,7 +593560,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593612,7 +593612,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593664,7 +593664,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593716,7 +593716,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593768,7 +593768,7 @@
         "Amortizacao_Extraordinaria": 0.0,
         "Total": 0.0,
         "Saldo_Pos_Evento": "",
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17595149.64,
       "total_amortization_running": 7597446.369199999
@@ -593820,7 +593820,7 @@
         "Amortizacao_Extraordinaria": 4.70588,
         "Total": 20.26584399,
         "Saldo_Pos_Evento": 995.41206005,
-        "Fonte_IPCA": "ANBIMA 09/12/2026 17:06 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
+        "Fonte_IPCA": "ANBIMA 10/12/2026 19:50 | https://www.anbima.com.br/informacoes/indicadores/ | Projetado fixo 0.4500000000% a.m."
       },
       "total_interest_running": 17946938.274,
       "total_amortization_running": 8056291.494799999
@@ -722999,7 +722999,7 @@
       "id": "axsgoias",
       "label": "AXS Goiás",
       "full_name": "AXS Goiás - Emissão 1 / Série ÚNICA",
-      "current_balance": 271825702.53104,
+      "current_balance": 271978602.2408,
       "next_payment_amount": 22870963.65,
       "total_interest": 361845268.17,
       "total_amortization": 493771583.33,
@@ -723011,7 +723011,7 @@
       "id": "axs06",
       "label": "AXS 06",
       "full_name": "AXS 06 - Consolidado / 1ª + 2ª Emissão",
-      "current_balance": 218775664.17193624,
+      "current_balance": 218881264.14104953,
       "next_payment_amount": 12979317.56,
       "total_interest": 374724795.63,
       "total_amortization": 412074031.43,
@@ -723023,7 +723023,7 @@
       "id": "axs11",
       "label": "AXS 11",
       "full_name": "AXS 11 - Emissao 1 / Serie UNICA",
-      "current_balance": 202373169.19,
+      "current_balance": 202489457.2803,
       "next_payment_amount": 14761129.01,
       "total_interest": 249439890.41,
       "total_amortization": 328492368.58,
@@ -723035,7 +723035,7 @@
       "id": "axs10",
       "label": "AXS 10",
       "full_name": "AXS - Emissão 2 / Série 1",
-      "current_balance": 177318961.01,
+      "current_balance": 177421395.72,
       "next_payment_amount": 17300612.85,
       "total_interest": 357316760.04,
       "total_amortization": 384660614.48,
@@ -723047,7 +723047,7 @@
       "id": "paxs12",
       "label": "AXS Participações",
       "full_name": "AXS Participações - Emissão 2 / Série Única",
-      "current_balance": 156203153.86137,
+      "current_balance": 156315106.310451,
       "next_payment_amount": 369566927.500485,
       "total_interest": 217667927.500485,
       "total_amortization": 151899000.0,
@@ -723059,7 +723059,7 @@
       "id": "axs04",
       "label": "AXS 04",
       "full_name": "AXS 4 - Emissao 139 / Serie UNICA",
-      "current_balance": 149118299.68896,
+      "current_balance": 149190498.05328,
       "next_payment_amount": 1981908.02,
       "total_interest": 163621321.71,
       "total_amortization": 216339469.32,
@@ -723071,7 +723071,7 @@
       "id": "axs08",
       "label": "AXS 08",
       "full_name": "AXS 08 - Emissao 1 / Serie UNICA",
-      "current_balance": 136580940.8424,
+      "current_balance": 136660705.8516,
       "next_payment_amount": 7635417.68,
       "total_interest": 178811538.75,
       "total_amortization": 209317253.22,
@@ -723083,7 +723083,7 @@
       "id": "axs01",
       "label": "AXS 01",
       "full_name": "AXS 01 - Refi / 2 Series",
-      "current_balance": 120856226.93900001,
+      "current_balance": 120909048.985416,
       "next_payment_amount": 8673394.98,
       "total_interest": 159294522.38,
       "total_amortization": 217668563.41,
@@ -723095,7 +723095,7 @@
       "id": "axs09",
       "label": "AXS 09",
       "full_name": "AXS ENERGIA 09 - Emissao 1 / Serie UNICA",
-      "current_balance": 112151405.67597,
+      "current_balance": 112216823.25981,
       "next_payment_amount": 8863377.12,
       "total_interest": 113107087.22,
       "total_amortization": 158098637.73,
@@ -723107,7 +723107,7 @@
       "id": "axs03",
       "label": "AXS 03",
       "full_name": "AXS III - Emissao 78 / Serie UNICA",
-      "current_balance": 111254293.66947,
+      "current_balance": 111308159.48162,
       "next_payment_amount": 1291813.05,
       "total_interest": 127370760.78,
       "total_amortization": 160598222.54,
@@ -723119,7 +723119,7 @@
       "id": "axs05",
       "label": "AXS 05",
       "full_name": "AXS 05 - 2a Emissao / 2 Series",
-      "current_balance": 95801754.22225001,
+      "current_balance": 95843894.826984,
       "next_payment_amount": 8146387.12,
       "total_interest": 112318118.53999999,
       "total_amortization": 165454127.6,
@@ -723131,7 +723131,7 @@
       "id": "axs02",
       "label": "AXS 02",
       "full_name": "AXS 02 - Consolidado CRI + Debenture",
-      "current_balance": 86823332.0933,
+      "current_balance": 86869443.9799,
       "next_payment_amount": 1692885.07,
       "total_interest": 94419137.32,
       "total_amortization": 130794225.22,
@@ -723143,7 +723143,7 @@
       "id": "axs07",
       "label": "AXS 07",
       "full_name": "AXS VII - Emissao 1 / Serie UNICA",
-      "current_balance": 71269073.583005,
+      "current_balance": 71309418.122385,
       "next_payment_amount": 1327767.78,
       "total_interest": 47675301.99,
       "total_amortization": 97120888.13,
@@ -723152,6 +723152,6 @@
       "badge": "DEB"
     }
   ],
-  "generated_at": "10/12/2026 08:00:08",
-  "generated_at_iso": "2026-12-10T08:00:08"
+  "generated_at": "11/12/2026 08:00:07",
+  "generated_at_iso": "2026-12-11T08:00:07"
 }
