@@ -3137,8 +3137,8 @@
     "next_amortization_amount": 370925.68,
     "last_event_date": "11/12/2026",
     "final_balance": 0.0,
-    "duration_years": 9.636426463945416,
-    "wal_years": 11.39013148590667,
+    "duration_years": 9.633688613158284,
+    "wal_years": 11.387393635119537,
     "tir_annual_pct": 9.230937451973887,
     "tir_monthly_pct": 0.738498105775931,
     "contracted_rate_label": "IPCA + 9,3515%",
@@ -119176,8 +119176,8 @@
         "next_amortization_amount": 2927014.6100000003,
         "last_event_date": "15/08/2026",
         "final_balance": 0.0,
-        "duration_years": 8.875837524201602,
-        "wal_years": 10.201456699842609,
+        "duration_years": 8.87309967341447,
+        "wal_years": 10.198718849055478,
         "tir_annual_pct": 9.502095138934042,
         "tir_monthly_pct": 0.75931408550729,
         "contracted_rate_label": "IPCA + 9,3515% / 10,9659%",
@@ -278289,8 +278289,8 @@
         "next_amortization_amount": 370925.68,
         "last_event_date": "11/12/2026",
         "final_balance": 0.0,
-        "duration_years": 9.636426463945416,
-        "wal_years": 11.39013148590667,
+        "duration_years": 9.633688613158284,
+        "wal_years": 11.387393635119537,
         "tir_annual_pct": 9.230937451973887,
         "tir_monthly_pct": 0.738498105775931,
         "contracted_rate_label": "IPCA + 9,3515%",
@@ -437546,8 +437546,8 @@
         "next_amortization_amount": 2556088.93,
         "last_event_date": "11/12/2026",
         "final_balance": 0.0,
-        "duration_years": 5.407556189092853,
-        "wal_years": 5.683194835651959,
+        "duration_years": 5.404818338305721,
+        "wal_years": 5.6804569848648265,
         "tir_annual_pct": 10.7700409476937,
         "tir_monthly_pct": 0.8560278355393081,
         "contracted_rate_label": "IPCA + 10,9659%",
@@ -593824,6 +593824,6 @@
       "badge": "DEB"
     }
   ],
-  "generated_at": "12/12/2026 09:58:04",
-  "generated_at_iso": "2026-12-12T09:58:04"
+  "generated_at": "13/12/2026 18:12:46",
+  "generated_at_iso": "2026-12-13T18:12:46"
 }
