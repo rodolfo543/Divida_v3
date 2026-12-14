@@ -4,7 +4,15 @@
   else root.CalendarCore = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function() {
   'use strict';
-  const TYPES = {payment: 'Pagamento de PMT', incorporation: 'Incorporação sem caixa', maturity: 'Vencimento', recomposition: 'Recomposição de fundo · 1/6'};
+  const TYPES = {payment: 'Pagamento de PMT', recomposition: 'Recomposição de fundo · 1/6', incorporation: 'Incorporação sem caixa', waiver: 'Waiver', maturity: 'Vencimento'};
+  const START_MONTH = '2026-01';
+  const TIMELINE_TYPES = {
+    payment: {label: TYPES.payment, short: 'PMT', field: 'payment', fill: 'D9F5E6', ink: '135735'},
+    recomposition: {label: 'Recomposição de fundo', short: 'Recomposição', field: 'recomposition', fill: 'FFF0BD', ink: '634600'},
+    incorporation: {label: 'Incorporação de juros', short: 'Incorporação', field: 'incorporation', fill: 'EFE2FF', ink: '562791'},
+    waiver: {label: TYPES.waiver, short: 'Waiver', fill: 'FCE0EE', ink: '841B56'},
+    maturity: {label: TYPES.maturity, short: TYPES.maturity, field: 'payment', fill: 'DDEEFF', ink: '164D85'}
+  };
   const months = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
   function cents(value) {
     if (value === null || value === undefined || value === '') return 0n;
@@ -21,6 +29,39 @@
   function iso(d) {return d.toISOString().slice(0, 10);}
   function shift(d, days) {const x = parse(d); x.setUTCDate(x.getUTCDate() + days); return iso(x);}
   function monthKey(year, month) {return `${year}-${String(month + 1).padStart(2, '0')}`;}
+  function monthRange(start, end) {
+    const date = parse(start + '-01'), result = [];
+    while (iso(date).slice(0, 7) <= end) {
+      result.push(iso(date).slice(0, 7));
+      date.setUTCMonth(date.getUTCMonth() + 1);
+    }
+    return result;
+  }
+  function eventAmount(event) {
+    const field = TIMELINE_TYPES[event.type]?.field;
+    return field ? cents(event[field]) : null;
+  }
+  function eventStatus(event, asOf) {
+    if (event.type === 'waiver') return event.status || 'Documentado';
+    if (event.type === 'recomposition') return 'Planejado';
+    return event.date > asOf ? 'Projetado' : 'Cronograma';
+  }
+  function timelineData(instruments, events, operation) {
+    const filtered = events.filter(event => event.date.slice(0, 7) >= START_MONTH && TIMELINE_TYPES[event.type]);
+    const byInstrument = new Map();
+    for (const event of filtered) {
+      if (!byInstrument.has(event.code)) byInstrument.set(event.code, new Map());
+      const byMonth = byInstrument.get(event.code);
+      const month = event.date.slice(0, 7);
+      if (!byMonth.has(month)) byMonth.set(month, []);
+      byMonth.get(month).push(event);
+    }
+    return {
+      events: filtered,
+      rows: instruments.filter(i => !operation || i.operation === operation)
+        .map(instrument => ({instrument, byMonth: byInstrument.get(instrument.code) || new Map()}))
+    };
+  }
   function monthDays(year, month) {
     const start = monthKey(year, month) + '-01', first = parse(start), offset = (first.getUTCDay() + 6) % 7;
     const days = new Date(Date.UTC(year, month + 1, 0)).getUTCDate();
@@ -34,6 +75,27 @@
     const map = new Map();
     events.forEach(event => {if (!map.has(event.date)) map.set(event.date, []); map.get(event.date).push(event);});
     return map;
+  }
+  function compareEvents(a, b) {
+    return a.date.localeCompare(b.date) || a.company.localeCompare(b.company) || a.code.localeCompare(b.code) || a.id.localeCompare(b.id);
+  }
+  function withWaivers(calendar, obligations) {
+    const waivers = [];
+    for (const [operation, obligation] of Object.entries(obligations)) {
+      for (const check of obligation.checks || []) {
+        if (!check.calendarEvent) continue;
+        const { date, code, status } = check.calendarEvent;
+        const instrument = calendar.instruments.find(i => i.code === code && i.operation === operation);
+        if (!instrument || !/^\d{4}-\d{2}-\d{2}$/.test(date) || Number.isNaN(parse(date).getTime()) || iso(parse(date)) !== date) {
+          throw new Error('Registro de waiver inválido: ' + operation);
+        }
+        const reference = check.references[0];
+        const source = [obligation.sources[reference.source].label, reference.page ? 'p. ' + reference.page : ''].filter(Boolean).join(' · ');
+        waivers.push({id: `waiver-${code}-${date}-${waivers.length + 1}`, date, operation, company: instrument.label,
+          code, series: instrument.series, type: 'waiver', title: check.title, status, note: check.detail, source});
+      }
+    }
+    return {...calendar, events: [...calendar.events.filter(e => e.type !== 'waiver'), ...waivers].sort(compareEvents)};
   }
   function withRecompositions(calendar, funding, referenceDay = 12) {
     if (funding.local_as_of !== calendar.local_as_of || funding.generated_at !== calendar.generated_at) throw new Error('As fontes de calendário e recomposição têm gerações diferentes.');
@@ -50,7 +112,7 @@
         planned_cumulative: row.planned_cumulative, reference_day: referenceDay, rank: row.rank, source_cycle_id: row.cycle_id,
         pending: row.pending, note: [instrument.note, row.pending ? instrument.review : ''].filter(Boolean).join(' ')};
     });
-    const all = [...calendar.events.filter(e => e.type !== 'recomposition'), ...events].sort((a,b) => a.date.localeCompare(b.date) || a.company.localeCompare(b.company) || a.code.localeCompare(b.code) || a.id.localeCompare(b.id));
+    const all = [...calendar.events.filter(e => e.type !== 'recomposition'), ...events].sort(compareEvents);
     if (new Set(all.map(e => e.id)).size !== all.length) throw new Error('Eventos duplicados na agenda.');
     return {...calendar, events: all, recomposition_count: events.length, recomposition_reference_day: referenceDay};
   }
@@ -68,7 +130,7 @@
     const stamp = new Date(builtAt).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
     const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AXS Energia//Agenda da divida//PT-BR','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:AXS Energia - Agenda da dívida'];
     for (const e of events) {
-      const description = e.type === 'recomposition'
+      const description = e.type === 'waiver' ? [e.title, e.status, e.note, e.source].filter(Boolean).join('\n') : e.type === 'recomposition'
         ? `${e.company} · ${e.series} · ${e.code}\n${TYPES[e.type]}\nAporte planejado: ${cash(cents(e.recomposition))}\nCompetência: ${e.competence}\nParcela: ${e.installment}/6\nPMT alvo: ${e.target_payment_date} · ${cash(cents(e.target_payment))}\nDia ${e.reference_day}: referência de planejamento, não agendamento bancário. Não confirma transferência.\n${e.note || ''}`
         : `${e.company} · ${e.series} · ${e.code}\n${TYPES[e.type]}\nPMT: ${cash(cents(e.payment))}\nJuros pagos: ${cash(cents(e.interest))}\nAmortização: ${cash(cents(e.amortization))}\nIncorporação (sem caixa): ${cash(cents(e.incorporation))}\nCronograma do modelo; não confirma liquidação. Valores futuros sujeitos aos índices.\n${e.note || ''}`;
       lines.push('BEGIN:VEVENT', `UID:${e.id}@divida.axs`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${e.date.replace(/-/g, '')}`,
@@ -77,5 +139,5 @@
     }
     lines.push('END:VCALENDAR'); return lines.map(fold).join('\r\n') + '\r\n';
   }
-  return {TYPES, months, cents, cash, sum, parse, iso, shift, monthKey, monthDays, matches, grouped, withRecompositions, calendarFile};
+  return {TYPES, START_MONTH, TIMELINE_TYPES, months, cents, cash, sum, parse, iso, shift, monthKey, monthRange, monthDays, matches, grouped, eventAmount, eventStatus, timelineData, withRecompositions, withWaivers, calendarFile};
 });

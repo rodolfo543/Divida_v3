@@ -1302,6 +1302,11 @@
       {
         "title": "Dispensa do Índice de Cobertura",
         "detail": "A AGD prevê dispensa específica por descumprimento do Índice de Cobertura nos exercícios de 2024, 2025 e 2026, condicionada à anuência correspondente dos titulares do CRI. Para exercícios seguintes, o aditamento mantém o acompanhamento do índice.",
+        "calendarEvent": {
+          "date": "2026-11-09",
+          "code": "AXSD11",
+          "status": "Condicionado"
+        },
         "references": [
           {
             "source": "agd2026",

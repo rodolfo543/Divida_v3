@@ -14,7 +14,15 @@ A primeira abertura seleciona o próximo compromisso disponível. O botão Hoje 
 
 Por orientação do Financeiro, os aportes de `data/recomposition.json` são exibidos no dia 12 da competência, como referência de planejamento. Não se trata de agendamento bancário. A junção é feita em leitura pela função `CalendarCore.withRecompositions`, sem alterar `data/calendar.json`, as parcelas do planejamento ou qualquer motor de dívida. As gerações das duas fontes devem coincidir; em falha da recomposição, os PMTs continuam disponíveis com aviso explícito, e o filtro de aportes fica desabilitado.
 
-Recomposições têm identificação roxa, filtro próprio e total monetário separado. O evento carrega o valor de aporte já calculado, a parcela de 1/6, a competência, a PMT alvo, o acumulado programado e a natureza. Seu campo de pagamento da dívida é zero. Tanto no mês como no dia e nos próximos compromissos, aportes não são somados aos PMTs. A AXS 10 continua fora do rateio. O link para a recomposição abre a mesma competência e instrumento. A exportação iCalendar inclui os aportes com identificação e UID próprios, preservando os eventos originais.
+Recomposições têm identificação amarela, filtro próprio e total monetário separado. O evento carrega o valor de aporte já calculado, a parcela de 1/6, a competência, a PMT alvo, o acumulado programado e a natureza. Seu campo de pagamento da dívida é zero. Tanto no mês como no dia e nos próximos compromissos, aportes não são somados aos PMTs. A AXS 10 continua fora do rateio. O link para a recomposição abre a mesma competência e instrumento. A exportação iCalendar inclui os aportes com identificação e UID próprios, preservando os eventos originais.
+
+### Linha do tempo e Excel
+
+A linha do tempo usa os filtros de empresa e tipo do calendário. O período começa em janeiro de 2026 e vai até o último mês dos cronogramas publicados ou o mês atual, o que for mais tarde. As cores são verde para PMT, amarelo para recomposição, roxo para incorporação, rosa para waiver e azul para vencimento. A emissão e a série ficam fixas durante a rolagem horizontal.
+
+O Excel exporta o período completo com os filtros aplicados. A aba Linha do tempo agrupa as emissões, exibe os meses em colunas e soma os valores do mesmo tipo dentro da competência. A aba Eventos mantém as datas, valores e referências individuais. O vencimento com pagamento tem linha própria na matriz.
+
+Waivers são incluídos quando um item de `checks` de `data/obrigacoes.json` possui `calendarEvent` com data ISO da deliberação, código do instrumento e situação. A descrição e a referência vêm do mesmo item. A dispensa da AXS 02 registrada na AGD de 09/11/2026 aparece na debênture AXSD11 com a condição de anuência dos titulares do CRI. O calendário não infere waivers de cláusulas genéricas ou de lacunas no cronograma.
 
 No retrato inicial de novembro/2026 são 8 eventos: 2 recomposições em 12/11 (R$ 2.745.963,61), 5 PMTs e 1 incorporação em 16/11. Os PMTs permanecem em R$ 5.888.981,02 e as incorporações em R$ 10.292.114,32. Os testes também cobrem PMT e aporte no mesmo dia, junção repetida sem duplicação e fontes com gerações incompatíveis.
 

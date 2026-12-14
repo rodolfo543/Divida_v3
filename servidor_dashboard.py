@@ -148,6 +148,8 @@ def sync_frontend_assets() -> None:
     write_text(DOCS_DIR / "chat-widget.js", chat_widget)
     for filename in ("vortx.html", "vortx.css", "vortx.js", "vortx-core.js", "navigation.css",
                      "calendario.html", "calendario.css", "calendario.js", "calendario-core.js",
+                     "calendario-timeline.js", "calendario-xlsx.js",
+                     "vendor/jszip.min.js", "vendor/JSZip-LICENSE.txt",
                      "finance-common.js", "finance-pages.css", "recomposicao.html", "recomposicao.js",
                      "documentos.html", "documentos.css", "documentos.js", "documents-core.js",
                      "obrigacoes.html", "obrigacoes.css", "obrigacoes.js", "data/obrigacoes.json"):

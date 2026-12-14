@@ -10,3 +10,142 @@
 .day-total.recomposition{background:#c29aff0a;border-color:#c29aff35}.event-type.recomposition{background:#c29aff17;color:#d4acff}.day-amount.incorporation{color:var(--accent-blue)}
 .upcoming-day strong em{display:block;font-family:Manrope,sans-serif;font-style:normal;font-size:9px;font-weight:600;letter-spacing:.03em;color:var(--muted);margin-bottom:5px}.upcoming-day strong+strong{margin-top:12px}
 @media(max-width:650px){.calendar-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.calendar-page {
+  --event-green: #73f0c5;
+  --event-yellow: #f4d578;
+  --event-purple: #d4acff;
+  --event-pink: #ff9ece;
+  --event-blue: #82b5ff;
+}
+.payment { --event-color: var(--event-green); }
+.recomposition { --event-color: var(--event-yellow); }
+.incorporation { --event-color: var(--event-purple); }
+.waiver { --event-color: var(--event-pink); }
+.maturity { --event-color: var(--event-blue); }
+.calendar-page .dot { background: var(--event-color); }
+.calendar-page .event-type {
+  color: var(--event-color);
+  background: color-mix(in srgb, var(--event-color) 12%, transparent);
+}
+.calendar-page .calendar-metric.recomposition strong,
+.calendar-page .day-amount.recomposition,
+.calendar-page .day-amount.incorporation,
+.calendar-page .day-total.recomposition strong,
+.calendar-page .upcoming-day strong.recomposition,
+.calendar-page .event-card.recomposition .event-amount { color: var(--event-color); }
+.calendar-page .day-total.recomposition {
+  background: #f4d5780a;
+  border-color: #f4d57835;
+}
+.calendar-timeline-link { color: var(--accent); font-size: 11px; white-space: nowrap; }
+.debt-timeline { margin-top: 22px; }
+.debt-timeline-heading, .debt-timeline-tools, .debt-timeline-tools form, .debt-timeline-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.debt-timeline-heading { justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.debt-timeline-heading h2, .debt-timeline-dialog h2 {
+  font: 500 25px "Space Grotesk", sans-serif;
+  letter-spacing: -.035em;
+  margin: 0;
+}
+.debt-timeline-heading p, .debt-timeline-note, .debt-timeline-message {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+.debt-timeline-heading p { margin: 5px 0 0; }
+.debt-timeline-tools { flex-wrap: wrap; margin-top: 17px; gap: 12px; }
+.debt-timeline-tools label { font-size: 11px; font-weight: 700; }
+.debt-timeline-tools input {
+  background: #102237;
+  border: 1px solid #294057;
+  border-radius: 8px;
+  color: var(--text);
+  font: inherit;
+  font-size: 12px;
+  min-height: 35px;
+  padding: 6px 9px;
+  width: 88px;
+}
+.debt-timeline-tools input[aria-invalid="true"] { border-color: var(--event-pink); }
+.debt-timeline-tools .secondary-button { min-height: 35px; padding: 7px 11px; }
+.debt-timeline-legend { margin: 16px 0 12px; font-size: 11px; }
+.debt-timeline-legend .dot { width: 7px; height: 7px; }
+.debt-timeline-message { margin: 8px 0; }
+.debt-timeline-message:empty { display: none; }
+.debt-timeline-message.error { color: var(--event-pink); }
+.debt-timeline-grid {
+  max-height: 550px;
+  overflow: auto;
+  border: 1px solid #294057;
+  border-radius: 11px;
+  scrollbar-color: #53748c #102237;
+  background: #0d1f32;
+}
+.debt-timeline-grid:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.debt-timeline-table { border-collapse: separate; border-spacing: 0; width: max-content; text-align: left; }
+.debt-timeline-table :is(th, td) { border-bottom: 1px solid #263a50; border-right: 1px solid #263a50; }
+.debt-timeline-table thead { position: sticky; top: 0; z-index: 2; }
+.debt-timeline-table thead th { background: #182e45; }
+.debt-timeline-table tr > :first-child { position: sticky; left: 0; z-index: 1; width: 168px; padding: 9px 12px; }
+.debt-timeline-table tbody th { background: #14283e; }
+.debt-timeline-table tbody tr:nth-child(even) td { background: #102438; }
+.debt-timeline-table th { font-size: 12px; }
+.debt-timeline-table tbody th :is(strong, span, small) { display: block; }
+.debt-timeline-table tbody th :is(span, small) { color: var(--muted); font-size: 10px; margin-top: 3px; }
+.debt-timeline-table td { width: 154px; padding: 4px; vertical-align: top; }
+.debt-timeline-table thead button {
+  width: 100%;
+  padding: 9px;
+  background: transparent;
+  border: 0;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--muted);
+}
+.debt-timeline-table thead button:hover { color: var(--text); }
+.debt-timeline-table thead button[aria-current] { background: #235443; color: #a2ffdb; }
+.timeline-event {
+  display: grid;
+  width: 100%;
+  gap: 3px;
+  text-align: left;
+  padding: 5px 6px;
+  color: var(--event-color);
+  background: color-mix(in srgb, var(--event-color) 8%, #102237);
+  border: 1px solid color-mix(in srgb, var(--event-color) 28%, #102237);
+  border-left: 2px solid var(--event-color);
+  border-radius: 5px;
+  font-variant-numeric: tabular-nums;
+}
+.timeline-event + .timeline-event { margin-top: 4px; }
+.timeline-event:hover, .timeline-event:focus-visible { border-color: var(--event-color); }
+.timeline-event > span { display: flex; gap: 5px; justify-content: space-between; align-items: baseline; font-size: 10px; }
+.timeline-event :is(time, small) { font-size: 9px; }
+.timeline-event small { color: var(--text); }
+.debt-timeline-note { margin: 12px 0 0; }
+.debt-timeline-dialog {
+  width: min(465px, calc(100% - 24px));
+  max-height: 85vh;
+  padding: 22px;
+  background: #11263b;
+  color: var(--text);
+  border: 1px solid var(--panel-border);
+  border-radius: 16px;
+}
+.debt-timeline-dialog::backdrop { background: #06101bd9; }
+.debt-timeline-dialog form { float: right; margin-left: 10px; }
+.debt-timeline-dialog form .secondary-button { padding: 3px 9px; }
+.debt-timeline-dialog p { color: var(--muted); font-size: 12px; line-height: 1.65; }
+.debt-timeline-dialog .event-amount { color: var(--text); font-size: 21px; margin-top: 8px; }
+.debt-timeline-dialog a { color: var(--accent-blue); font-size: 11px; }
+@media(max-width:600px) {
+  .debt-timeline { padding: 15px 12px; }
+  .debt-timeline-heading h2 { font-size: 22px; }
+  .debt-timeline-table tr > :first-child { width: 112px; padding-inline: 7px; }
+  .debt-timeline-table td { width: 138px; }
+  .debt-timeline-grid { max-height: 480px; }
+}
