@@ -74,7 +74,7 @@
       },
       {
         "label": "Saldo atual",
-        "value": "177421395.72"
+        "value": "177523890.33"
       },
       {
         "label": "Próximo PMT",
@@ -84,15 +84,15 @@
     "pu_fields": [
       {
         "label": "PU cheio",
-        "value": "1091.82397368"
+        "value": "1092.45470975"
       },
       {
         "label": "PU vazio",
-        "value": "1091.82397368"
+        "value": "1092.45470975"
       },
       {
         "label": "PU juros",
-        "value": "9.93023203"
+        "value": "10.48530919"
       },
       {
         "label": "PU amortização",
@@ -100,7 +100,7 @@
       },
       {
         "label": "Principal atualizado",
-        "value": "175807733.02"
+        "value": "175820027.59"
       },
       {
         "label": "PMT da linha atual",
@@ -200,7 +200,7 @@
         "PMT_Total": 0.0,
         "Saldo_Devedor_R$": 193036837.58,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB mensal | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB mensal | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 0.0,
       "total_amortization_running": 0.0
@@ -248,7 +248,7 @@
         "PMT_Total": 0.0,
         "Saldo_Devedor_R$": 209642495.52,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB mensal | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB mensal | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 0.0,
       "total_amortization_running": 0.0
@@ -296,7 +296,7 @@
         "PMT_Total": 0.0,
         "Saldo_Devedor_R$": 229097969.93,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB mensal | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB mensal | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 0.0,
       "total_amortization_running": 0.0
@@ -344,7 +344,7 @@
         "PMT_Total": 0.0,
         "Saldo_Devedor_R$": 248317338.85,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB mensal | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB mensal | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 0.0,
       "total_amortization_running": 0.0
@@ -392,7 +392,7 @@
         "PMT_Total": 17304052.75,
         "Saldo_Devedor_R$": 251923573.61,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 16038105.14,
       "total_amortization_running": 1265947.61
@@ -440,7 +440,7 @@
         "PMT_Total": 18537330.77,
         "Saldo_Devedor_R$": 255621641.8,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 33284449.96,
       "total_amortization_running": 2556933.56
@@ -488,7 +488,7 @@
         "PMT_Total": 19268262.26,
         "Saldo_Devedor_R$": 257928502.73,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 49797283.06,
       "total_amortization_running": 5312362.720000001
@@ -536,7 +536,7 @@
         "PMT_Total": 20895214.28,
         "Saldo_Devedor_R$": 260226458.84,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 67882478.65,
       "total_amortization_running": 8122381.41
@@ -584,7 +584,7 @@
         "PMT_Total": 20429012.05,
         "Saldo_Devedor_R$": 262653501.62,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 84610765.07000001,
       "total_amortization_running": 11823107.04
@@ -632,7 +632,7 @@
         "PMT_Total": 22489263.78,
         "Saldo_Devedor_R$": 265888112.88,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 103162736.54,
       "total_amortization_running": 15760399.35
@@ -680,7 +680,7 @@
         "PMT_Total": 28015271.5,
         "Saldo_Devedor_R$": 262730461.7,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 120760130.38000001,
       "total_amortization_running": 26178277.009999998
@@ -728,7 +728,7 @@
         "PMT_Total": 28628883.92,
         "Saldo_Devedor_R$": 259101810.34,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 138586357.93,
       "total_amortization_running": 36980933.379999995
@@ -776,7 +776,7 @@
         "PMT_Total": 28377221.81,
         "Saldo_Devedor_R$": 255235538.35,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 156022385.13,
       "total_amortization_running": 47922127.989999995
@@ -824,7 +824,7 @@
         "PMT_Total": 27864957.07,
         "Saldo_Devedor_R$": 251799551.34,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 173482003.34,
       "total_amortization_running": 58327466.849999994
@@ -872,7 +872,7 @@
         "PMT_Total": 27844383.84,
         "Saldo_Devedor_R$": 247495661.94,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 190146967.5,
       "total_amortization_running": 69506886.53
@@ -920,7 +920,7 @@
         "PMT_Total": 28453839.13,
         "Saldo_Devedor_R$": 242867684.12,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 207214818.69,
       "total_amortization_running": 80892874.47
@@ -968,7 +968,7 @@
         "PMT_Total": 28063751.16,
         "Saldo_Devedor_R$": 237239925.85,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 223019171.03,
       "total_amortization_running": 93152273.28999999
@@ -1016,7 +1016,7 @@
         "PMT_Total": 29605929.39,
         "Saldo_Devedor_R$": 230472560.69,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 239379763.86,
       "total_amortization_running": 106397609.85
@@ -1064,7 +1064,7 @@
         "PMT_Total": 29309058.54,
         "Saldo_Devedor_R$": 222454439.86,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 254377516.92000002,
       "total_amortization_running": 120708915.33
@@ -1112,7 +1112,7 @@
         "PMT_Total": 31303051.67,
         "Saldo_Devedor_R$": 212938229.71,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 270090113.16,
       "total_amortization_running": 136299370.76
@@ -1160,7 +1160,7 @@
         "PMT_Total": 30760178.58,
         "Saldo_Devedor_R$": 201849176.26,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 283946838.56,
       "total_amortization_running": 153202823.94
@@ -1208,7 +1208,7 @@
         "PMT_Total": 32224423.7,
         "Saldo_Devedor_R$": 188944035.12,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 297754514.31,
       "total_amortization_running": 171619571.89
@@ -1256,7 +1256,7 @@
         "PMT_Total": 32891052.02,
         "Saldo_Devedor_R$": 173717176.65,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 310259483.27,
       "total_amortization_running": 192005654.95
@@ -1304,7 +1304,7 @@
         "PMT_Total": 36094095.41,
         "Saldo_Devedor_R$": 154153215.53,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 322046171.03999996,
       "total_amortization_running": 216313062.58999997
@@ -1352,7 +1352,7 @@
         "PMT_Total": 36554877.51,
         "Saldo_Devedor_R$": 132181183.75,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 332419775.35999995,
       "total_amortization_running": 242494335.77999997
@@ -1400,7 +1400,7 @@
         "PMT_Total": 37373975.45,
         "Saldo_Devedor_R$": 107458464.48,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 341461748.96999997,
       "total_amortization_running": 270826337.61999995
@@ -1448,7 +1448,7 @@
         "PMT_Total": 37776866.25,
         "Saldo_Devedor_R$": 79847135.18,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 348693071.30999994,
       "total_amortization_running": 301371881.53
@@ -1496,7 +1496,7 @@
         "PMT_Total": 38538544.58,
         "Saldo_Devedor_R$": 48995298.15,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 354199507.30999994,
       "total_amortization_running": 334403990.10999995
@@ -1544,7 +1544,7 @@
         "PMT_Total": 53521458.82,
         "Saldo_Devedor_R$": 0.0,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 357387823.43999994,
       "total_amortization_running": 384737132.79999995
@@ -1642,7 +1642,7 @@
         "PMT_Total": 0.0,
         "Saldo_Devedor_R$": 193036837.58,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB mensal | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB mensal | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 0.0,
       "total_amortization_running": 0.0
@@ -1690,7 +1690,7 @@
         "PMT_Total": 0.0,
         "Saldo_Devedor_R$": 209642495.52,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB mensal | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB mensal | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 0.0,
       "total_amortization_running": 0.0
@@ -1738,7 +1738,7 @@
         "PMT_Total": 0.0,
         "Saldo_Devedor_R$": 229097969.93,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB mensal | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB mensal | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 0.0,
       "total_amortization_running": 0.0
@@ -1786,7 +1786,7 @@
         "PMT_Total": 0.0,
         "Saldo_Devedor_R$": 248317338.85,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB mensal | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB mensal | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 0.0,
       "total_amortization_running": 0.0
@@ -1834,7 +1834,7 @@
         "PMT_Total": 17304052.75,
         "Saldo_Devedor_R$": 251923573.61,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 16038105.14,
       "total_amortization_running": 1265947.61
@@ -1882,7 +1882,7 @@
         "PMT_Total": 18537330.77,
         "Saldo_Devedor_R$": 255621641.8,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 33284449.96,
       "total_amortization_running": 2556933.56
@@ -1930,7 +1930,7 @@
         "PMT_Total": 19268262.26,
         "Saldo_Devedor_R$": 257928502.73,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 49797283.06,
       "total_amortization_running": 5312362.720000001
@@ -1978,7 +1978,7 @@
         "PMT_Total": 20895214.28,
         "Saldo_Devedor_R$": 260226458.84,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 67882478.65,
       "total_amortization_running": 8122381.41
@@ -2026,7 +2026,7 @@
         "PMT_Total": 20429012.05,
         "Saldo_Devedor_R$": 262653501.62,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 84610765.07000001,
       "total_amortization_running": 11823107.04
@@ -2074,7 +2074,7 @@
         "PMT_Total": 22489263.78,
         "Saldo_Devedor_R$": 265888112.88,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 103162736.54,
       "total_amortization_running": 15760399.35
@@ -2122,7 +2122,7 @@
         "PMT_Total": 28015271.5,
         "Saldo_Devedor_R$": 262730461.7,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 120760130.38000001,
       "total_amortization_running": 26178277.009999998
@@ -2170,7 +2170,7 @@
         "PMT_Total": 28628883.92,
         "Saldo_Devedor_R$": 259101810.34,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 138586357.93,
       "total_amortization_running": 36980933.379999995
@@ -2218,7 +2218,7 @@
         "PMT_Total": 28377221.81,
         "Saldo_Devedor_R$": 255235538.35,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 156022385.13,
       "total_amortization_running": 47922127.989999995
@@ -2266,7 +2266,7 @@
         "PMT_Total": 27864957.07,
         "Saldo_Devedor_R$": 251799551.34,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 173482003.34,
       "total_amortization_running": 58327466.849999994
@@ -2314,7 +2314,7 @@
         "PMT_Total": 27844383.84,
         "Saldo_Devedor_R$": 247495661.94,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 190146967.5,
       "total_amortization_running": 69506886.53
@@ -2362,7 +2362,7 @@
         "PMT_Total": 28453839.13,
         "Saldo_Devedor_R$": 242867684.12,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 207214818.69,
       "total_amortization_running": 80892874.47
@@ -2410,7 +2410,7 @@
         "PMT_Total": 28063751.16,
         "Saldo_Devedor_R$": 237239925.85,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 223019171.03,
       "total_amortization_running": 93152273.28999999
@@ -2458,7 +2458,7 @@
         "PMT_Total": 29605929.39,
         "Saldo_Devedor_R$": 230472560.69,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 239379763.86,
       "total_amortization_running": 106397609.85
@@ -2506,7 +2506,7 @@
         "PMT_Total": 29309058.54,
         "Saldo_Devedor_R$": 222454439.86,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 254377516.92000002,
       "total_amortization_running": 120708915.33
@@ -2554,7 +2554,7 @@
         "PMT_Total": 31303051.67,
         "Saldo_Devedor_R$": 212938229.71,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 270090113.16,
       "total_amortization_running": 136299370.76
@@ -2602,7 +2602,7 @@
         "PMT_Total": 30760178.58,
         "Saldo_Devedor_R$": 201849176.26,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 283946838.56,
       "total_amortization_running": 153202823.94
@@ -2650,7 +2650,7 @@
         "PMT_Total": 32224423.7,
         "Saldo_Devedor_R$": 188944035.12,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 297754514.31,
       "total_amortization_running": 171619571.89
@@ -2698,7 +2698,7 @@
         "PMT_Total": 32891052.02,
         "Saldo_Devedor_R$": 173717176.65,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 310259483.27,
       "total_amortization_running": 192005654.95
@@ -2746,7 +2746,7 @@
         "PMT_Total": 36094095.41,
         "Saldo_Devedor_R$": 154153215.53,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 322046171.03999996,
       "total_amortization_running": 216313062.58999997
@@ -2794,7 +2794,7 @@
         "PMT_Total": 36554877.51,
         "Saldo_Devedor_R$": 132181183.75,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 332419775.35999995,
       "total_amortization_running": 242494335.77999997
@@ -2842,7 +2842,7 @@
         "PMT_Total": 37373975.45,
         "Saldo_Devedor_R$": 107458464.48,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 341461748.96999997,
       "total_amortization_running": 270826337.61999995
@@ -2890,7 +2890,7 @@
         "PMT_Total": 37776866.25,
         "Saldo_Devedor_R$": 79847135.18,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 348693071.30999994,
       "total_amortization_running": 301371881.53
@@ -2938,7 +2938,7 @@
         "PMT_Total": 38538544.58,
         "Saldo_Devedor_R$": 48995298.15,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 354199507.30999994,
       "total_amortization_running": 334403990.10999995
@@ -2986,7 +2986,7 @@
         "PMT_Total": 53521458.82,
         "Saldo_Devedor_R$": 0.0,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "fallback local padrao | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "fallback local padrao | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 357387823.43999994,
       "total_amortization_running": 384737132.79999995
@@ -182946,11 +182946,11 @@
     }
   ],
   "summary": {
-    "current_balance": 177421395.72,
-    "current_principal": 175807733.02,
-    "current_pu_cheio": 1091.82397368,
-    "current_pu_vazio": 1091.82397368,
-    "current_pu_juros": 9.93023203,
+    "current_balance": 177523890.33,
+    "current_principal": 175820027.59,
+    "current_pu_cheio": 1092.45470975,
+    "current_pu_vazio": 1092.45470975,
+    "current_pu_juros": 10.48530919,
     "current_pu_amort": 0.0,
     "current_payment": 0.0,
     "total_interest": 357387823.44,
@@ -182960,10 +182960,10 @@
     "next_payment_amount": 17304052.75,
     "next_interest_amount": 16038105.14,
     "next_amortization_amount": 1265947.61,
-    "last_event_date": "11/12/2026",
+    "last_event_date": "14/12/2026",
     "final_balance": 0.0,
-    "duration_years": 9.28878111311737,
-    "wal_years": 10.91047045504113,
+    "duration_years": 9.286043262330239,
+    "wal_years": 10.907732604253997,
     "tir_annual_pct": 13.550174266686843,
     "tir_monthly_pct": 1.0645819180790994,
     "contracted_rate_label": "IPCA + 13,6455%",
@@ -183076,13 +183076,13 @@
         "amount": 25290697.526024215
       }
     ],
-    "monthly_balance_variation": 919784.4399999976,
-    "monthly_balance_update": 110603.75,
-    "monthly_balance_interest": 809180.6899999976,
+    "monthly_balance_variation": 1022279.0500000119,
+    "monthly_balance_update": 122898.31999999285,
+    "monthly_balance_interest": 899380.7300000191,
     "monthly_balance_amortization": 0,
     "monthly_balance_premium": 0,
     "monthly_balance_reference_date": "30/11/2026",
-    "monthly_balance_current_date": "11/12/2026",
+    "monthly_balance_current_date": "14/12/2026",
     "monthly_balance_update_label": "Atualização IPCA"
   },
   "timeline": [
@@ -183129,7 +183129,7 @@
         "PMT_Total": 0.0,
         "Saldo_Devedor_R$": 193036837.58,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB mensal | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB mensal | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 0.0,
       "total_amortization_running": 0.0
@@ -183177,7 +183177,7 @@
         "PMT_Total": 0.0,
         "Saldo_Devedor_R$": 209642495.52,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB mensal | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB mensal | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 0.0,
       "total_amortization_running": 0.0
@@ -183225,7 +183225,7 @@
         "PMT_Total": 0.0,
         "Saldo_Devedor_R$": 229097969.93,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB mensal | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB mensal | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 0.0,
       "total_amortization_running": 0.0
@@ -183273,7 +183273,7 @@
         "PMT_Total": 0.0,
         "Saldo_Devedor_R$": 248317338.85,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB mensal | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB mensal | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 0.0,
       "total_amortization_running": 0.0
@@ -183321,7 +183321,7 @@
         "PMT_Total": 17304052.75,
         "Saldo_Devedor_R$": 251923573.61,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 16038105.14,
       "total_amortization_running": 1265947.61
@@ -183369,7 +183369,7 @@
         "PMT_Total": 18537330.77,
         "Saldo_Devedor_R$": 255621641.8,
         "Fonte_IPCA": "SIDRA/IBGE Tabela 1737 v/2266 | https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/202402-204106?formato=json",
-        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb mensal: 44 meses | python-bcb anual: 13 anos"
+        "Fonte_Projecao": "Focus/BCB anual convertido para taxa mensal equivalente | python-bcb indisponivel: [Errno 11001] getaddrinfo failed ; Focus/BCB mensal via OData ExpectativaMercadoMensais ; Focus/BCB anual via OData ExpectativasMercadoAnuais"
       },
       "total_interest_running": 33284449.96,
       "total_amortization_running": 2556933.56
@@ -183387,7 +183387,7 @@
       "id": "axsgoias",
       "label": "AXS Goiás",
       "full_name": "AXS Goiás - Emissão 1 / Série ÚNICA",
-      "current_balance": 272027273.245,
+      "current_balance": 272182991.69152004,
       "next_payment_amount": 22875511.28,
       "total_interest": 361917234.23,
       "total_amortization": 493869806.79,
@@ -183399,7 +183399,7 @@
       "id": "axs06",
       "label": "AXS 06",
       "full_name": "AXS 06 - Consolidado / 1ª + 2ª Emissão",
-      "current_balance": 218887236.87524953,
+      "current_balance": 218993222.47452945,
       "next_payment_amount": 12981898.290000001,
       "total_interest": 374792717.51,
       "total_amortization": 412156004.84,
@@ -183411,7 +183411,7 @@
       "id": "axs11",
       "label": "AXS 11",
       "full_name": "AXS 11 - Emissao 1 / Serie UNICA",
-      "current_balance": 202525752.2497,
+      "current_balance": 202644146.3663,
       "next_payment_amount": 14764068.61,
       "total_interest": 249489572.76,
       "total_amortization": 328557808.65,
@@ -183423,7 +183423,7 @@
       "id": "axs10",
       "label": "AXS 10",
       "full_name": "AXS - Emissão 2 / Série 1",
-      "current_balance": 177421395.72,
+      "current_balance": 177523890.33,
       "next_payment_amount": 17304052.75,
       "total_interest": 357387823.44,
       "total_amortization": 384737132.8,
@@ -183435,7 +183435,7 @@
       "id": "paxs12",
       "label": "AXS Participações",
       "full_name": "AXS Participações - Emissão 2 / Série Única",
-      "current_balance": 156315106.310451,
+      "current_balance": 156427138.354608,
       "next_payment_amount": 369566927.500485,
       "total_interest": 217667927.500485,
       "total_amortization": 151899000.0,
@@ -183447,7 +183447,7 @@
       "id": "axs04",
       "label": "AXS 04",
       "full_name": "AXS 4 - Emissao 139 / Serie UNICA",
-      "current_balance": 149190498.05328,
+      "current_balance": 149262732.16848,
       "next_payment_amount": 1981908.02,
       "total_interest": 163643175.95,
       "total_amortization": 216378820.81,
@@ -183459,7 +183459,7 @@
       "id": "axs08",
       "label": "AXS 08",
       "full_name": "AXS 08 - Emissao 1 / Serie UNICA",
-      "current_balance": 136685161.6272,
+      "current_balance": 136766346.4248,
       "next_payment_amount": 7636935.86,
       "total_interest": 178842932.59,
       "total_amortization": 209356934.54,
@@ -183471,7 +183471,7 @@
       "id": "axs01",
       "label": "AXS 01",
       "full_name": "AXS 01 - Refi / 2 Series",
-      "current_balance": 120909048.985416,
+      "current_balance": 120961893.63983199,
       "next_payment_amount": 8673390.89,
       "total_interest": 159294447.2,
       "total_amortization": 217668460.73,
@@ -183483,7 +183483,7 @@
       "id": "axs09",
       "label": "AXS 09",
       "full_name": "AXS ENERGIA 09 - Emissao 1 / Serie UNICA",
-      "current_balance": 112236904.73958,
+      "current_balance": 112303488.2049,
       "next_payment_amount": 8865139.45,
       "total_interest": 113127236.59,
       "total_amortization": 158129304.09,
@@ -183495,7 +183495,7 @@
       "id": "axs03",
       "label": "AXS 03",
       "full_name": "AXS III - Emissao 78 / Serie UNICA",
-      "current_balance": 111308159.48162,
+      "current_balance": 111362051.96356,
       "next_payment_amount": 1291813.05,
       "total_interest": 127386950.84,
       "total_amortization": 160627524.75,
@@ -183507,7 +183507,7 @@
       "id": "axs05",
       "label": "AXS 05",
       "full_name": "AXS 05 - 2a Emissao / 2 Series",
-      "current_balance": 95843894.826984,
+      "current_balance": 95886053.59371799,
       "next_payment_amount": 8146383.1899999995,
       "total_interest": 112318064.43,
       "total_amortization": 165454047.94,
@@ -183519,7 +183519,7 @@
       "id": "axs02",
       "label": "AXS 02",
       "full_name": "AXS 02 - Consolidado CRI + Debenture",
-      "current_balance": 86876764.8091,
+      "current_balance": 86923312.90439999,
       "next_payment_amount": 1693006.1400000001,
       "total_interest": 94431091.11,
       "total_amortization": 130817396.25,
@@ -183531,7 +183531,7 @@
       "id": "axs07",
       "label": "AXS 07",
       "full_name": "AXS VII - Emissao 1 / Serie UNICA",
-      "current_balance": 71322179.12106,
+      "current_balance": 71363262.75712,
       "next_payment_amount": 1328031.79,
       "total_interest": 47680939.05,
       "total_amortization": 97137514.18,
@@ -183540,6 +183540,6 @@
       "badge": "DEB"
     }
   ],
-  "generated_at": "13/12/2026 18:12:46",
-  "generated_at_iso": "2026-12-13T18:12:46"
+  "generated_at": "14/12/2026 08:00:07",
+  "generated_at_iso": "2026-12-14T08:00:07"
 }
