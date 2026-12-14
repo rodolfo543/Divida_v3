@@ -7,11 +7,11 @@
   const TYPES = {payment: 'Pagamento de PMT', recomposition: 'Recomposição de fundo · 1/6', incorporation: 'Incorporação sem caixa', waiver: 'Waiver', maturity: 'Vencimento'};
   const START_MONTH = '2026-01';
   const TIMELINE_TYPES = {
-    payment: {label: TYPES.payment, short: 'PMT', field: 'payment', fill: 'D9F5E6', ink: '135735'},
-    recomposition: {label: 'Recomposição de fundo', short: 'Recomposição', field: 'recomposition', fill: 'FFF0BD', ink: '634600'},
-    incorporation: {label: 'Incorporação de juros', short: 'Incorporação', field: 'incorporation', fill: 'EFE2FF', ink: '562791'},
-    waiver: {label: TYPES.waiver, short: 'Waiver', fill: 'FCE0EE', ink: '841B56'},
-    maturity: {label: TYPES.maturity, short: TYPES.maturity, field: 'payment', fill: 'DDEEFF', ink: '164D85'}
+    payment: {label: TYPES.payment, short: 'PMT', field: 'payment', ink: '135735'},
+    recomposition: {label: 'Recomposição de fundo', short: 'Recomposição', field: 'recomposition', ink: '634600'},
+    incorporation: {label: 'Incorporação de juros', short: 'Incorporação', field: 'incorporation', ink: '562791'},
+    waiver: {label: TYPES.waiver, short: 'Waiver', ink: '841B56'},
+    maturity: {label: TYPES.maturity, short: TYPES.maturity, field: 'payment', ink: '164D85'}
   };
   const months = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
   function cents(value) {

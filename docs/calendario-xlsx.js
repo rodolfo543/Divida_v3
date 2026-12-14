@@ -7,7 +7,7 @@
     .replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&apos;'}[c]));
   const money = cents => Number(cents) / 100;
   const serial = date => Date.parse(date + 'T00:00:00Z') / 86400000 + 25569;
-  const style = {plain: 0, title: 1, header: 2, group: 3, month: 4, selectedMonth: 5, date: 6, money: 7, note: 8, selected: 9};
+  const style = {plain: 0, header: 1, month: 2, selectedMonth: 3, date: 4, money: 5, note: 6, selected: 7, selectedMoney: 8};
   const column = index => {
     let name = '';
     for (let n = index + 1; n; n = Math.floor((n - 1) / 26)) name = String.fromCharCode(65 + (n - 1) % 26) + name;
@@ -19,33 +19,32 @@
     if (typeof value === 'number') return `<c ${attributes}><v>${value}</v></c>`;
     return `<c ${attributes} t="inlineStr"><is><t xml:space="preserve">${xml(value)}</t></is></c>`;
   }
-  const rowXml = (number, cells, height) => `<row r="${number}"${height ? ` ht="${height}" customHeight="1"` : ''}>${cells.join('')}</row>`;
+  const rowXml = (number, cells, height = 20) => `<row r="${number}" ht="${height}" customHeight="1">${cells.join('')}</row>`;
   const width = (min, max, size) => `<col min="${min}" max="${max}" width="${size}" customWidth="1"/>`;
 
-  function sheet(rows, columns, merges, pane, filters = '') {
-    return declaration + `<worksheet xmlns="${spreadsheet}"><sheetViews><sheetView showGridLines="0" workbookViewId="0">${pane}</sheetView></sheetViews>
-      <sheetFormatPr defaultRowHeight="17"/><cols>${columns}</cols><sheetData>${rows.join('')}</sheetData>${filters}
-      <mergeCells count="${merges.length}">${merges.map(ref => `<mergeCell ref="${ref}"/>`).join('')}</mergeCells></worksheet>`;
-  }
-  function frozenView(columns, rows, firstCell) {
-    const active = columns ? 'bottomRight' : 'bottomLeft';
-    return `<pane xSplit="${columns}" ySplit="${rows}" topLeftCell="${firstCell}" activePane="${active}" state="frozen"/><selection pane="${active}" activeCell="${firstCell}" sqref="${firstCell}"/>`;
+  function sheet(rows, columns, {merges = [], filters = ''} = {}) {
+    const merged = merges.length ? `<mergeCells count="${merges.length}">${merges.map(ref => `<mergeCell ref="${ref}"/>`).join('')}</mergeCells>` : '';
+    return declaration + `<worksheet xmlns="${spreadsheet}"><sheetViews><sheetView showGridLines="0" workbookViewId="0">
+      <pane xSplit="1" ySplit="1" topLeftCell="B2" activePane="bottomRight" state="frozen"/>
+      <selection pane="bottomRight" activeCell="B2" sqref="B2"/></sheetView></sheetViews>
+      <sheetFormatPr defaultRowHeight="20"/><cols>${columns}</cols><sheetData>${rows.join('')}</sheetData>${filters}${merged}</worksheet>`;
   }
   function stylesheet(types) {
-    const font = (color, bold = false, size = 10) => `<font>${bold ? '<b/>' : ''}<sz val="${size}"/><color rgb="FF${color}"/><name val="Calibri"/></font>`;
+    const font = (color, bold = false) => `<font>${bold ? '<b/>' : ''}<sz val="10"/><color rgb="FF${color}"/><name val="Calibri"/></font>`;
     const fill = color => `<fill><patternFill patternType="solid"><fgColor rgb="FF${color}"/><bgColor indexed="64"/></patternFill></fill>`;
     const xf = ({fontId = 0, fillId = 0, numFmtId = 0, align = '', wrap = false} = {}) =>
       `<xf numFmtId="${numFmtId}" fontId="${fontId}" fillId="${fillId}" borderId="0" xfId="0" applyFont="1" applyFill="1" applyNumberFormat="1" applyAlignment="1"><alignment vertical="center"${align ? ` horizontal="${align}"` : ''}${wrap ? ' wrapText="1"' : ''}/></xf>`;
-    const fonts = [font('15293E'), font('15293E', true, 14), font('FFFFFF', true), font('15293E', true), font('465E75'),
-      ...types.map(type => font(type.ink, true))];
+    const fonts = [font('15293E'), font('FFFFFF', true), font('14394C', true), font('465E75'), ...types.map(type => font(type.ink))];
     const fills = ['<fill><patternFill patternType="none"/></fill>', '<fill><patternFill patternType="gray125"/></fill>',
-      ...['18344A', 'EDF1F5', '19634E', 'E8F5F0', ...types.map(type => type.fill)].map(fill)];
-    const formats = [xf(), xf({fontId: 1}), xf({fontId: 2, fillId: 2}), xf({fontId: 3, fillId: 3}),
-      xf({fontId: 2, fillId: 2, numFmtId: 165, align: 'center'}), xf({fontId: 2, fillId: 4, numFmtId: 165, align: 'center'}),
-      xf({numFmtId: 166}), xf({numFmtId: 164}), xf({fontId: 4, wrap: true}), xf({fillId: 5}),
-      ...types.map((type, i) => xf({fontId: i + 5, fillId: i + 6, numFmtId: type.field ? 164 : 0}))];
+      fill('14394C'), fill('BDF4DF')];
+    const formats = [xf(), xf({fontId: 1, fillId: 2}),
+      xf({fontId: 1, fillId: 2, numFmtId: 165, align: 'center'}),
+      xf({fontId: 2, fillId: 3, numFmtId: 165, align: 'center'}),
+      xf({numFmtId: 166, align: 'left'}), xf({numFmtId: 164}), xf({fontId: 3, wrap: true}),
+      xf({fillId: 3}), xf({fillId: 3, numFmtId: 164}),
+      ...types.map((_, i) => xf({fontId: i + 4}))];
     return declaration + `<styleSheet xmlns="${spreadsheet}">
-      <numFmts count="3"><numFmt numFmtId="164" formatCode="#,##0.00"/><numFmt numFmtId="165" formatCode="mm/yyyy"/><numFmt numFmtId="166" formatCode="dd/mm/yyyy"/></numFmts>
+      <numFmts count="3"><numFmt numFmtId="164" formatCode="#,##0.00"/><numFmt numFmtId="165" formatCode="[$-416]mmm/yy"/><numFmt numFmtId="166" formatCode="dd/mm/yyyy"/></numFmts>
       <fonts count="${fonts.length}">${fonts.join('')}</fonts><fills count="${fills.length}">${fills.join('')}</fills>
       <borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders>
       <cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>
@@ -53,74 +52,83 @@
       <cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`;
   }
 
+  function monthlyGroups(K, byMonth, asOf) {
+    const groups = new Map();
+    for (const [month, events] of byMonth) {
+      for (const event of events) {
+        const status = K.eventStatus(event, asOf);
+        const key = `${event.type}|${status}`;
+        if (!groups.has(key)) groups.set(key, {type: event.type, status, amounts: new Map()});
+        const {amounts} = groups.get(key);
+        const value = K.eventAmount(event);
+        amounts.set(month, value === null ? null : (amounts.get(month) ?? 0n) + value);
+      }
+    }
+    return [...groups.values()];
+  }
+
   function summarySheet(K, months, report, selectedMonth, state, typeStyles) {
-    const titleWidth = column(Math.min(5, months.length + 1));
     const filter = [
       state.operation ? report.rows[0]?.instrument.label : 'Todas as empresas',
       state.type ? K.TIMELINE_TYPES[state.type].label : 'Todos os eventos'
     ].filter(Boolean).join(' · ');
-    const title = 'Linha do tempo da dívida';
     const notes = ['Valores em R$. PMTs seguem o cronograma e aportes de 1/6 são planejados.',
       state.recompositionAvailable ? '' : 'Fonte de recomposição indisponível.',
       state.waiverAvailable ? '' : 'Fonte de waivers indisponível.'].filter(Boolean).join(' ');
-    const rows = [
-      rowXml(2, [cell(2, 0, title, style.title)], 23),
-      rowXml(3, [cell(3, 0, `Base ${state.data.generated_at} · ${filter}`, style.note)], 17),
-      rowXml(4, [cell(4, 0, notes, style.note)], 17),
-      rowXml(6, [cell(6, 0, 'Emissão', style.header), cell(6, 1, 'Série / evento', style.header),
-        ...months.map((month, i) => cell(6, i + 2, serial(month + '-01'), month === selectedMonth ? style.selectedMonth : style.month))], 20)
-    ];
-    let row = 7;
+    const heading = (row, title) => rowXml(row, [cell(row, 0, title, style.header),
+      ...months.map((month, i) => cell(row, i + 1, serial(month + '-01'), month === selectedMonth ? style.selectedMonth : style.month))]);
+    const rows = [heading(1, 'Agenda em R$ · mês destacado')];
+    let row = 2;
     for (const { instrument, byMonth } of report.rows) {
-      rows.push(rowXml(row, [cell(row, 0, `${instrument.label} · ${instrument.code}`, style.group),
-        cell(row, 1, instrument.series, style.group), ...months.map((_, i) => cell(row, i + 2, null, style.group))], 20));
+      rows.push(heading(row, `${instrument.label} · ${instrument.code} · ${instrument.series}`));
       row++;
-      const present = new Set([...byMonth.values()].flat().map(event => event.type));
-      for (const [type, category] of Object.entries(K.TIMELINE_TYPES)) {
-        if (!present.has(type)) continue;
+      const groups = monthlyGroups(K, byMonth, state.data.local_as_of);
+      for (const {type, status, amounts} of groups) {
         const cells = months.map((month, index) => {
-          const events = (byMonth.get(month) || []).filter(event => event.type === type);
-          if (!events.length) return month === selectedMonth ? cell(row, index + 2, null, style.selected) : '';
-          const value = category.field ? money(K.sum(events, category.field))
-            : [...new Set(events.map(event => K.eventStatus(event, state.data.local_as_of)))].join(', ');
-          return cell(row, index + 2, value, typeStyles[type]);
+          const value = amounts.get(month);
+          const selected = month === selectedMonth;
+          if (value === undefined) return selected ? cell(row, index + 1, null, style.selected) : '';
+          if (value === null) return cell(row, index + 1, status, selected ? style.selected : style.plain);
+          return cell(row, index + 1, money(value), selected ? style.selectedMoney : style.money);
         });
-        const label = type === 'incorporation' ? K.TYPES.incorporation : category.label;
-        rows.push(rowXml(row, [cell(row, 1, label, typeStyles[type]), ...cells]));
+        const label = type === 'incorporation' ? K.TYPES.incorporation : K.TIMELINE_TYPES[type].short;
+        rows.push(rowXml(row, [cell(row, 0, `${label} · ${status}`, typeStyles[type]), ...cells]));
         row++;
       }
+      rows.push(rowXml(row, []));
+      row++;
     }
-    return sheet(rows, width(1, 1, 37) + width(2, 2, 32) + width(3, months.length + 2, 17),
-      ['A2:' + titleWidth + '2', 'A3:' + titleWidth + '3', 'A4:' + titleWidth + '4'], frozenView(2, 6, 'C7'));
+    rows.push(rowXml(row, [cell(row, 0, `Base ${state.data.generated_at} · ${filter}`, style.note)]),
+      rowXml(row + 1, [cell(row + 1, 0, notes, style.note)], notes.length > 120 ? 31 : 20));
+    const noteEnd = column(Math.min(5, months.length));
+    return sheet(rows, width(1, 1, 52) + width(2, months.length + 1, 19), {merges: [`A${row}:${noteEnd}${row}`, `A${row + 1}:${noteEnd}${row + 1}`]});
   }
 
-  function detailsSheet(K, events, typeStyles, asOf) {
-    const labels = ['Data', 'Emissão', 'Série', 'Código', 'Evento', 'Descrição', 'Valor (R$)', 'Situação', 'Referência', 'Observação'];
-    const widths = [14, 22, 28, 16, 25, 42, 18, 17, 50, 66];
-    const rows = [
-      rowXml(2, [cell(2, 0, 'Detalhe dos eventos', style.title)], 23),
-      rowXml(4, labels.map((label, index) => cell(4, index, label, style.header)), 20)
-    ];
+  function detailsSheet(K, report, typeStyles, asOf) {
+    const labels = ['Data', 'Empresa', 'Código', 'Série', 'Evento', 'Valor (R$)', 'Situação', 'Fonte / observação'];
+    const widths = [16, 24, 18, 28, 24, 19, 20, 80];
+    const rows = [rowXml(1, labels.map((label, index) => cell(1, index, label, style.header)))];
+    const events = report.rows.flatMap(({byMonth}) => [...byMonth.values()].flat());
     for (const [index, event] of events.entries()) {
-      const row = index + 5, amount = K.eventAmount(event);
+      const row = index + 2, amount = K.eventAmount(event);
       const reference = event.type === 'recomposition'
-        ? `Parcela ${event.installment}/6 · PMT ${event.target_payment_date.split('-').reverse().join('/')}`
+        ? `Planejamento 1/6 · parcela ${event.installment} · referência no dia ${event.reference_day} · PMT ${event.target_payment_date.split('-').reverse().join('/')}`
         : event.source;
-      const values = [serial(event.date), event.company, event.series, event.code,
-        K.TIMELINE_TYPES[event.type].short, event.title, amount === null ? null : money(amount),
-        K.eventStatus(event, asOf), reference, event.note];
-      const formats = [style.date, style.note, style.note, style.plain, typeStyles[event.type], style.note, style.money, style.plain, style.note, style.note];
-      const height = Math.max(17, 14 * Math.max(Math.ceil((event.note?.length || 0) / 60), event.series.length > 27 ? 2 : 1));
+      const eventLabel = K.TIMELINE_TYPES[event.type].short;
+      const source = [event.title === eventLabel ? '' : event.title, reference, event.note].filter(Boolean).join(' · ');
+      const values = [serial(event.date), event.company, event.code, event.series, eventLabel,
+        amount === null ? null : money(amount), K.eventStatus(event, asOf), source];
+      const formats = [style.date, style.note, style.plain, style.note, typeStyles[event.type], style.money, style.plain, style.note];
+      const height = Math.max(20, 15 * Math.max(Math.ceil(source.length / 72), event.series.length > 27 ? 2 : 1));
       rows.push(rowXml(row, values.map((value, i) => cell(row, i, value, formats[i])), height));
     }
-    return sheet(rows, widths.map((size, i) => width(i + 1, i + 1, size)).join(''),
-      ['A2:J2'], frozenView(0, 4, 'A5'), `<autoFilter ref="A4:J${rows.length + 2}"/>`);
+    return sheet(rows, widths.map((size, i) => width(i + 1, i + 1, size)).join(''), {filters: `<autoFilter ref="A1:H${rows.length}"/>`});
   }
 
   async function build(K, months, report, selectedMonth, state) {
     const zip = new window.JSZip();
     const types = Object.entries(K.TIMELINE_TYPES);
-    const typeStyles = Object.fromEntries(types.map(([type], index) => [type, index + 10]));
+    const typeStyles = Object.fromEntries(types.map(([type], index) => [type, index + style.selectedMoney + 1]));
     zip.file('[Content_Types].xml', declaration + `<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
       <Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>
       <Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>
@@ -134,10 +142,10 @@
       <Relationship Id="rId2" Type="${relationships}/worksheet" Target="worksheets/sheet2.xml"/>
       <Relationship Id="rId3" Type="${relationships}/styles" Target="styles.xml"/></Relationships>`);
     zip.file('xl/workbook.xml', declaration + `<workbook xmlns="${spreadsheet}" xmlns:r="${relationships}"><bookViews><workbookView activeTab="0"/></bookViews>
-      <sheets><sheet name="Linha do tempo" sheetId="1" r:id="rId1"/><sheet name="Eventos" sheetId="2" r:id="rId2"/></sheets><calcPr calcMode="auto"/></workbook>`);
+      <sheets><sheet name="Mensal" sheetId="1" r:id="rId1"/><sheet name="Eventos" sheetId="2" r:id="rId2"/></sheets><calcPr calcMode="auto"/></workbook>`);
     zip.file('xl/styles.xml', stylesheet(types.map(([, meta]) => meta)));
     zip.file('xl/worksheets/sheet1.xml', summarySheet(K, months, report, selectedMonth, state, typeStyles));
-    zip.file('xl/worksheets/sheet2.xml', detailsSheet(K, report.events, typeStyles, state.data.local_as_of));
+    zip.file('xl/worksheets/sheet2.xml', detailsSheet(K, report, typeStyles, state.data.local_as_of));
     return zip.generateAsync({type: 'blob', compression: 'DEFLATE', mimeType: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
   }
 

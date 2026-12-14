@@ -4,6 +4,7 @@
   const el = id => document.getElementById(id);
   const html = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
   const monthLabel = key => key.slice(5) + '/' + key.slice(0, 4);
+  const monthCaption = key => K.months[Number(key.slice(5)) - 1].slice(0, 3).toLowerCase() + '/' + key.slice(2, 4);
   const shortDate = date => date.slice(8) + '/' + date.slice(5, 7);
   const titleDate = date => shortDate(date) + '/' + date.slice(0, 4);
   const grid = el('timelineGrid'), input = el('timelineMonth'), detail = el('timelineDetail');
@@ -19,15 +20,23 @@
     grid.querySelector('[aria-current]')?.removeAttribute('aria-current');
     selectedMonth = month;
     input.value = monthLabel(month);
+    if (input.hasAttribute('aria-invalid')) message('');
     input.removeAttribute('aria-invalid');
     const target = grid.querySelector(`[data-timeline-month="${month}"]`);
     target?.setAttribute('aria-current', 'true');
     const position = period.indexOf(month);
+    grid.querySelectorAll('.is-selected-month').forEach(cell => cell.classList.remove('is-selected-month'));
+    for (const row of grid.querySelector('table').rows) row.cells[position + 1].classList.add('is-selected-month');
     el('timelinePrevious').disabled = position === 0;
     el('timelineNext').disabled = position === period.length - 1;
+    const inMonth = report.events.filter(event => event.date.startsWith(month)).length;
+    const counted = count => `${count.toLocaleString('pt-BR')} ${count === 1 ? 'evento' : 'eventos'}`;
+    el('timelineScope').textContent = `${counted(report.events.length)} no período · ${counted(inMonth)} em ${monthCaption(month)}`;
     if (scroll && target) {
-      const label = target.closest('tr').firstElementChild;
-      grid.scrollLeft += target.closest('th').getBoundingClientRect().left - label.getBoundingClientRect().right;
+      const label = target.closest('tr').firstElementChild.getBoundingClientRect();
+      const column = target.closest('th').getBoundingClientRect();
+      const gutter = Math.max(0, (grid.clientWidth - label.width - column.width) / 2);
+      grid.scrollLeft += column.left - label.right - gutter;
     }
   }
 
@@ -36,18 +45,19 @@
     const label = event.type === 'incorporation' && K.cents(event.premium) > 0n ? 'Prêmio incorporado' : category.short;
     const status = K.eventStatus(event, state.data.local_as_of);
     return `<button type="button" class="timeline-event ${event.type}" data-timeline-event="${html(event.id)}">
-      <span><strong>${label}</strong><time datetime="${event.date}">${shortDate(event.date)}</time></span>
-      <small>${amount === null ? html(status) : K.cash(amount)}${status === 'Projetado' ? ' · proj.' : ''}</small>
+      <strong><time datetime="${event.date}">${event.date.slice(8)}</time> · ${label}</strong>
+      ${amount === null ? '' : `<span>${K.cash(amount)}</span>`}
+      <small>${html(status)}</small>
     </button>`;
   }
 
   function update(nextState) {
     state = nextState;
     report = K.timelineData(state.data.instruments, state.filtered, state.operation);
-    const headers = period.map(month => `<th scope="col"><button type="button" data-timeline-month="${month}">${monthLabel(month)}</button></th>`).join('');
+    const headers = period.map(month => `<th scope="col"><button type="button" data-timeline-month="${month}" aria-label="${monthLabel(month)}">${monthCaption(month)}</button></th>`).join('');
     const previousTop = grid.scrollTop;
     grid.innerHTML = `<table class="debt-timeline-table"><thead><tr><th scope="col">Emissão / série</th>${headers}</tr></thead><tbody>
-      ${report.rows.map(({instrument, byMonth}) => `<tr><th scope="row"><strong>${html(instrument.label)}</strong><span>${html(instrument.series)}</span><small>${html(instrument.code)}</small></th>
+      ${report.rows.map(({instrument, byMonth}) => `<tr><th scope="row"><strong>${html(instrument.label)}</strong><small>${html(instrument.code)} · ${html(instrument.series)}</small></th>
         ${period.map(month => `<td>${(byMonth.get(month) || []).map(eventCard).join('')}</td>`).join('')}</tr>`).join('')}
       </tbody></table>`;
     selectMonth(selectedMonth);
@@ -66,7 +76,7 @@
     const latest = initialState.data.events.reduce((max, e) => e.date.slice(0, 7) > max ? e.date.slice(0, 7) : max, K.START_MONTH);
     period = K.monthRange(K.START_MONTH, current > latest ? current : latest);
     selectedMonth = period.includes(initialMonth) ? initialMonth : K.START_MONTH;
-    el('timelineRange').textContent = `De ${monthLabel(period[0])} a ${monthLabel(period.at(-1))} · segue os filtros do calendário`;
+    el('timelineRange').textContent = 'Desde janeiro de 2026 · por emissão e série';
     el('timelineLegend').innerHTML = Object.entries(K.TIMELINE_TYPES).map(([type, meta]) => `<span><i class="dot ${type}"></i>${meta.label}</span>`).join('');
     update(initialState);
   }
@@ -98,7 +108,6 @@
       return;
     }
     selectMonth(month);
-    message(`Exibindo ${monthLabel(month)}.`);
   });
   input.addEventListener('input', () => {
     if (/^\d{3}$/.test(input.value)) input.value = input.value.slice(0, 2) + '/' + input.value[2];
@@ -115,15 +124,16 @@
   });
   el('exportTimeline').addEventListener('click', async () => {
     const button = el('exportTimeline');
+    const month = selectedMonth;
     exporting = true;
     button.disabled = true;
     message('Preparando a planilha…');
     try {
-      const file = await window.TimelineWorkbook.build(K, period, report, selectedMonth, state);
+      const file = await window.TimelineWorkbook.build(K, period, report, month, state);
       const url = URL.createObjectURL(file);
       const link = document.createElement('a');
       link.href = url;
-      link.download = 'linha-do-tempo-divida-axs.xlsx';
+      link.download = `AXS-Historico-${month}.xlsx`;
       link.click();
       setTimeout(() => URL.revokeObjectURL(url), 1000);
       message('Planilha exportada com os filtros selecionados.');

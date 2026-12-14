@@ -26,26 +26,27 @@
     </div>
     <section class="upcoming-panel"><div><p class="section-kicker">A partir de hoje</p><h2>Próximos compromissos</h2></div><div id="upcomingList" class="upcoming-list"></div></section>
     <section class="calendar-board debt-timeline" aria-labelledby="timelineHeading">
+      <p id="timelineRange" class="section-kicker"></p>
       <div class="debt-timeline-heading">
-        <div><h2 id="timelineHeading">Linha do tempo por emissão</h2><p id="timelineRange"></p></div>
-        <button type="button" id="exportTimeline" class="secondary-button">Exportar Excel (.xlsx)</button>
-      </div>
-      <div class="debt-timeline-tools">
-        <form id="timelineJump">
-          <label for="timelineMonth">Ir para o mês</label>
-          <input id="timelineMonth" type="text" inputmode="numeric" placeholder="MM/AAAA" maxlength="7" required aria-describedby="timelineMessage">
-          <button type="submit" class="secondary-button">Ir</button>
-        </form>
+        <h2 id="timelineHeading">Linha do tempo</h2>
         <div class="debt-timeline-nav" aria-label="Navegação da linha do tempo">
-          <button type="button" id="timelinePrevious" class="secondary-button" aria-label="Mês anterior na linha do tempo">←</button>
-          <button type="button" id="timelineNext" class="secondary-button" aria-label="Próximo mês na linha do tempo">→</button>
+          <button type="button" id="timelinePrevious" class="secondary-button timeline-arrow" aria-label="Mês anterior na linha do tempo">‹</button>
+          <form id="timelineJump">
+            <label for="timelineMonth" class="sr-only">Ir para o mês</label>
+            <input id="timelineMonth" type="text" inputmode="numeric" placeholder="MM/AAAA" maxlength="7" required aria-describedby="timelineHint timelineMessage">
+            <button type="submit" class="secondary-button">Ir</button>
+          </form>
+          <button type="button" id="timelineNext" class="secondary-button timeline-arrow" aria-label="Próximo mês na linha do tempo">›</button>
+          <button type="button" id="timelineToday" class="secondary-button">Hoje</button>
           <button type="button" id="timelineStart" class="secondary-button">Início</button>
-          <button type="button" id="timelineToday" class="secondary-button">Mês atual</button>
         </div>
+        <button type="button" id="exportTimeline" class="secondary-button">Exportar Excel</button>
       </div>
+      <p class="debt-timeline-note" id="timelineHint">Use os filtros de empresa e tipo acima. Digite MM/AAAA para ir a um mês ou clique em um evento para ver os detalhes.</p>
       <div class="calendar-legend debt-timeline-legend" id="timelineLegend"></div>
       <p id="timelineMessage" class="debt-timeline-message" aria-live="polite"></p>
       <div id="timelineGrid" class="debt-timeline-grid" role="region" aria-label="Eventos por emissão e mês" tabindex="0"></div>
+      <p class="debt-timeline-note" id="timelineScope" aria-live="polite"></p>
       <p class="debt-timeline-note" id="timelineNote">PMTs seguem o cronograma. Aportes ao fundo representam o planejamento de 1/6. Valores futuros são projeções.</p>
     </section>
     <dialog id="timelineDetail" class="debt-timeline-dialog" aria-labelledby="timelineDetailTitle">

@@ -20,7 +20,7 @@ Recomposições têm identificação amarela, filtro próprio e total monetário
 
 A linha do tempo usa os filtros de empresa e tipo do calendário. O período começa em janeiro de 2026 e vai até o último mês dos cronogramas publicados ou o mês atual, o que for mais tarde. As cores são verde para PMT, amarelo para recomposição, roxo para incorporação, rosa para waiver e azul para vencimento. A emissão e a série ficam fixas durante a rolagem horizontal.
 
-O Excel exporta o período completo com os filtros aplicados. A aba Linha do tempo agrupa as emissões, exibe os meses em colunas e soma os valores do mesmo tipo dentro da competência. A aba Eventos mantém as datas, valores e referências individuais. O vencimento com pagamento tem linha própria na matriz.
+O Excel exporta o período completo com os filtros aplicados e destaca o mês selecionado em verde. A aba Mensal repete os meses no cabeçalho de cada emissão e soma os valores por tipo, situação e competência. A aba Eventos mantém as datas, valores, referências e observações individuais. O vencimento com pagamento tem linha própria na matriz.
 
 Waivers são incluídos quando um item de `checks` de `data/obrigacoes.json` possui `calendarEvent` com data ISO da deliberação, código do instrumento e situação. A descrição e a referência vêm do mesmo item. A dispensa da AXS 02 registrada na AGD de 09/11/2026 aparece na debênture AXSD11 com a condição de anuência dos titulares do CRI. O calendário não infere waivers de cláusulas genéricas ou de lacunas no cronograma.
 
