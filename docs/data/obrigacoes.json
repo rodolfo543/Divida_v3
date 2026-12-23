@@ -1969,6 +1969,7 @@
           "code": "AXS911",
           "count": 1,
           "basis": "ordinary",
+          "component": "static",
           "label": "Saldo mínimo projetado do fundo estático",
           "detail": "A projeção considera uma próxima PMT ordinária."
         },
@@ -2219,6 +2220,7 @@
           "kind": "next_payments",
           "count": 1,
           "code": "AXS412",
+          "component": "static",
           "label": "Parcela projetada de AXS412",
           "detail": "A meta contratual considera as duas emissões aplicáveis. Esta projeção mostra a parcela que consta no calendário do painel."
         },

@@ -75,6 +75,16 @@
     const notes = ['Valores em R$. PMTs seguem o cronograma e aportes de 1/6 são planejados.',
       state.recompositionAvailable ? '' : 'Fonte de recomposição indisponível.',
       state.waiverAvailable ? '' : 'Fonte de waivers indisponível.'].filter(Boolean).join(' ');
+    const balanceNotes = ['Saldos previstos no último dia de cada mês, a partir da data-base, conforme as regras da aba Obrigações.',
+      'Células em branco indicam ausência de projeção aplicável para aquele fundo.',
+      report.rows.some(({instrument}) => instrument.operation === 'axs06') ? 'AXS 06: cada emissão mostra sua parcela do fundo compartilhado.' : '',
+      report.rows.some(({instrument}) => instrument.operation === 'axs10') ? 'AXS 10: o valor do Estático corresponde à parcela de AXS412.' : ''
+    ].filter(Boolean);
+    const monthEnds = months.map(month => {
+      const end = K.parse(month + '-01');
+      end.setUTCMonth(end.getUTCMonth() + 1, 0);
+      return K.iso(end);
+    });
     const heading = (row, title) => rowXml(row, [cell(row, 0, title, style.header),
       ...months.map((month, i) => cell(row, i + 1, serial(month + '-01'), month === selectedMonth ? style.selectedMonth : style.month))]);
     const rows = [heading(1, 'Agenda em R$ · mês destacado')];
@@ -95,13 +105,28 @@
         rows.push(rowXml(row, [cell(row, 0, `${label} · ${status}`, typeStyles[type]), ...cells]));
         row++;
       }
+      const balances = K.projectFundBalances(instrument, monthEnds, state.data, state.funding, state.obligations);
+      for (const [component, label] of [['static', 'Saldo previsto · Fundo Estático'], ['dynamic', 'Saldo previsto · Fundo Dinâmico']]) {
+        const cells = balances.map((balance, index) => {
+          const value = balance[component];
+          const selected = months[index] === selectedMonth;
+          if (value === undefined) return selected ? cell(row, index + 1, null, style.selected) : '';
+          return cell(row, index + 1, money(value), selected ? style.selectedMoney : style.money);
+        });
+        rows.push(rowXml(row, [cell(row, 0, label), ...cells]));
+        row++;
+      }
       rows.push(rowXml(row, []));
       row++;
     }
-    rows.push(rowXml(row, [cell(row, 0, `Base ${state.data.generated_at} · ${filter}`, style.note)]),
-      rowXml(row + 1, [cell(row + 1, 0, notes, style.note)], notes.length > 120 ? 31 : 20));
     const noteEnd = column(Math.min(5, months.length));
-    return sheet(rows, width(1, 1, 52) + width(2, months.length + 1, 19), {merges: [`A${row}:${noteEnd}${row}`, `A${row + 1}:${noteEnd}${row + 1}`]});
+    const merges = [];
+    for (const note of [`Base ${state.data.generated_at} · ${filter}`, notes, ...balanceNotes]) {
+      rows.push(rowXml(row, [cell(row, 0, note, style.note)], note.length > 120 ? 31 : 20));
+      merges.push(`A${row}:${noteEnd}${row}`);
+      row++;
+    }
+    return sheet(rows, width(1, 1, 52) + width(2, months.length + 1, 19), {merges});
   }
 
   function detailsSheet(K, report, typeStyles, asOf) {

@@ -2,7 +2,7 @@
 
 (() => {
   const { esc, json, download, day } = window.FinanceUI;
-  const { cash, cents, sum } = window.CalendarCore;
+  const { cash, cents, sum, ordinaryPayment, scheduledPayments, reserveCycle } = window.CalendarCore;
   const byId = id => document.getElementById(id);
   const operationSelect = byId('operationSelect');
   const operationList = byId('operationList');
@@ -75,13 +75,10 @@
       };
     }
     if (!calendar || date < calendar.local_as_of) return { message: 'Projeção indisponível para esta data.' };
-    const events = calendar.events.filter(event => event.code === rule.code
-      && ['payment', 'maturity'].includes(event.type) && event.date >= date && cents(event.payment) > 0);
-    if (rule.basis === 'ordinary' && events.some(event => typeof event.extra !== 'string')) {
+    const scheduled = scheduledPayments(calendar.events, rule, date);
+    if (!scheduled) {
       return { message: 'Calendário sem a discriminação da amortização extraordinária.' };
     }
-    const ordinaryAmount = event => cents(event.payment) - cents(event.extra);
-    const scheduled = rule.basis === 'ordinary' ? events.filter(event => ordinaryAmount(event) > 0n) : events;
     const next = scheduled[0];
     if (!next) return { message: 'Nenhuma parcela vincenda nesta data no calendário.' };
     if (rule.kind === 'fixed') {
@@ -89,7 +86,7 @@
     }
     if (rule.kind === 'next_payments' || rule.kind === 'retention') {
       const payments = scheduled.slice(0, rule.count);
-      const pmt = rule.basis === 'ordinary' ? ordinaryAmount : event => cents(event.payment);
+      const pmt = rule.basis === 'ordinary' ? ordinaryPayment : event => cents(event.payment);
       const reserve = payments.reduce((amount, event) => amount + pmt(event), 0n);
       if (rule.kind === 'retention') {
         const month = new Date(date + 'T00:00:00Z');
@@ -116,21 +113,12 @@
         detail: rule.detail || 'Soma das parcelas vincendas do calendário, incluindo a parcela final quando aplicável.'
       };
     }
-    const instrument = funding?.instruments.find(item => item.code === rule.code);
-    const cycle = instrument?.cycles.find(item => item.payment_date === next.date);
-    const lastCycle = instrument?.cycles.at(-1);
-    const dynamicEnded = rule.end === 'penultimate' && lastCycle && next.date > lastCycle.payment_date;
-    if (!instrument || funding.generated_at !== calendar.generated_at ||
-        (!cycle && !dynamicEnded) || (cycle && cents(cycle.payment) !== cents(next.payment))) {
+    const cycle = reserveCycle(calendar, funding, rule, next, date);
+    if (!cycle) {
       return { message: 'Composição indisponível para a próxima PMT.' };
     }
-    const month = date.slice(0, 7);
-    const monthInstallments = cycle?.installments.filter(item => item.month <= month) || [];
-    const installments = rule.verificationDay
-      ? monthInstallments.filter(item => `${item.month}-${rule.verificationDay}` <= date)
-      : monthInstallments;
+    const {monthInstallments, installments, dynamicEnded, dynamic: dynamicReserve} = cycle;
     const staticReserve = cents(next.payment);
-    const dynamicReserve = cents(installments.at(-1)?.planned_cumulative);
     const dynamicLabel = dynamicEnded ? 'Composição encerrada após a penúltima parcela' : `Fundo dinâmico · ${installments.length}/6 acumulados`;
     if (rule.component === 'dynamic') {
       return {

@@ -2,7 +2,7 @@
 const K = window.CalendarCore;
 const el = id => document.getElementById(id);
 const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const calendarState = {data:null, selected:null, year:0, month:0, operation:'', type:'', today:null, filtered:[], grouped:new Map(), recompositionAvailable:false, waiverAvailable:false};
+const calendarState = {data:null, funding:null, obligations:null, selected:null, year:0, month:0, operation:'', type:'', today:null, filtered:[], grouped:new Map(), recompositionAvailable:false, waiverAvailable:false};
 const counted = (n, single, plural=single+'s') => `${n} ${n===1?single:plural}`;
 function todayInBrazil() {
   const parts = Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
@@ -96,9 +96,9 @@ async function loadCalendar() {
     const sources=await Promise.allSettled(['./data/calendar.json','./data/recomposition.json','./data/obrigacoes.json'].map(async url=>{const response=await fetch(url,{cache:'no-cache'});if(!response.ok)throw new Error(`HTTP ${response.status}`);return response.json();}));
     if(sources[0].status==='rejected')throw sources[0].reason;
     const s=calendarState;s.data=sources[0].value;s.today=todayInBrazil();let fundingError=null;
-    try{if(sources[1].status==='rejected')throw sources[1].reason;s.data=K.withRecompositions(s.data,sources[1].value,12);s.recompositionAvailable=true;}catch(error){fundingError=error;}
+    try{if(sources[1].status==='rejected')throw sources[1].reason;s.data=K.withRecompositions(s.data,sources[1].value,12);s.funding=sources[1].value;s.recompositionAvailable=true;}catch(error){fundingError=error;}
     let waiverError=null;
-    try{if(sources[2].status==='rejected')throw sources[2].reason;s.data=K.withWaivers(s.data,sources[2].value);s.waiverAvailable=true;}catch(error){waiverError=error;}
+    try{if(sources[2].status==='rejected')throw sources[2].reason;s.obligations=sources[2].value;s.data=K.withWaivers(s.data,s.obligations);s.waiverAvailable=true;}catch(error){waiverError=error;}
     el('typeFilter').querySelector('option[value="recomposition"]').disabled=!s.recompositionAvailable;
     el('typeFilter').querySelector('option[value="waiver"]').disabled=!s.waiverAvailable;
     const companies=[...new Map(s.data.instruments.map(i=>[i.operation,i.label]))];

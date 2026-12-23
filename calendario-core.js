@@ -62,6 +62,59 @@
         .map(instrument => ({instrument, byMonth: byInstrument.get(instrument.code) || new Map()}))
     };
   }
+  function ordinaryPayment(event) {
+    return cents(event.payment) - cents(event.extra);
+  }
+  function scheduledPayments(events, rule, date) {
+    const payments = events.filter(event => event.code === rule.code && event.date >= date &&
+      ['payment', 'maturity'].includes(event.type) && cents(event.payment) > 0n);
+    if (rule.basis !== 'ordinary') return payments;
+    return payments.some(event => typeof event.extra !== 'string') ? null : payments.filter(event => ordinaryPayment(event) > 0n);
+  }
+  function reserveCycle(calendar, funding, rule, next, date) {
+    if (!funding || funding.generated_at !== calendar.generated_at || funding.local_as_of !== calendar.local_as_of) return null;
+    const instrument = funding.instruments.find(item => item.code === rule.code);
+    const cycle = instrument?.cycles.find(item => item.payment_date === next.date && (!item.id || item.id === next.id));
+    const lastCycle = instrument?.cycles.at(-1);
+    const dynamicEnded = rule.end === 'penultimate' && lastCycle && next.date > lastCycle.payment_date;
+    if ((!cycle && !dynamicEnded) || (cycle && cents(cycle.payment) !== cents(next.payment))) return null;
+    const month = date.slice(0, 7);
+    const monthInstallments = cycle?.installments.filter(item => item.month <= month) || [];
+    const installments = rule.verificationDay
+      ? monthInstallments.filter(item => `${item.month}-${rule.verificationDay}` <= date)
+      : monthInstallments;
+    return {monthInstallments, installments, dynamicEnded, dynamic: cents(installments.at(-1)?.planned_cumulative)};
+  }
+  function projectFundBalances(instrument, monthEnds, calendar, funding, obligations) {
+    const {code, operation} = instrument;
+    const rules = {};
+    for (const {balance} of obligations?.[operation]?.accounts || []) {
+      if (balance?.kind === 'monthly_reserve') {
+        if (balance.code === code) {
+          rules.dynamic = balance;
+          if (balance.component !== 'dynamic') rules.static = balance;
+        }
+        if (balance.subordinatedCode === code) rules.dynamic = {code};
+      } else if (balance?.kind === 'shared_reserve' && balance.codes.includes(code)) {
+        rules.static = rules.dynamic = {code, end: balance.end};
+      } else if (balance?.kind === 'next_payments' && balance.component === 'static' && balance.code === code) {
+        rules.static = balance;
+      }
+    }
+    const staticPayments = rules.static && scheduledPayments(calendar.events, rules.static, calendar.local_as_of);
+    const dynamicPayments = rules.dynamic === rules.static ? staticPayments
+      : rules.dynamic && scheduledPayments(calendar.events, rules.dynamic, calendar.local_as_of);
+    return monthEnds.map(date => {
+      if (date < calendar.local_as_of) return {};
+      const first = staticPayments?.findIndex(event => event.date > date);
+      const pmt = rules.static?.basis === 'ordinary' ? ordinaryPayment : event => cents(event.payment);
+      const fixed = first >= 0 ? staticPayments.slice(first, first + (rules.static.count || 1))
+        .reduce((total, event) => total + pmt(event), 0n) : undefined;
+      const next = dynamicPayments?.find(event => event.date > date);
+      const dynamic = next ? reserveCycle(calendar, funding, rules.dynamic, next, date)?.dynamic : undefined;
+      return {static: fixed, dynamic};
+    });
+  }
   function monthDays(year, month) {
     const start = monthKey(year, month) + '-01', first = parse(start), offset = (first.getUTCDay() + 6) % 7;
     const days = new Date(Date.UTC(year, month + 1, 0)).getUTCDate();
@@ -139,5 +192,5 @@
     }
     lines.push('END:VCALENDAR'); return lines.map(fold).join('\r\n') + '\r\n';
   }
-  return {TYPES, START_MONTH, TIMELINE_TYPES, months, cents, cash, sum, parse, iso, shift, monthKey, monthRange, monthDays, matches, grouped, eventAmount, eventStatus, timelineData, withRecompositions, withWaivers, calendarFile};
+  return {TYPES, START_MONTH, TIMELINE_TYPES, months, cents, cash, sum, parse, iso, shift, monthKey, monthRange, monthDays, matches, grouped, eventAmount, eventStatus, timelineData, ordinaryPayment, scheduledPayments, reserveCycle, projectFundBalances, withRecompositions, withWaivers, calendarFile};
 });

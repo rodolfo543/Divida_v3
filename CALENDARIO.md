@@ -22,6 +22,8 @@ A linha do tempo usa os filtros de empresa e tipo do calendário. O período com
 
 O Excel exporta o período completo com os filtros aplicados e destaca o mês selecionado em verde. A aba Mensal repete os meses no cabeçalho de cada emissão e soma os valores por tipo, situação e competência. A aba Eventos mantém as datas, valores, referências e observações individuais. O vencimento com pagamento tem linha própria na matriz.
 
+Cada bloco da aba Mensal inclui os saldos previstos dos fundos Estático e Dinâmico no último dia do mês, de acordo com as regras da aba Obrigações. A projeção usa o cronograma publicado e a composição acumulada do ciclo da próxima PMT. O cálculo começa na data-base e deixa em branco as competências sem projeção aplicável. A AXS 06 mostra a parcela de cada emissão no fundo compartilhado e a AXS 10 apresenta a parcela de AXS412 no Estático.
+
 Waivers são incluídos quando um item de `checks` de `data/obrigacoes.json` possui `calendarEvent` com data ISO da deliberação, código do instrumento e situação. A descrição e a referência vêm do mesmo item. A dispensa da AXS 02 registrada na AGD de 09/11/2026 aparece na debênture AXSD11 com a condição de anuência dos titulares do CRI. O calendário não infere waivers de cláusulas genéricas ou de lacunas no cronograma.
 
 No retrato inicial de novembro/2026 são 8 eventos: 2 recomposições em 12/11 (R$ 2.745.963,61), 5 PMTs e 1 incorporação em 16/11. Os PMTs permanecem em R$ 5.888.981,02 e as incorporações em R$ 10.292.114,32. Os testes também cobrem PMT e aporte no mesmo dia, junção repetida sem duplicação e fontes com gerações incompatíveis.
