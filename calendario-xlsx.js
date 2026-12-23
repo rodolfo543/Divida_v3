@@ -77,8 +77,9 @@
       state.waiverAvailable ? '' : 'Fonte de waivers indisponível.'].filter(Boolean).join(' ');
     const balanceNotes = ['Saldos previstos no último dia de cada mês, a partir da data-base, conforme as regras da aba Obrigações.',
       'Células em branco indicam ausência de projeção aplicável para aquele fundo.',
-      report.rows.some(({instrument}) => instrument.operation === 'axs06') ? 'AXS 06: cada emissão mostra sua parcela do fundo compartilhado.' : '',
-      report.rows.some(({instrument}) => instrument.operation === 'axs10') ? 'AXS 10: o valor do Estático corresponde à parcela de AXS412.' : ''
+      state.obligations ? '' : 'Fonte de regras de Obrigações indisponível.',
+      report.rows.some(({instrument}) => instrument.operation === 'axs06') ? 'Na AXS 06, cada emissão mostra sua parcela do fundo compartilhado.' : '',
+      report.rows.some(({instrument}) => instrument.operation === 'axs10') ? 'Na AXS 10, o valor do Estático corresponde à parcela de AXS412.' : ''
     ].filter(Boolean);
     const monthEnds = months.map(month => {
       const end = K.parse(month + '-01');
